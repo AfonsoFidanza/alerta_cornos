@@ -1,0 +1,253 @@
+# Páginas a vigiar. Acrescenta, remove ou corrige à vontade.
+#   nome:      nome que aparece na notificação
+#   categoria: Luz, Gás, Internet, Água...
+#   url:       página com os tarifários/campanhas (de preferência a página exata dos tarifários)
+#   js:        true = usar sempre browser; false = nunca; omitido = automático
+#   residencial: false = a ERSE só indica clientes empresariais (vigiado na mesma)
+#   seletor:   (opcional) seletor CSS para vigiar só uma parte da página, ex: ".tarifarios"
+#   padrao:    (opcional) regex das linhas a vigiar (por defeito: €, %, promo, campanha, desconto...)
+
+# Fontes oficiais: listas de comercializadores da ERSE e registo de agregadores (atualizado a 17/07/2026).
+
+fontes:
+- nome: ERSE · lista de comercializadores de eletricidade
+  categoria: Registo
+  url: https://www.erse.pt/eletricidade/funcionamento/comercializacao
+  padrao: S\.A\.|Lda|Unipessoal|C\.R\.L|Sucursal|Energia|Power|Gás
+- nome: ERSE · lista de comercializadores de gás
+  categoria: Registo
+  url: https://www.erse.pt/gas-natural/funcionamento/comercializacao/
+  padrao: S\.A\.|Lda|Unipessoal|C\.R\.L|Sucursal|Energia|Power|Gás
+- nome: ERSE · registo de agregadores (compra de excedentes)
+  categoria: Registo
+  url: https://www.erse.pt/media/radffdkh/cria_atualizado.pdf
+  padrao: \b(AGR|AUR)\d{4}
+- nome: ACCIONA Green Energy
+  categoria: Luz · Compra excedentes
+  url: https://solucoes.acciona-energia.com/
+  residencial: false
+- nome: Supernova Energy (Acrosscapacity)
+  categoria: Luz · Compra excedentes
+  url: https://supernovaenergy.pt/
+  residencial: false
+- nome: Ágoraluz
+  categoria: Luz
+  url: http://www.agoraluz.com/
+- nome: Alfa Energia
+  categoria: Luz · Compra excedentes
+  url: https://www.alfaenergia.pt/
+- nome: Audax
+  categoria: Luz/Gás · Compra excedentes
+  url: https://www.audaxenergia.pt/
+  residencial: false
+- nome: Axpo
+  categoria: Luz · Compra excedentes
+  url: https://www.axpo.com/axpo/global/en/home.html
+  residencial: false
+- nome: A Eléctrica Moreira de Cónegos
+  categoria: Luz (regulado)
+  url: https://aelectricamc.pt/
+- nome: Capwatt
+  categoria: Luz/Gás · Compra excedentes
+  url: https://www.capwatt.com/
+  residencial: false
+- nome: CB Power
+  categoria: Luz
+  url: http://www.cbpower.pt
+- nome: Cepsa
+  categoria: Luz
+  url: https://pt.cepsa.com/pt/empresa/energia-aquecimento/eletricidade
+  residencial: false
+- nome: Holaluz (Clidomer)
+  categoria: Luz · Compra excedentes
+  url: https://www.holaluz.pt/
+- nome: CEVE
+  categoria: Luz (regulado)
+  url: https://www.ceve.pt/
+- nome: Coopérnico
+  categoria: Luz · Compra excedentes
+  url: http://www.coopernico.org
+- nome: EDP
+  categoria: Luz/Gás · Compra excedentes
+  url: https://www.edp.pt/particulares/
+- nome: Elergone
+  categoria: Luz · Compra excedentes
+  url: http://elergone.pt/
+  residencial: false
+- nome: Endesa
+  categoria: Luz/Gás · Compra excedentes
+  url: https://endesa.pt/
+- nome: YES Energy (Enforcesco)
+  categoria: Luz/Gás · Compra excedentes
+  url: https://www.yesenergy.pt/
+- nome: Eni Plenitude
+  categoria: Luz/Gás
+  url: https://eniplenitude.pt/
+- nome: EZU (Ezurimbol)
+  categoria: Luz/Gás · Compra excedentes
+  url: https://www.ezu.pt/
+- nome: Fortia
+  categoria: Luz · Compra excedentes
+  url: https://www.fortiaenergia.es/
+  residencial: false
+- nome: Galp
+  categoria: Luz/Gás · Compra excedentes
+  url: https://casa.galp.pt/
+- nome: Goldenergy
+  categoria: Luz/Gás · Compra excedentes
+  url: https://goldenergy.pt/
+- nome: G9 Energy
+  categoria: Luz/Gás
+  url: https://www.g9energy.pt/
+- nome: Ibelectra
+  categoria: Luz
+  url: http://www.ibelectra.com
+- nome: Iberdrola
+  categoria: Luz/Gás · Compra excedentes
+  url: https://www.iberdrola.pt/
+- nome: JAFplus
+  categoria: Luz/Gás · Compra excedentes
+  url: https://www.jafplus.pt/
+- nome: Logica Energy
+  categoria: Luz · Compra excedentes
+  url: http://www.logicaenergy.pt
+- nome: Luzboa
+  categoria: Luz · Compra excedentes
+  url: https://www.luzboa.pt/
+- nome: Luzigás (Lusíada Energia)
+  categoria: Luz/Gás · Compra excedentes
+  url: https://www.luzigas.pt/
+- nome: MEO Energia
+  categoria: Luz · Compra excedentes
+  url: https://www.meoenergia.pt/
+- nome: Muon
+  categoria: Luz · Compra excedentes
+  url: https://www.muon.pt/homepage.php
+- nome: Nossa Energia
+  categoria: Luz · Compra excedentes
+  url: https://www.nossaenergia.pt/
+- nome: Oeneo Energy
+  categoria: Luz · Compra excedentes
+  url: https://www.oeneo-energy.com/
+- nome: ODF Energia
+  categoria: Luz
+  url: https://odfenergia.pt/
+- nome: Ynerluz (Petrotermica)
+  categoria: Luz
+  url: http://www.ynerluz.com
+  residencial: false
+- nome: Portulogos
+  categoria: Luz/Gás · Compra excedentes
+  url: https://portulogos.pt/
+  residencial: false
+- nome: Nabalia (Propensalternativa)
+  categoria: Luz · Compra excedentes
+  url: https://nabaliaenergia.pt/
+- nome: Repsol
+  categoria: Luz · Compra excedentes
+  url: https://www.repsol.pt/particulares/casa/eletricidade-gas/planos-eletricidade-e-gas/
+  residencial: false
+- nome: Usenergy
+  categoria: Luz/Gás · Compra excedentes
+  url: https://www.usenergy.pt/
+  residencial: false
+- nome: Volton
+  categoria: Luz/Gás · Compra excedentes
+  url: https://www.volton.pt/
+  residencial: false
+- nome: ZUG Power
+  categoria: Luz/Gás · Compra excedentes
+  url: https://zugpower.pt/
+  residencial: false
+- nome: Dourogás
+  categoria: Gás
+  url: https://dourogas.pt/
+- nome: Naturgy (G.N. Comercializadora)
+  categoria: Gás
+  url: http://www.naturgy.com
+- nome: SU Eletricidade
+  categoria: Luz (regulado) · Compra excedentes
+  url: https://sueletricidade.pt/pt-pt/home
+- nome: A CELER
+  categoria: Luz (regulado)
+  url: http://www.aceler.pt/
+- nome: Casa do Povo de Valongo do Vouga
+  categoria: Luz (regulado)
+  url: http://www.cpvv.net/cpvv/
+- nome: Coop. Eléctrica de Vilarinho
+  categoria: Luz (regulado)
+  url: http://www.cevilarinho.pt/
+- nome: Coop. Eléctrica de Loureiro
+  categoria: Luz (regulado)
+  url: http://www.celoureiro.com
+- nome: Cooproriz
+  categoria: Luz (regulado)
+  url: http://www.cooproriz.pt/
+- nome: A Lord
+  categoria: Luz (regulado)
+  url: https://www.alord.pt/
+- nome: Coop. Eléctrica S. Simão de Novais
+  categoria: Luz (regulado)
+  url: http://www.cessn.pt/
+- nome: EDA (Açores)
+  categoria: Luz (regulado)
+  url: http://www.eda.pt/
+- nome: EEM (Madeira)
+  categoria: Luz (regulado)
+  url: http://www.eem.pt/
+- nome: Junta Freg. Cortes do Meio
+  categoria: Luz (regulado)
+  url: http://www.freguesiacortesdomeio.pt/
+- nome: Floene – gás regulado (Beiragás, Dianagás, Duriensegás, Medigás, Paxgás, Tagusgás)
+  categoria: Gás (regulado)
+  url: https://mercadoregulado.floene.pt/
+- nome: Gás SU
+  categoria: Gás (regulado)
+  url: https://www.gassu.pt/gassu/
+- nome: CUR Gás Natural (Lisboagás, Lusitaniagás, Setgás)
+  categoria: Gás (regulado)
+  url: http://www.curgasnatural.pt/
+- nome: Sonorgás
+  categoria: Gás (regulado)
+  url: https://www.sonorgas.pt/
+- nome: Goldenergy · venda de excedentes
+  categoria: Compra excedentes
+  url: https://goldenergy.pt/excedentes/
+- nome: MEO
+  categoria: Internet/TV
+  url: https://www.meo.pt/
+- nome: NOS
+  categoria: Internet/TV
+  url: https://www.nos.pt/particulares
+- nome: Vodafone
+  categoria: Internet/TV
+  url: https://www.vodafone.pt/
+- nome: DIGI
+  categoria: Internet/TV
+  url: https://www.digi.pt/
+- nome: NOWO
+  categoria: Internet/TV
+  url: https://www.nowo.pt/
+- nome: Amigo (Vodafone)
+  categoria: Internet/TV
+  url: https://www.amigo.pt/
+- nome: UZO
+  categoria: Internet/TV
+  url: https://www.uzo.pt/
+- nome: Starlink
+  categoria: Internet/TV
+  url: https://www.starlink.com/pt
+
+# Agregadores registados na ERSE sem site de consumidor conhecido (vigiados através do registo da ERSE).
+# Se algum tiver uma página de compra de excedentes, acrescenta-a acima.
+#   Ecochoice · Rolear · Assistencia Energética · Simples Energia · Green Venture Trading · Cleanwatts II
+#   Fastprocedure · Inatlanti · TrailStone Renewables · Greenvolt Comunidades · Greenvolt Next Portugal II
+#   Ignis Energía · NGEN Smart Grids · IDENG · Suncore ER · MET Energia España · Viroque Energy
+#   Power Plus II · Gesternova · Infratrading · Resultbest · Gesto · Energya VM · TotalEnergies Gas & Power
+#   Bling Smart · Engie Comercialização de Energia · River-Energy · Frontrow · EDP GEM · EDP SA
+#   Iberdrola Energía España · Endesa Generación
+#
+# Água: depende do município. Acrescenta a página de tarifas da tua entidade gestora, ex.:
+# - nome: EPAL (Lisboa)
+#   categoria: Água
+#   url: https://www.epal.pt/
