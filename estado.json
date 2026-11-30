@@ -1,1 +1,1269 @@
-{}
+{
+ "ERSE · lista de comercializadores de eletricidade": {
+  "linhas": [
+   "Procedimentos de acesso a dados de energia",
+   "Com a liberalização do setor, a atividade de comercialização de energia elétrica foi aberta aos agentes de mercado que preencham os requisitos",
+   "ACCIONA Green Energy Developments, S.L. - Sucursal em Portugal",
+   "ACROSSCAPACITY, Lda.",
+   "Ágoraluz Energia, Lda.",
+   "Alfa Energia, Lda.",
+   "Audax Renovables, S.A. - Sucursal em Portugal",
+   "Axpo Energia Portugal, Unipessoal, Lda.",
+   "A Eléctrica Moreira de Cónegos, C.R.L.",
+   "Capwatt Retail Electricidade PT, S.A.",
+   "CB Power Energy*",
+   "Cepsa Gas y Electricidad, S.A.- Sucursal em Portugal",
+   "CLIDOMER Unipessoal, Lda.",
+   "Cooperativa Eléctrica de Vale D’Este, C.R.L.",
+   "EDP Comercial - Comercialização de Energia, S.A.",
+   "Elergone Energia, Lda.",
+   "Endesa Energia, S.A. - Sucursal de Portugal",
+   "ENFORCESCO, S.A.",
+   "ENI PLENITUDE IBERIA, S.L.U.-Sucursal em Portugal",
+   "Ezurimbol - Comércio de eletricidade, Lda.",
+   "Fortia Energia, S.L.",
+   "Petrogal, S.A.",
+   "Goldenergy – Comercializadora de Energia, S.A.",
+   "G9Telecom, S.A.",
+   "Ibelectra Mercados, Lda.",
+   "Iberdrola Clientes Portugal, Unipessoal, Lda.",
+   "JAFPLUS, Lda.",
+   "Logica Energy, Lda.",
+   "LUZBOA - Comercialização de Energia, Unipessoal, Lda.",
+   "LusíadaEnergia, S.A.",
+   "MEO Energia - Comercialização de Energia, S.A.",
+   "Muon Electric, Lda.",
+   "NOSSA Energia, Comércio de Energia Lda.*",
+   "Oeneo Energy, Lda.",
+   "Petrotermica Energia, SA.",
+   "Portulogos Power, Lda.",
+   "Propensalternativa Unipessoal, Lda.",
+   "Repsol Portuguesa, Lda.",
+   "USENERGY, Lda.",
+   "Volton- Energia e Soluções, Lda.",
+   "ZUG POWER, S.L.",
+   "* O fornecimento de energia pode ser assegurado por outro comercializador, que garante o acesso às redes e a relação com os operadores do sistema elétrico nacional.",
+   "A CELER - Cooperativa de Eletrificação de Rebordosa, C.R.L.",
+   "Casa do Povo de Valongo do Vouga, C.R.L.",
+   "Cooperativa Eléctrica de Vilarinho, C.R.L.",
+   "Cooperativa Eléctrica de Loureiro, C.R.L.",
+   "Cooproriz - Cooperativa de Abastecimento de Energia Eléctrica, C.R.L.",
+   "Cooperativa de Eletrificação A Lord, C.R.L.",
+   "Cooperativa Eléctrica de S. Simão de Novais, C.R.L.",
+   "Eletricidade dos Açores, S.A.",
+   "Empresa de Eletricidade da Madeira, S.A.",
+   "SU Eletricidade, S.A."
+  ],
+  "falhas": 0
+ },
+ "ERSE · lista de comercializadores de gás": {
+  "linhas": [
+   "Gás",
+   "Com a liberalização do setor, a atividade de comercialização de gás natural foi aberta aos agentes de mercado que preencham os necessários requisitos, e é a última etapa da cadeia de fornecimento de gás natural e aquela que se relaciona diretamente com os consumidores.",
+   "Em cada zona geográfica existe um comercializador de último recurso (CUR) que garante o fornecimento de gás natural aos consumidores economicamente vulneráveis ou em zonas ou segmentos de mercado onde não existam propostas no mercado livre.",
+   ", de 20 de março, os consumidores residenciais e PME ainda fornecidos por um CUR têm até 31 de dezembro de 2027 para escolher um novo fornecedor e devem procurar assegurar o fornecimento de gás natural por um comercializador em mercado.",
+   "O gás natural: como funciona?",
+   "Audax Renovables, S.A. - Sucursal em Portugal",
+   "Capwatt Retail Gás PT, S.A.",
+   "Dourogás Comercial, S.A.",
+   "EDP Comercial - Comercialização de Energia, S.A.",
+   "Endesa energia, S.A. - Sucursal em Portugal",
+   "ENI PLENITUDE IBERIA, S.L.U.-Sucursal em Portugal",
+   "ENFORCESCO, S.A.",
+   "Ezurimbol - Comércio de eletricidade, Lda.",
+   "Petrogal, S.A.",
+   "Goldenergy - Comercializadora de Energia, S.A.",
+   "G9Telecom, S.A.",
+   "Iberdrola Clientes Portugal, Unipessoal, Lda.",
+   "JAFPLUS, Lda.",
+   "Lusíada Energia, S.A.",
+   "G. N. Comercializadora, S.A.",
+   "Portulogos Power, Lda.",
+   "USENERGY, Lda.",
+   "Volton - Energia e Soluções, Lda.",
+   "ZUG POWER, S.L.",
+   "Se tiver gás natural, verifique",
+   "Beiragás – Companhia de Gás das Beiras, S.A.",
+   "Dianagás – Sociedade Distribuidora de Gás Natural de Évora, S.A.",
+   "Duriensegás – Sociedade Distribuidora de Gás Natural do Douro, S.A.",
+   "Gás SU, S.A.",
+   "Lisboagás Comercialização, S.A.",
+   "Lusitaniagás Comercialização, S.A.",
+   "Medigás – Sociedade Distribuidora de Gás Natural do Algarve, S.A.",
+   "Paxgás – Sociedade Distribuidora de Gás Natural de Beja, S.A.",
+   "Setgás Comercialização, S.A.",
+   "Sonorgás – Sociedade de Gás do Norte, S.A.",
+   "Tagusgás – Empresa de Gás do Vale do Tejo, S.A.",
+   "Transgás, S.A."
+  ],
+  "falhas": 0
+ },
+ "ERSE · registo de agregadores (compra de excedentes)": {
+  "linhas": [
+   "AGR0027EE Audax Renovables, S.A.",
+   "AGR0030EE AXPO Iberia, S.L.",
+   "AGR0077EE Clidomer, Unipessoal, Lda.",
+   "AGR0117EE Petrogal, S.A.",
+   "AGR0141EE Anulado",
+   "AGR0142EE LUZBOA - Comercialização de Energia, Lda.",
+   "AGR0091EE Ecochoice, S.A.",
+   "AGR0106EE Enforcesco, S.A.",
+   "AGR0094EE EDP Comercial - Comercialização de Energia, S.A.",
+   "AGR0201EE Capwatt Retail Electricidade PT, S.A.",
+   "AGR0166EE Rolear - Automatizações, Estudos e Representações, S.A.",
+   "AGR0207EE Assistencia Energética, S.L.U. - Sucursal em Portugal",
+   "AGR0148EE Muon Electric, Lda.",
+   "AGR0022EE Alfa Energia, Lda.",
+   "AGR0121EE Gold Energy - Comercializadora de Energia, S.A.",
+   "AGR0137EE Lusíadaenergia, S.A.",
+   "AGR0110EE Ezurimbol - Comércio de Eletricidade, Lda.",
+   "AGR0203EE Coopérnico - Cooperativa de desenvolvimento Sustentável C.R.L.",
+   "AGR0099EE Elergone Energia, Lda.",
+   "AGR0159EE MEO Energia - Comercialização de Energia, S.A.",
+   "AGR0016EE Acciona Green Energy Development S.L. Sucursal em Portugal",
+   "AGR0210EE Acrosscapacity, Lda.",
+   "AGR0136EE Logica Energy, Lda.",
+   "AGR0176EE Usenergy, Lda.",
+   "AGR0215EE Simples Energia De España Sl",
+   "AGR0028EE Audax Renovables, S.A. - Sucursal em Portugal",
+   "AGR0227EE Green Venture Trading, Lda.",
+   "AGR0226EE CLEANWATTS II, Energia Limpa, Lda.",
+   "AGR0130EE JAF plus, Lda.",
+   "AGR0202EE EDP - Energias de Portugal, S.A.",
+   "AGR0249EE Fastprocedure, Lda.",
+   "AGR0250EE INATLANTI, LDA.",
+   "AGR0127EE Iberdrola Energía España, S.A.U.",
+   "AGR0256EE TrailStone Renewables GmbH",
+   "AGR0257EE Acciona Green Energy Portugal, LDA",
+   "AGR0096EE EDP GEM Portugal, S.A.",
+   "AGR0252EE GREENVOLT COMUNIDADES, S.A.",
+   "AGR0211EE Portulogos Power, Lda.",
+   "AGR0265EE Ignis Energía SL",
+   "AGR0165EE Repsol Portuguesa, Lda.",
+   "AGR0125EE Iberdrola Clientes Portugal, Unipessoal, Lda.",
+   "AGR0029EE Axpo Energia Portugal, Unipessoal, Lda.",
+   "AGR0264EE Oeneo Energy, Unipessoal Lda",
+   "AGR0272EE NGEN Smart Grids LDA",
+   "AGR0254EE IDENG – Ideias de Engenharia, Lda.",
+   "AGR0274EE VOLTON-ENERGIA E SOLUÇÕES, LDA",
+   "AGR0266EE SUNCORE ER - ENERGY RETAIL, UNIPESSOAL LDA",
+   "AGR0216EE Nossa Energia, Comércio de Energia LDA",
+   "AGR0103EE Endesa Energia, S.A. - Sucursal em Portugal",
+   "AGR0105EE Endesa Generación, S.A.",
+   "AGR0158EE Propensalternativa, Unipessoal, Lda.",
+   "AGR0269EE MET ENERGIA ESPAÑA SAU",
+   "AGR0276EE VIROQUE ENERGY S.L.",
+   "AGR0267EE Power Plus II - Comercialização de Energia,Ldª",
+   "AGR0112EE Fortia Energia S.L.",
+   "AGR0281EE GESTERNOVA SERVIÇOS DE ENERGIA, UNIPESSOAL LDA",
+   "AGR0353EE ZUG POWER, S.L. - SUCURSAL EM PORTUGAL",
+   "AGR0391EE Infratrading, Lda.",
+   "AGR0399EE RESULTBEST, LDA",
+   "AGR0280EE ZUG POWER, S.L.",
+   "AGR0292EE Gesto Comercialização de Energia, Unipessoal Lda",
+   "AGR0432EE ENERGYA VM GENERACIÓN, S.L.U.",
+   "AGR0445EE TotalEnergies Gas & Power Limited",
+   "AGR0447EE BLING SMART, UNIPESSOAL LDA",
+   "AGR0431EE Engie Comercialização de Energia, Lda",
+   "AGR0277EE RIVER-ENERGY, UNIPESSOAL LDA.",
+   "AGR0442EE GREENVOLT NEXT PORTUGAL II INVEST UNIPESSOAL LDA",
+   "AGR0493EE Frontrow, Lda",
+   "AUR0098EE SU Eletricidade, S.A."
+  ],
+  "falhas": 0
+ },
+ "ACCIONA Green Energy": {
+  "linhas": [
+   "Confie na maior empresa 100% renovável do mundo para fazer crescer o seu negócio enquanto cuida do planeta.",
+   "Fornecimento de luz 100% renovável",
+   "Descobre as nossas tarifas personalizadas para o teu negócio."
+  ],
+  "falhas": 0
+ },
+ "Supernova Energy (Acrosscapacity)": {
+  "linhas": [
+   "70%",
+   "80%",
+   "*Relatório Autoconsumo de Energia Elétrica de 2024, divulgado pela ERSE",
+   "0 kWh",
+   "1800 kWh",
+   "+ 3600 kWh",
+   "Autoconsumo"
+  ],
+  "falhas": 0
+ },
+ "Ágoraluz": {
+  "linhas": [
+   "Processos Ã¡geis e 100% digitais para adesÃ£o e gestÃ£o do seu",
+   "Diferentes tarifÃ¡rios ajustados Ã s suas necessidades.",
+   "garantir um serviÃ§o confiÃ¡vel e eficiente. Explore as nossas ofertas e",
+   "Tarifas e Ofertas Comerciais",
+   "Escolha o TarifÃ¡rio Mais Adequado Ã s Suas Necessidades.",
+   "A Ãgoraluz disponibiliza vÃ¡rias opÃ§Ãµes de tarifÃ¡rios para garantir que",
+   "Tarifas indexadas",
+   "As tarifas indexadas acompanham a evoluÃ§Ã£o do preÃ§o da energia no",
+   "fee fixo de 1,5c.â¬/kWh",
+   "garantindo assim uma oferta ajustada ao seu perfil de",
+   "Tarifa Mix",
+   "A tarifa mix permite prever o custo da eletricidade ao longo do",
+   "MantÃ©m um valor constante por kWh durante o perÃ­odo",
+   "Regime Equiparado Ã s Tarifas TransitÃ³rias",
+   "disponibilizaÃ§Ã£o do Regime Equiparado Ã s Tarifas TransitÃ³rias.",
+   "Equiparado Ã s Tarifas TransitÃ³rias de venda de eletricidade a",
+   "Para mais informaÃ§Ãµes sobre tarifas reguladas e regime",
+   "A escolha do tarifÃ¡rio depende do perfil de consumo e da disposiÃ§Ã£o"
+  ],
+  "falhas": 0
+ },
+ "Alfa Energia": {
+  "linhas": [
+   "Ligamos grátis",
+   "Tarifas",
+   "Encontre a tarifa mais adequada ao seu perfil de consumo.",
+   "Autoconsumo FV"
+  ],
+  "falhas": 0
+ },
+ "Audax": {
+  "linhas": [
+   "Disponibilizamos ofertas de eletricidade com origem renovável, adaptadas às suas necessidades.",
+   "Autoconsumo",
+   "TARIFAS"
+  ],
+  "falhas": 0
+ },
+ "Axpo": {
+  "falhas": 1
+ },
+ "A Eléctrica Moreira de Cónegos": {
+  "linhas": [
+   "R. L., os nossos tarifários e todas as informações que sejam consideradas pertinentes.",
+   "Os cookies de publicidade são usados para fornecer aos visitantes anúncios e campanhas de marketing relevantes. Estes cookies rastreiam os visitantes em sites e recolhem informações para fornecer anúncios personalizados."
+  ],
+  "falhas": 0
+ },
+ "Capwatt": {
+  "falhas": 1
+ },
+ "CB Power": {
+  "linhas": [
+   "O nosso compromisso vai além do preço. Priorizamos a",
+   "Atuar de forma responsável e sustentável, disponibilizando soluções de consumo essencial ajustadas às necessidades reais das famílias e empresas, promovendo eficiência, transparência e valor no dia a dia."
+  ],
+  "falhas": 0
+ },
+ "Cepsa": {
+  "falhas": 1
+ },
+ "Holaluz (Clidomer)": {
+  "falhas": 1
+ },
+ "CEVE": {
+  "falhas": 1
+ },
+ "Coopérnico": {
+  "linhas": [
+   "A Coopérnico fornece eletricidade em Portugal Continental. Os nossos preços são justos e transparentes."
+  ],
+  "falhas": 0
+ },
+ "EDP": {
+  "linhas": [
+   "Eletricidade 100% verde",
+   "Cartão grátis",
+   "Desconto +400 parceiros",
+   "600€",
+   "50€ por mês para usar em compras do dia a dia",
+   "8% de desconto",
+   "para si e para a sua família com consultas médicas a 30€ e até para os seus animais de estimação com o",
+   "Oferta de 50€",
+   "Conheça toda a oferta dos Packs Funciona",
+   "Descubra o Pack ideal para si e beneficie de até 600€ em assistência técnica aos seus equipamentos.",
+   "€",
+   "Plano de saúde para si e para a sua família com consultas a 30€ e para os seus animais de estimação com consultas veterinárias desde 15€.",
+   "Um mundo de benefícios em mais de 100 parceiros com descontos todos os meses.",
+   "Oferta de",
+   "€/mês",
+   "Associe o cartão Poupa Mais ao seu contrato EDP Comercial e poupe até 20€/Mês na fatura de energia."
+  ],
+  "falhas": 0
+ },
+ "Elergone": {
+  "linhas": [
+   "Com a otimização dos fatores Momento, Informação e Risco aplicamos estratégias de aquisição para a melhor oferta de preço ao Cliente.",
+   "Desenvolvemos e testamos soluções que promovem a flexibilidade do lado do consumo"
+  ],
+  "falhas": 0
+ },
+ "Endesa": {
+  "linhas": [
+   "Chegou a campanha mais black do ano ⚡ Aproveite já as nossas ofertas de Black Friday! Ligue",
+   "Chegou a campanha mais black do ano: adira agora e ilumine a sua poupança com",
+   "uma fatura grátis todos os anos",
+   "bónus de 20€",
+   "Estamos a selecionar as melhores tarifas para si...",
+   "Não sabe que tarifa contratar?",
+   "Descubra qual é a melhor tarifa para si",
+   "Promovemos a descarbonização dos sistemas de geração de energia e de outros setores.",
+   "Promovemos iniciativas digitais para melhorar a eficiência e reduzir o custo do serviço."
+  ],
+  "falhas": 0
+ },
+ "YES Energy (Enforcesco)": {
+  "linhas": [
+   "Diz adeus à confusão das faturas. Na Yes Energy, tens eletricidade e gás 100% digitais e com o controlo total no teu telemóvel.",
+   "Preço Transparente:",
+   "Pagas a energia ao preço que ela custa.",
+   "Ver tarifas",
+   "Tarifas de Luz e Gás",
+   "Escolhe a forma mais inteligente de consumir energia, com as nossas tarifas de eletricidade e gás que se adaptam ao teu estilo de vida.",
+   "TARIFA FIXA DE LUZ",
+   "Pagas sempre o mesmo valor por kWh, sem surpresas na fatura.",
+   "Preço energia desde:",
+   "0,2083 €/kWh",
+   "Contratar tarifa fixa",
+   "Ver tarifa de luz a preço fixo",
+   "TARIFA INDEXADA DE LUZ",
+   "Pagas a energia ao preço que ela custa no mercado grossista.",
+   "Preço médio energia:",
+   "0,2400 €/kWh",
+   "Contratar tarifa indexada",
+   "Ver tarifa de luz indexada",
+   "Ver preços com taxas incluídas",
+   "Ligamos-te grátis"
+  ],
+  "falhas": 0
+ },
+ "Eni Plenitude": {
+  "linhas": [
+   "Black Days: congele a sua luz com o nosso melhor preço fixo durante 3 anos.",
+   "Contrate Fácil Plus 36 Meses a 0,148 €/kWh (sem impostos)* e esqueça os aumentos da eletricidade nos próximos 3 anos!",
+   "mesmo custo por kWh",
+   "único preço",
+   "Ver a oferta",
+   "* Preço sem impostos (0,182348 €/kWh com impostos). Tarifa fixa nos preços de potência e kWh; encargos regulados e impostos sujeitos a variação.",
+   "Luz barata e 3 anos sem preocupações com o seu preço.",
+   "0,148250 €/kWh",
+   "(0,182348 €/kWh taxas incluídas).",
+   "melhor preço fixo",
+   "Pague o mesmo por kWh a qualquer hora.",
+   "0,189752 €/kWh",
+   "(0,233395 €/kWh taxas incluídas).",
+   "Duas energias com preços fixos todo o ano.",
+   "0,112242 €/kWh",
+   "(0,138058 €/kWh taxas incluídas).",
+   "Quer ganhar até 600 € em Cheques-prendas da Amazon?*",
+   "60 € se contratarem eletricidade e gás.",
+   "30 € por um único fornecimento.",
+   "Gestão 100% digital",
+   "Tarifas sem fidelização",
+   "Junte luz e gás numa só tarifa e desfrute do nosso melhor preço fixo durante 12 meses. O dobro da tranquilidade.",
+   "Contrate luz e gás com a nossa tarifa fixa Fácil Plus e tenha um ano de total tranquilidade",
+   "sabendo que o preço que paga por kWh não se altera.",
+   "Poupe tempo ao combinar as duas energias numa só app e trate de tudo num instante. E beneficie, ainda, do nosso melhor preço fixo de luz e de gás!",
+   "Seja verão ou inverno, o preço por kWh mantém-se igual durante 12 meses.",
+   "Esqueça os horários específicos! Com Fácil Plus paga sempre o mesmo preço por kWh, para que possa usar a luz e o gás quando quiser, e às horas que quiser!",
+   "Guias e dicas sobre tarifas de eletricidade e energia",
+   "Qual a melhor tarifa de eletricidade em novembro de 2026",
+   "Descubra qual é a melhor tarifa de luz em Portugal, em 2026, segundo o seu consumo, potência, perfil e a comparação entre fixa, indexada e bi-horária.",
+   "TARIFAS",
+   "Qual a melhor tarifa de gás em novembro de 2026",
+   "Descubra qual é a melhor tarifa de gás em Portugal, em 2026."
+  ],
+  "falhas": 0
+ },
+ "EZU (Ezurimbol)": {
+  "falhas": 1
+ },
+ "Fortia": {
+  "linhas": [
+   "%",
+   "M€"
+  ],
+  "falhas": 0
+ },
+ "Galp": {
+  "linhas": [
+   "Pode poupar mais de 600€ por ano com o Plano COMBINA",
+   "A parceria que combina Galp, Continente e NOS, e dá descontos para aproveitar todo o ano.",
+   "Aproveite o desconto de até 800€ ou até 2.400€ a pronto pagamento na instalação de painéis solares e baterias.",
+   "Com a Galp, pode juntar eletricidade, gás natural e serviços de assistência e ter tudo num só contrato. Mais simples de gerir, mais eficiente e com descontos exclusivos para quem combina várias energias.",
+   "Ao juntar mais energias ou serviços, recebe descontos que reduzem a sua fatura de energia — e ainda poupa quando abastece na Galp.",
+   "Painéis solares",
+   "Ganhe descontos para poupar na sua fatura, no combustível ou nas compras com o seu Cartão Continente."
+  ],
+  "falhas": 0
+ },
+ "Goldenergy": {
+  "linhas": [
+   "A empresa de eletricidade e gás com o preço mais justo, mais sustentável e 100% verde",
+   "Os nossos clientes vêm pelo preço e ficam pelo serviço!",
+   "Desconto de 12%",
+   "Poupe em casa e cuide do planeta escolhendo eletricidade 100% verde.",
+   "Melhor Preço",
+   "Painéis Solares",
+   "Leve o sol para dentro de casa com painéis solares.",
+   "O melhor preço",
+   "Um preço justo para a sua casa. Para sempre.",
+   "São cada vez mais as famílias que desfrutam do melhor serviço ao melhor preço.",
+   "Fique connosco enquanto gostar. Venha pelo preço, fique pelo serviço.",
+   "100% verde",
+   "Goldenergy reforça ligação a Vila Real com campanha “Orgulho Local”",
+   "“Orgulho Local” é a nova campanha da GoldEnergy",
+   "Goldenergy lança campanha direcionada à população de Vila Real",
+   "A Goldenergy comercializou 4.3 TWh de energia, entre eletricidade 100% verde e gás natural, num crescimento de 25% (...)",
+   "“O papagaio cantor”: Goldenergy lança nova campanha multimeios",
+   "Na nova campanha da Goldenergy até um papagaio canta",
+   "Goldenergy é a marca preferida dos portugueses em Energias 100% Renováveis.",
+   "A empresa que mais clientes conseguiu conquistar no mercado doméstico foi a Goldenergy, cuja quota subiu de 5,5% em dezembro para 6% em março.",
+   "Oferta Exclusiva Sócios ACP",
+   "Oferta Exclusiva Clientes Edenred Refeição",
+   "Quer aderir? Nós ligamos grátis 🙂",
+   "Autorizo a Goldenergy a recolher e utilizar os meus dados para comunicação de outras ofertas/campanhas comerciais."
+  ],
+  "falhas": 0
+ },
+ "G9 Energy": {
+  "linhas": [
+   "Promoção de",
+   "10% de desconto",
+   "na tarifa de eletricidade",
+   "€/kWh**",
+   "€/dia",
+   "** Preço inclui o custo de financiamento da tarifa social",
+   "Ver Preço",
+   "€/kWh",
+   "Opções tarifárias",
+   "Tarifa Dynamic SPOT 8",
+   "Preço da energia Indexado",
+   "ao mercado grossista OMIE de uma forma dinâmica, com actualização de preços em períodos de 15 minutos.",
+   "Permite a adaptação dos seus consumos aproveitando os períodos em que a energia é mais barata, requerendo um acompanhamento atento do mercado. É praticado um preço de energia específico em cada janela de 15 minutos, em cada hora, em cada dia do mês em faturação.",
+   "Tarifa Index SPOT 8",
+   "Permite usufruir de evoluções do mercado, tirando partido de períodos em que a energia estabiliza em preços mais baratos. Ao decidir por esta tarifa, considera que o preço de energia está estabilizado num preço médio barato e que pode vir a beneficiar face à nossa tarifa fixa.",
+   "O não cumprimento dos requisitos contratuais leva à atribuição do tarifário de referência.",
+   "Tarifário Energia + Base",
+   "Tarifa Social",
+   "As tarifas sociais oferecem descontos significativos na fatura de energia elétrica e gás para consumidores mais carenciados",
+   "Vantagens tarifa social na eletricidade",
+   "Desconto na tarifa de acesso às redes",
+   "Desconto parcial na Contribuição Audiovisual (CAV)",
+   "Quem pode usufruir da tarifa social na eletricidade?",
+   "Quem pode usufruir da tarifa social no Gás?",
+   "A potência contratada cujo valor corresponde ao preço da",
+   "preço do kilowatt-hora",
+   "(kWh) multiplicado pelo consumo no período de faturação.",
+   "Estas 2 parcelas são compostas pelo preço que cada comercializador define para as suas ofertas e pelas tarifas reguladas de acesso às redes,",
+   "Além da tarifa de acesso às redes existem ainda outros itens na sua fatura que estão definidos legalmente e que todos os comercializadores são obrigados a cobrar:",
+   "Potência (€/dia)",
+   "Simples (€/kWh)",
+   "0,2414 €",
+   "0,3049 €",
+   "0,3491 €",
+   "0,4744 €",
+   "0,5424 €",
+   "0,6242 €",
+   "0,8653 €",
+   "1,0879 €",
+   "1,3729 €",
+   "1,6927 €",
+   "0,1586 €",
+   "Vazio (€/kWh)",
+   "F. Vazio (€/kWh)",
+   "0,1171 €",
+   "0,1816 €",
+   "(€/kWh)",
+   "Cheia (€/kWh",
+   "0,1207 €",
+   "0,3554 €",
+   "0,1379 €",
+   "1,8949 €",
+   "2,2411 €",
+   "2,6473 €",
+   "0,1237 €",
+   "0,3559 €",
+   "0,1491 €",
+   "Termo fixo (€/dia)",
+   "Energia (€/kWh)",
+   "0,098400 €",
+   "0,127400 €",
+   "0,178300 €",
+   "0,253800 €",
+   "0,104912 €",
+   "0,100532 €",
+   "0,095312 €",
+   "0,090226 €",
+   "Energia - custos fixos da operação retalhista (€/kWh)",
+   "1,3928 €",
+   "1,7060 €",
+   "2,0737 €",
+   "2,4287 €",
+   "2,8137 €",
+   "Spread 0,008 €",
+   "O preço da energia elétrica é calculado para cada período horário de acordo com a fórmula:",
+   "– Preço da energia no mercado diário português em cada período horário (€/kWh). Se negativo, é considerado o valor zero.",
+   "K – Custos fixos da operação retalhista (€/kWh).",
+   "Os preços resultantes do mercado podem ser acompanhados em",
+   "Energia - atividade de comercialização (€/kWh)",
+   "Este tarifário considera o preço médio da energia verificado no período de consumo de acordo com a Fórmula:",
+   "Os preços apresentados são informativos e não têm qualquer efeito vinculativo, foram calculados com base nos preços médios no mercado spot (OMIE) de 13/06/2026 até 13/07/2026 e incluem:",
+   "Custos com a atividade de comercialização (AC): fixado contratualmente em 0,00800 €/kWh;",
+   "Custo com a gestão global de sistema (GGS): fixado contratualmente em 0,01850 €/kWh;",
+   "Os preços no mercado spot podem ser consultados em",
+   "0,1695 €",
+   "0,1284 €",
+   "0,1925 €",
+   "0,1324 €",
+   "0,3676 €",
+   "0,1486 €",
+   "0,1358 €",
+   "0,3681 €",
+   "0,1598 €",
+   "0,0878 €",
+   "0,2244 €",
+   "0,3610 €",
+   "0,4252 €",
+   "0,4498 €",
+   "0,6920 €",
+   "0,9013 €",
+   "1,1770 €",
+   "1,4110 €",
+   "0,1496 €",
+   "0,1178€",
+   "0,1898€",
+   "0,3435€",
+   "0,4432€",
+   "0,5230€",
+   "0,5958€",
+   "0,8853€",
+   "1,0736€",
+   "1,3928€",
+   "1,7060€",
+   "0,1099€",
+   "0,1689€",
+   "0,1199€",
+   "0,1074€",
+   "0,3419€",
+   "0,3404€",
+   "0,3384€",
+   "0,1438€",
+   "0,1338€",
+   "0,1313€",
+   "2,0737€",
+   "2,4287€",
+   "2,8137€",
+   "0,1066€",
+   "0,3383€",
+   "0,1433€",
+   "Preços de Referência sem promoção | G9 Vantagem+",
+   "0,09840 €",
+   "0,12740 €",
+   "0,17830 €",
+   "0,25380 €",
+   "0,10491 €",
+   "0,10053 €",
+   "0,09531 €",
+   "0,09022 €",
+   "0,1348 €",
+   "0,1328 €",
+   "0,0942€",
+   "0,0921€",
+   "0,1547€",
+   "0,1528€",
+   "0,0984€",
+   "0,1274€",
+   "0,1783€",
+   "0,2538€",
+   "0,10491€",
+   "0,10053€",
+   "0,0953€",
+   "0,0902€",
+   "0,0790€",
+   "0,1191€",
+   "0,1724€",
+   "0,2393€",
+   "0,0990€",
+   "0,0975€",
+   "0,0925€",
+   "0,0909€",
+   "0,0650€",
+   "0,1300€",
+   "0,1900€",
+   "0,2600€",
+   "0,3250€",
+   "0,3900€",
+   "0,5850€",
+   "0,7800€",
+   "0,9750€",
+   "1,1750€",
+   "0,1446€",
+   "0,1094€",
+   "0,1775€",
+   "0,3477€",
+   "0,1351€",
+   "1,4136€",
+   "1,7671€",
+   "2,1206€",
+   "0,1212€",
+   "0,3602€",
+   "0,1597€",
+   "G9 Viva! – Promo Primavera",
+   "*inclui desconto de 10% na tarifa de energia, até 31-07-2025",
+   "0,1446€*",
+   "0,1094€*",
+   "0,1775€*",
+   "0,3477€*",
+   "0,1351€*",
+   "0,1212€*",
+   "0,3602€*",
+   "0,1597€*",
+   "0,2329€",
+   "0,2858€",
+   "0,3387€",
+   "0,3916€",
+   "0,4445€",
+   "0,4974€",
+   "0,6561€",
+   "0,8148€",
+   "0,9735€",
+   "1,1322€",
+   "0,1616€",
+   "(spread: 0,0050€)",
+   "0,1908€",
+   "0,2590€",
+   "0,3318€",
+   "0,3727€",
+   "0,4057€",
+   "0,6003€",
+   "0,7620€",
+   "0,9757€",
+   "1,1584€",
+   "0,1475€",
+   "Fora de Vazio (€/kWh)",
+   "0,0531€",
+   "0,1063€",
+   "0,1594€",
+   "0,2125€",
+   "0,2657€",
+   "0,3188€",
+   "0,7100€",
+   "0,8700€",
+   "1,1400€",
+   "1,3200€",
+   "0,1011€",
+   "0,1850€"
+  ],
+  "falhas": 0
+ },
+ "Ibelectra": {
+  "linhas": [
+   "ao melhor preço!",
+   "Preços Competitivos",
+   "Tarifários",
+   "ESCOLHER O MELHOR TARIFÁRIO",
+   "Painéis Solares Ibelectra",
+   "Adquira os nossos painéis solares e ganhe com a energia gerada.",
+   "Descontos",
+   "Desconto 15%",
+   "Desconto 5%",
+   "Em compras acima de 250€",
+   "Desconto 6 cênt/l",
+   "Abastecimento mínimo de 50€",
+   "Desconto 10%"
+  ],
+  "falhas": 0
+ },
+ "Iberdrola": {
+  "falhas": 1
+ },
+ "JAFplus": {
+  "linhas": [
+   "Tarifários",
+   "Compra de excedentes",
+   "Tarifa",
+   "Tarifas ajustadas ao seu consumo.",
+   "Tarifa Social",
+   "Preço JAFplus",
+   "Potência (€/dia)",
+   "Energia (€/kWh)",
+   "Consultar preços de referência",
+   "Os valores apresentados não incluem as tarifas de acesso às redes reguladas pela ERSE a partir de 01 de janeiro de 2026.",
+   "os valores da energia com as tarifas de acesso às redes em vigor.",
+   "De momento, a JAFplus não dispõe de uma oferta em condições de preço regulado.",
+   "Composição do preço de eletricidade",
+   "O preço da eletricidade é composto por:",
+   "Não inclui as tarifas de acesso às redes reguladas pela ERSE.",
+   "as tarifas de acesso às redes a partir de 1 de janeiro de 2026;",
+   "Preço médio (€/MWh) do CIEG nas tarifas a vigorar a partir de 1 de janeiro de 2026, por componente:",
+   "Medidas de contenção tarifária",
+   "Preço Médio CIEG (UGS+URD)",
+   "– Diferencial de custo com a convergência tarifária das Regiões Autónomas dos Açores e da Madeira;",
+   "(PPEC – Plano de Promoção da Eficiência no Consumo de Energia, Zona Piloto e ajustamentos de faturação de UGS2);",
+   "ERSE - Tarifas e Preços de Energia Elétrica",
+   "ESTRUTURA DO PREÇO MÉDIO DE REFERÊNCIA DE VENDA A CLIENTES FINAIS",
+   "Conheça os tarifários PLUS",
+   "Consulte os preços da energia para o seu caso",
+   "Autoconsumo",
+   "Como posso ter direito a tarifa social?",
+   "Até 20 de Dezembro de cada ano a JAFPlus, informará os clientes sobre a opção da manutenção das condições desta Tarifa, para o ano seguinte.",
+   "Os valores apresentados têm como base as tarifas de acesso às redes reguladas pela ERSE para 2020.",
+   "A JAFPlus reserva-se o direito de, no início de cada ano civil, refletir no preço eventuais alterações às tarifas de acesso às redes.",
+   "Os preços da tabela já refletem desconto.",
+   "Popup casa | eletricidade | tarifa social",
+   "Os valores apresentados têm como base as tarifas de acesso às redes reguladas pela ERSE para 2021."
+  ],
+  "falhas": 0
+ },
+ "Logica Energy": {
+  "linhas": [
+   "Tarifários",
+   "Tarifa Social",
+   "Energia Excedente",
+   "CONSULTE OS NOSSOS TARIFÁRIOS"
+  ],
+  "falhas": 0
+ },
+ "Luzboa": {
+  "linhas": [
+   "....a preço a justo!",
+   "Tarifas",
+   "Consulte aqui a oferta tarifária para o segmento residencial e",
+   "Tarifários",
+   "Escolha a tarifa que mais se adequa ao seu dia a dia e faça parte da",
+   "Autoconsumo",
+   "Tem painéis solares e produz mais energia do que consome?",
+   "A Luzboa compra os seus excedentes."
+  ],
+  "falhas": 0
+ },
+ "Luzigás (Lusíada Energia)": {
+  "linhas": [
+   "2.Preços de energia mais competitivos",
+   "2. Preços de energia mais competitivos",
+   "TARIFÁRIO",
+   "TARIFÁRIOS",
+   "Explicaram-me bem os planos de tarifários que têm, e a partir daí foi muito rápido ser cliente, além de poupar sei que não sou mais um “numero”, pois já lhes pedi informações e estão sempre disponíveis e apesar do tratamento cordial dos colaboradores, sabem esclarecer as minhas duvidas."
+  ],
+  "falhas": 0
+ },
+ "MEO Energia": {
+  "linhas": [
+   "Liguem-me grátis",
+   "Fala com um especialista MEO e conhece a nossa melhor oferta"
+  ],
+  "falhas": 0
+ },
+ "Muon": {
+  "linhas": [
+   "Eletricidade 100% verde",
+   "Preço justo tarifário certo"
+  ],
+  "falhas": 0
+ },
+ "Nossa Energia": {
+  "linhas": [
+   "Tenha uma nova energia e escolha o melhor tarifário para si.",
+   "Promovemos a eficiência energética e oferecemos tarifários competitivos.",
+   "oferta",
+   "Autoconsumo"
+  ],
+  "falhas": 0
+ },
+ "Oeneo Energy": {
+  "linhas": [
+   "Adere de forma simples e com o melhor preço!",
+   "Reconhecemos que a instalação de painéis solares nem sempre é uma opção, especialmente para aqueles que vivem em prédios ou apartamentos alugados. Por isso, a OENEO Energy oferece soluções acessíveis e que atendem às necessidades de todos os consumidores, enquanto também cuidamos do meio ambiente.",
+   "Capacitar os consumidores com soluções energéticas inovadoras e acessíveis, promovendo a sustentabilidade e reduzindo a pegada de carbono para um futuro melhor e próspero.",
+   "Beneficie de tarifas competitivas e economize na sua conta de eletricidade.",
+   "Preços Mais Justos",
+   "Na Oeneo, fornecemos eletricidade a preços competitivos. A nossa abordagem centrada no cliente permite que beneficie diretamente das nossas soluções eficazes e inovadoras.",
+   "Oferecemos financiamento a 100% para a instalação de painéis solares e postos de carregamento para carros elétricos. Torne-se produtor e consumidor da sua própria energia, contribuindo para um futuro mais verde.",
+   "AQUISIÇÃO DE EXCEDENTES",
+   "O Seu Excedente,",
+   "Se gera mais energia do que consome, a Oeneo Energy compra o seu excedente. É uma forma eficaz de maximizar o retorno do seu investimento em soluções de energia renovável."
+  ],
+  "falhas": 0
+ },
+ "ODF Energia": {
+  "linhas": [
+   "Tarifas",
+   "verifique as nossas tarifas e preços.",
+   "“100% comprometidos com o meio ambiente + energia verde e limpa + oferta de serviço ajustado ao seu bolso”",
+   "Tarifa de",
+   "Com a energia da ODF poderemos mover o mundo! Verifique os nossos preços e esqueça as surpresas nas suas faturas.",
+   "Conheça nossas tarifas"
+  ],
+  "falhas": 0
+ },
+ "Ynerluz (Petrotermica)": {
+  "linhas": [
+   "Transparência total nos preços, sem custos ocultos",
+   "Tarifas flexíveis e transparentes",
+   "Na Ynerluz, ajustamos as tarifas ao perfil da sua empresa, garantindo custos previsíveis e sem surpresas. Otimiza o consumo energético e melhora a eficiência financeira do seu negócio.",
+   "Formada por profissionais independentes que atuam como representantes comerciais da marca, promovendo e vendendo nossos produtos e serviços, com o apoio direto de nossa equipa.",
+   "Condomínios residenciais e comerciais, temos soluções que visam a redução dos custos energéticos nas áreas comuns, através da otimização tarifária.",
+   "Carregue 20€ e Ganhe + 10€!",
+   "A tua primeira experiência na mobilidade elétrica pode começar com vantagem imediata. Ao aderires à App Ynerluz e carregares saldo, oferecemos-te 10€ extra em energia.",
+   "Descontamos 50% do valor da energia da componente CEME em cada carregamento até esgotares os 10€ de bónus.",
+   "O limite máximo da oferta são 10€.",
+   "Campanha válida até 30/06/2026.",
+   "Campanha não acumulável com outras em vigor.",
+   "Preços de Referência"
+  ],
+  "falhas": 0
+ },
+ "Portulogos": {
+  "linhas": [
+   "Tarifas",
+   "Tarifas de Eletricidade",
+   "Tarifas de Gás",
+   "Trabalhamos arduamente para garantir que as necessidades energéticas sejam atendidas de forma responsável, promovendo um futuro mais sustentável. Combinamos inovação tecnológica com práticas ecológicas para oferecer soluções energéticas eficientes e amigas do ambiente",
+   "de contratar energia 100% verde."
+  ],
+  "falhas": 0
+ },
+ "Nabalia (Propensalternativa)": {
+  "linhas": [
+   "Tarifas",
+   "Tarifas de acesso",
+   "melhor tarifa",
+   "Veja as tarifas",
+   "Tarifas personalizadas",
+   "Receba a melhor oferta",
+   "tarifa que melhor adapta",
+   "Saiba como preparar a estratégia energética da sua empresa para 2027. Descubra como controlar custos, analisar consumos e escolher o tarifário de eletricidade mais adequado.",
+   "Mercado energético: o que é o OMIP e como influencia os preços da eletricidade",
+   "Descubra o que é o OMIP, como funciona o mercado de futuros de eletricidade e de que forma influencia os preços da energia e os custos das empresas em Portugal.",
+   "Subida do preço dos combustíveis em Portugal e impacto nos custos energéticos das empresas",
+   "O preço da gasolina e do gasóleo voltou a subir em Portugal, aumentando a pressão sobre os custos das empresas. Saiba o que está por detrás desta subida, como a evolução dos mercados energéticos pode afetar a atividade empresarial e por que motivo é importante rever os custos de energia.",
+   "Com o último trimestre do ano em curso, outubro pode ser uma boa altura para avaliar o contrato de energia da sua empresa. Saiba o que deve analisar antes de mudar de comercializadora e como encontrar um tarifário adaptado ao seu perfil de consumo.",
+   "Outubro é um bom momento para rever os custos de energia da sua empresa e preparar os próximos meses. Saiba como analisar o contrato de eletricidade, identificar oportunidades de poupança e encontrar um tarifário mais ajustado ao seu perfil de consumo com a Nabalia Energia.",
+   "O mercado internacional do gás natural pode influenciar os custos de energia das empresas portuguesas. Descubra como a volatilidade energética, os acontecimentos geopolíticos e a escolha do tarifário certo podem contribuir para uma gestão energética mais eficiente com a Nabalia Energia."
+  ],
+  "falhas": 0
+ },
+ "Repsol": {
+  "linhas": [
+   "Tarifas Eletricidade e Gás Natural",
+   "Consiga um preço fixo no kWh durante 12 meses",
+   "Poupe no kWh, no combustível e no gás, com as tarifas da Repsol.",
+   "Liguem-me grátis",
+   "Ao preencher este formulário, entraremos em contacto consigo para lhe fazer chegar a nossa oferta de Eletricidade e Gás.",
+   "Conheça a nossa nova oferta de eletricidade e gás",
+   "Tarifa Viva Mais Eletricidade e Gás",
+   "Preço kWh fixo durante 12 meses",
+   "Consegue 20% desconto no kWh",
+   "3% do valor da fatura em saldo",
+   "€",
+   "Ver tarifa",
+   "Tarifa Viva Mais Eletricidade",
+   "2% do valor da fatura em saldo",
+   "Tarifa Viva Mais Gás",
+   "Consegue 15% desconto no kWh",
+   "10 % do valor total do carregamento",
+   "Adeque as tarifas às suas necessidades, hábitos e consumos",
+   "*Este ciclo apenas existe na contratação do tarifário indexado",
+   "Descubra a tarifa certa para si",
+   "Tarifa Simples ou Bi-Horária: qual escolher?",
+   "Escolha a tarifa que melhor se adapta ao seu consumo, para uma poupança na sua fatura",
+   "Tarifa Simples",
+   "Tarifa Bi-Horária",
+   "Descubra a nossa oferta de eletricidade para empresas e diminua a fatura de energia.",
+   "Ganhe até 60€ por recomendar a Repsol",
+   "Quais são as diferenças entre as tarifas Viva Mais da Repsol?",
+   "tarifas Viva Mais",
+   "preços do kWh fixos durante 12",
+   "e diferentes descontos e benefícios:",
+   "Viva Mais Eletricidade e Gás: 20% de desconto no kWh, 20 cênt./litro em combustível e 3% do valor da fatura em saldo.",
+   "Viva Mais Eletricidade: 20% de desconto no kWh, 15 cênt./litro em combustível e 2% do valor da fatura em saldo.",
+   "Viva Mais Gás: 15% de desconto no kWh, 10 cênt./litro em combustível e 10% do valor total dos carregamentos elétricos.",
+   "Preço do kWh fixo durante 12 meses",
+   "Desconto no kWh",
+   "20 %",
+   "15 %",
+   "Desconto em combustível*",
+   "3 %",
+   "2 %",
+   "1 %",
+   "20 % do valor total",
+   "15 % do valor total",
+   "10 % do valor total",
+   "60,98 €",
+   "40,35 €",
+   "21,77 €",
+   "Contratar eletricidade e gás natural em conjunto permite centralizar os dois serviços no mesmo comercializador e beneficiar de vantagens associadas a uma tarifa combinada.",
+   "tarifa Viva Mais Eletricidade e Gás",
+   ", pode usufruir de 20% de desconto no kWh, 20 cênt./litro em combustível e 3% do valor da fatura em saldo, de acordo com as condições comerciais aplicáveis.",
+   "As tarifas de eletricidade e gás da Repsol têm fidelização?",
+   "As condições de fidelização dependem do plano contratado e devem ser consultadas nas respetivas condições comerciais. Antes de contratar, consulte as condições específicas da tarifa de eletricidade e/ou gás natural escolhida.",
+   "Como escolher a melhor tarifa de eletricidade e gás para a minha casa?",
+   "escolher a melhor tarifa de eletricidade e gás natural",
+   ", deve considerar os seus consumos de energia, o preço do kWh, a potência contratada, os termos fixos e os descontos disponíveis.",
+   "Se utiliza eletricidade e gás natural, uma tarifa combinada pode ser uma opção vantajosa. Se apenas necessita de um dos serviços, pode optar por uma tarifa individual.",
+   "Que descontos e benefícios oferecem as tarifas de eletricidade e gás da Repsol?",
+   "As tarifas Viva Mais da Repsol oferecem descontos no consumo de eletricidade e/ou gás natural, além de vantagens associadas à mobilidade e à acumulação de saldo. Note que os descontos e benefícios estão sujeitos às condições comerciais de cada tarifa. Ainda assim, eis algumas ofertas disponíveis:",
+   "Até 20% de desconto no kWh de energia.",
+   "Até 20 cêntimos de desconto por litro de combustível.",
+   "Até 3% do valor da fatura em saldo.",
+   "Ofertas de parceiros",
+   "e outros descontos Repsol.",
+   "Para mudar para a Repsol, basta escolher uma tarifa de eletricidade e/ou gás natural e iniciar o processo de contratação. Para"
+  ],
+  "falhas": 0
+ },
+ "Usenergy": {
+  "linhas": [
+   "Descubra quais as Tarifas que se adaptam melhor às suas necessidades.",
+   "Ligue-nos grátis"
+  ],
+  "falhas": 0
+ },
+ "Volton": {
+  "linhas": [
+   "Composição das Tarifas",
+   "Tarifários",
+   "Gás Natural é a alternativa natural com um menor impacto no ambiente e é a fonte de energia com a tarifa mais baixa.",
+   "Na Volton, promovemos um consumo de energia mais inteligente, sustentável e alinhado com as recomendações da ERSE e da DGEG.",
+   "Apoiamos a instalação de Unidades de Produção para Autoconsumo (UPAC), permitindo que produza a sua própria energia solar e reduza a sua fatura.",
+   "Autoconsumo Individual e Coletivo",
+   "Apoiamos projetos de Autoconsumo Individual (AI) e Autoconsumo Coletivo (ACC), adaptados às necessidades de particulares e empresas.",
+   "Apoiamos a constituição e licenciamento de Comunidades de Energia Renovável (CER), promovendo a partilha de energia entre vizinhos e empresas.",
+   "Promovemos a digitalização e a gestão inteligente da procura de energia, otimizando o consumo e reduzindo desperdícios."
+  ],
+  "falhas": 0
+ },
+ "ZUG Power": {
+  "linhas": [
+   "Tarifas",
+   "Tarifas de Acesso às Redes",
+   "Simulador de Preços ERSE",
+   "A cara da Zug Power: ajuda-o a escolher a tarifa certa para a sua empresa.",
+   "Um preço à medida da sua empresa, sem surpresas na fatura.",
+   "Ver tarifas de luz"
+  ],
+  "falhas": 0
+ },
+ "Dourogás": {
+  "linhas": [
+   "As nossas ofertas",
+   "Novo Tarifário Mais Poupança",
+   "imediata no preço do gás",
+   "Preços de referência"
+  ],
+  "falhas": 0
+ },
+ "Naturgy (G.N. Comercializadora)": {
+  "linhas": [
+   "6.400 M€",
+   "Promovemos la transparencia informativa, la comunicación responsable, veraz, eficaz, íntegra y puntual y, para ello, proporcionamos periódicamente información financiera y no financiera.",
+   "-14%",
+   "95%",
+   "17.689 M€",
+   "Naturgy mejora su beneficio neto un 5% en los nueve primeros meses de 2026"
+  ],
+  "falhas": 0
+ },
+ "SU Eletricidade": {
+  "linhas": [
+   "ERSE atualiza a tarifa de energia do mercado regulado a partir de 1 de outubro de 2026",
+   "Tarifa regulada de eletricidade atualizada a partir de 1 de outubro de 2026, com um aumento médio de 0,0057 €/kWh no preço da energia"
+  ],
+  "falhas": 0
+ },
+ "A CELER": {
+  "linhas": [
+   "Tarifários",
+   "Organizamos atividades e eventos culturais que enriquecem a vida comunitária, promovendo a arte e a cultura em Rebordosa."
+  ],
+  "falhas": 0
+ },
+ "Casa do Povo de Valongo do Vouga": {
+  "falhas": 1
+ },
+ "Coop. Eléctrica de Vilarinho": {
+  "falhas": 1
+ },
+ "Coop. Eléctrica de Loureiro": {
+  "falhas": 1
+ },
+ "Cooproriz": {
+  "falhas": 1
+ },
+ "A Lord": {
+  "falhas": 1
+ },
+ "Coop. Eléctrica S. Simão de Novais": {
+  "falhas": 1
+ },
+ "EDA (Açores)": {
+  "falhas": 1
+ },
+ "EEM (Madeira)": {
+  "linhas": [
+   "Tarifários",
+   "Opções tarifárias (BTN)",
+   "Tarifa social",
+   "IVA – Taxa Intermédia - 12%",
+   "IVA – Taxa Reduzida - 4%",
+   "Histórico de Tarifários",
+   "Autoconsumo (UPAC)",
+   "Evolução mensal do mix da oferta e das emissões de CO2",
+   "Evolução trimestral do mix da oferta e das emissões de CO2 na RAM",
+   "Evolução anual do mix da oferta e das emissões de CO2"
+  ],
+  "falhas": 0
+ },
+ "Junta Freg. Cortes do Meio": {
+  "falhas": 1
+ },
+ "Floene – gás regulado (Beiragás, Dianagás, Duriensegás, Medigás, Paxgás, Tagusgás)": {
+  "linhas": [
+   "Preços regulados e estáveis",
+   "As tarifas são definidas pela entidade reguladora, garantindo preços mais estáveis e menos sujeitos às flutuações do mercado.",
+   "Os preços e condições são estabelecidos de forma clara e transparente, permitindo-lhe compreender diretamente os custos associados ao serviço.",
+   "Tarifários competitivos",
+   "Os tarifários são altamente competitivos, sendo na maior parte dos casos a opção mais económica para o consumidor.",
+   "Tarifários de mercado",
+   "Tarifas transitórias de Venda a Clientes Finais em Baixa Pressão até 10.000 m3/ano (a partir de 01-10-2026)",
+   "Valor a pagar em função do consumo de energia, calculado com base em leitura obtida no contador, ou por estimativa e acertos a que haja lugar. É definido em Euros/kWh.",
+   "(€/kWh)",
+   "Termo tarifário fixo",
+   "(€/dia)",
+   "Valores sem IVA. À componente correspondente à tarifa de acesso no termo fixo é aplicada a taxa reduzida de IVA.",
+   "Tarifas sociais de venda a clientes finais em baixa pressão até 10.000 m3/ano (a partir de 01-10-2026)",
+   "Energia (€/kWh)",
+   "Termo tarifário fixo (€/dia)",
+   "está a reduzir em 16% as emissões de Dióxido de Carbono (CO2) para a atmosfera"
+  ],
+  "falhas": 0
+ },
+ "Gás SU": {
+  "linhas": [
+   "Tarifas",
+   "Tarifário",
+   "Tarifa social",
+   "Pode contratar ou beneficiar da tarifa social de gás natural",
+   "A Tarifa Social de gás natural é um apoio social que permite, às famílias em situação vulnerável e que a ela tenham direito, beneficiar de um desconto na Tarifa de Acesso às redes.",
+   "Saiba quais são as condições de acesso à tarifa social, como é atribuída, o que pode fazer se não lhe foi atribuída aqui e quanto poderá poupar na fatura."
+  ],
+  "falhas": 0
+ },
+ "CUR Gás Natural (Lisboagás, Lusitaniagás, Setgás)": {
+  "linhas": [
+   "A comercialização no mercado regulado é desenvolvida pelos Comercializadores de Último Recurso (CUR's). Os CUR's aplicam o regime de tarifas e preços definidos e publicados pela ERSE (Entidade Reguladora dos Serviços Energéticos) para clientes com consumos de gás natural até 10.000 m³ por ano."
+  ],
+  "falhas": 0
+ },
+ "Sonorgás": {
+  "linhas": [
+   "Campanha futuro sustentável",
+   "Quando combinado com soluções elétricas, como bombas de calor ou painéis solares térmicos, o gás torna-se um",
+   "Sonorgas promove recolha solidária em parceria com a Cruz Vermelha Portuguesa",
+   "A Sonorgas promoveu uma recolha solidária de bens nas suas instalações, em parceria com a delegação de Vila Pouca de Aguiar da",
+   "Tarifa social"
+  ],
+  "falhas": 0
+ },
+ "Goldenergy · venda de excedentes": {
+  "linhas": [
+   "Venda de Excedentes",
+   "Com painéis solares,",
+   "pode gerar a sua própria eletricidade 100% verde.",
+   "Tarifário fixo",
+   "0,025€ por cada kWh",
+   "Preço igual em todas as horas e em qualquer dia.",
+   "Tarifário indexado",
+   "Preço Variável * + 0% de custo de gestão",
+   "Preço indexado ao Mercado Ibérico de Eletricidade",
+   "*Aos preços do Mercado Ibérico de Eletricidade OMIE, aplicam-se em primeiro lugar os encargos mensais variáveis (inclui desvios de produção e sobrecustos) e sobre esse preço aplica-se o custo de gestão.",
+   "Preços quarto-horários publicados pelo OMIE (Operador de Mercado Elétrico), para o mercado português excluindo os descontos dos encargos mensais.",
+   "Como fazer a venda de excedente de energia solar?",
+   "Ter painéis solares com uma potência instalada inferior a 10 kW.",
+   "a poupança com a sua instalação dos nosssos painéis solares.",
+   "Obter o certificado de registo da sua instalação de autoconsumo, no Portal da DGEG (Direção Geral de Energia e Geologia).",
+   "os documentos pedidos e formalizar o contrato de compra e venda de energia excedente.",
+   "Autorizo a Goldenergy a recolher e utilizar os meus dados para comunicação de outras ofertas/campanhas comerciais.",
+   "Vantagens da oferta Goldenergy",
+   "Oferta integrada",
+   "Com a venda e instalação de painéis solares.",
+   "Cada vez mais consumidores estão a investir na instalação de painéis solares para autoconsumo em Portugal.",
+   "Se ainda não tem painéis solares,",
+   "a nossa oferta e veja quanto pode poupar na sua fatura de eletricidade e receber pelo excedente de energia.",
+   "O que são excedentes de produção?",
+   "Quando tem painéis solares instalados, existem momentos em que está a produzir mais energia do que aquela que está a gastar. Toda essa energia é chamada de \"excedentes de produção\" e é injetada na rede elétrica.",
+   "Como consigo saber quais são os meus excedentes de produção?",
+   "Quando instalou painéis solares, o operador de redes (a E-Redes) deve ter instalado um",
+   "Mesmo com painéis solares eu pago eletricidade em determinadas horas. Não posso descontar aqui a energia que injeto na rede?",
+   "Que documentos são necessários para começar a vender os meus excedentes?",
+   "como abrir atividade nas Finanças para a venda de excedentes",
+   "Os tarifários já incluem IVA?",
+   "Não, os preços apresentados estão sem IVA.",
+   "Se optar pelo tarifário indexado, onde posso consultar os preços médios diários?",
+   "Neste caso, o valor que lhe é pago pelos excedentes de produção depende dos valores de mercado. Pode consultar os preços atuais e analisar o histórico a partir do portal do",
+   "As autofaturas são emitidas a cada 3 meses, na terceira semana do primeiro mês de cada trimestre, depois de contabilizados todos os excedentes de produção. Esta data pode sofrer alterações no caso de o",
+   "Os pagamentos são feitos também de 3 em 3 meses, aproximadamente 15 dias depois da emissão da autofatura. Se o valor for abaixo de 5€, acumula até ao trimestre seguinte.",
+   "Tenho uma microprodução com potência instalada superior a 10 kW. Posso aderir à venda de excedentes?",
+   "Lamentamos, mas não. Só podemos aceitar unidades de produção para autoconsumo com potência igual ou inferior a 10 kW.",
+   "Se deixar de ser nosso cliente, os tarifários a aplicar passam a ser os gerais:",
+   "- Se optou pelo Tarifário Fixo, será aplicado o valor de 0,01€/kWh;",
+   "- No caso do Tarifário Indexado, os custos de gestão passam para 35%.",
+   "Posso mudar de tarifário, do indexado para o fixo e vice-versa, em qualquer altura?",
+   "Mais ou menos. É possível mudar de tarifário, mas só trimestralmente. Se o quiser fazer, deve comunicar à Goldenergy até ao último dia do mês do trimestre anterior.",
+   ": Se quiser mudar de tarifário no trimestre de abril, maio e junho, deve comunicar-nos essa decisão até 31 de março.",
+   "Quer aderir? Nós ligamos, grátis 🙂"
+  ],
+  "falhas": 0
+ },
+ "MEO": {
+  "linhas": [
+   "Com acesso a ofertas exclusivas."
+  ],
+  "falhas": 0
+ },
+ "NOS": {
+  "linhas": [
+   "Deixa o teu número e nós ligamos grátis",
+   "Estes dados serão utilizados para o conhecer melhor e enviar propostas de produtos e serviços, informação acerca de temas da sua preferência, benefícios ou promoções. Estes dados são guardados por um período máximo de 24 meses, caso não tenha ou não venha a celebrar um contrato com a NOS.",
+   "Liguem-me grátis",
+   "Acumula até €100 em Cartão Continente e poupa em",
+   "descontos até 50%",
+   "256GB",
+   "€1.499,99",
+   "€",
+   "-€",
+   "Ou €26/mês x 36 meses + €113,99 entrada",
+   "€479,99",
+   "Ou €11/mês x 24 meses + €75,99 entrada",
+   "€1.139,99",
+   "Ou €28/mês x 36 meses + €71,99 entrada",
+   "128GB",
+   "€369,99",
+   "Ou €9/mês x 24 meses + €33,99 entrada",
+   "512GB",
+   "Ou €25/mês x 36 meses + €199,99 entrada",
+   "€449,99",
+   "Ou €12/mês x 24 meses + €61,99 entrada",
+   "€1.039,99",
+   "Ou €27,5/mês x 24 meses + €69,99 entrada",
+   "€909,99",
+   "Ou €17/mês x 36 meses + €157,99 entrada",
+   "€329,99",
+   "Ou €11/mês x 12 meses + €47,99 entrada",
+   "Ou €17/mês x 12 meses + €55,99 entrada",
+   "€249,99",
+   "€429,99",
+   "Ou €7,5/mês x 24 meses + €48,99 entrada",
+   "€49,99",
+   "€169,99",
+   "Ou €2,5/mês x 24 meses + €29,99 entrada",
+   "Conhece todas as ofertas em pacotes e tarifários NOS",
+   "Tarifário para telemóvel Ilimitado​",
+   "Nesta Black Friday garante dados Ilimitados com 48% de desconto.",
+   "Tarifário Net Móvel Ilimitado​",
+   "Aproveita o desconto e navega na internet móvel da NOS sem preocupações.",
+   "Adere a um Alarme Inteligente NOS Securitas com um desconto de €5/mês",
+   "Ver tarifários móveis",
+   "Combina o teu pacote NOS com a Galp e o Continente e podes poupar mais de €600 por ano",
+   "Queres aderir? Ligamos grátis",
+   "Adere a um tarifário NOS",
+   "Subscreva e receba 1 mês de Panda+ grátis, seguido de mensalidades a 1,99€/mês para sempre."
+  ],
+  "falhas": 0
+ },
+ "Vodafone": {
+  "linhas": [
+   "Adere ao Tv Net Voz + 2 Móveis a €62 com 24 meses de Amazon Prime e Netflix",
+   "Poupa até €975",
+   "Última oportunidade nas melhores marcas com descontos imperdíveis",
+   "Descontos imperdíveis",
+   "Tarifários Móveis",
+   "Black Friday é ter tudo ilimitado por apenas €13/mês: dados, minutos e SMS + Google One incluído, no tarifário Red Infinity.",
+   "Poupa até €260",
+   "Em tecnologia Samsung com grandes descontos, agora por ainda menos pontos Clube Viva.",
+   "A Black Friday também é para ti. Conhece já a tua oferta exclusiva e personalizada.",
+   "Adere a um pacote fibra e recebe um voucher de €150 para comprares as tuas prendas de Natal na Loja Online Vodafone.",
+   "€{{currencyNumber(binding.price)}}",
+   "€{{currencyNumber(pricePerNumber)}}",
+   "€{{currencyNumber(discountTimePrice)}}",
+   "€{{currencyNumber(binding.previousPrice)}}/mês",
+   "Convida os teus amigos para a fibra da Vodafone e recebe até €70 por cada amigo que aderir. Quanto mais amigos convidares, mais podes ganhar.",
+   "Aproveita a Black Friday para aderires à Net Móvel desde €20/mês durante 6 meses e recebe um voucher de €150 para usar na Loja Online.",
+   "Samsung com grandes descontos, agora por ainda menos pontos Clube Viva.",
+   "Como encontrar as melhores ofertas da Black Friday em Portugal",
+   "911691200 (taxação à tarifa rede móvel Vodafone) | 16912 (tarifa aplicável e outras linhas de contacto"
+  ],
+  "falhas": 0
+ },
+ "DIGI": {
+  "linhas": [
+   "Net 500 Mbps",
+   "Melhorámos os nossos tarifários móveis",
+   "Liberdade é desfrutar do nosso melhor preço",
+   "Na DIGI não temos campanhas exclusivas ou promoções. Oferecemos-te o nosso melhor preço desde o primeiro dia, quer sejas um novo cliente ou já estejas connosco.",
+   "(grátis a partir da rede DIGI) ou através das nossas redes sociais:"
+  ],
+  "falhas": 0
+ },
+ "NOWO": {
+  "linhas": [
+   "TARIFÃRIOS DIGI",
+   "Consulte os valores de velocidade de acesso Ã Internet, de acordo com o Regulamento (UE) n.Âº 2015/2120 (Neutralidade de Rede), nas secÃ§Ãµes 9 e 11 das CondiÃ§Ãµes de Oferta de ServiÃ§o. As velocidades de internet podem variar consoante a zona de cobertura",
+   "NET 250 Mbps",
+   "50GB",
+   "200GB",
+   "VÃª as tuas ofertas",
+   "ofertas:",
+   "Tens acesso ao melhor preço desde o primeiro dia, quer sejas um novo cliente ou já estejas connosco.",
+   "Oferta de 1 mÃªs. Sem compromisso.",
+   "Acede já à tua Área de Cliente para ativares este serviço com a 1ª mensalidade grátis.",
+   "Mensalidade: €4,00/mês",
+   "Apoio a Cliente: 210850083 (chamada para rede fixa nacional) | 16800 (tarifas disponíveis para consulta"
+  ],
+  "falhas": 0
+ },
+ "Amigo (Vodafone)": {
+  "falhas": 1
+ },
+ "UZO": {
+  "linhas": [
+   "Net Fibra rápida, internet móvel 5G e TV com tudo a que tens direito? É o mínimo. Adere já aos melhores pacotes e tarifários da UZO.",
+   "Móvel 5G desde €5/mês",
+   "Ver tarifários móveis",
+   "€15",
+   "É o mínimo. Net Fibra 1Gbps.",
+   "€25",
+   "Com 1 cartão 100GB",
+   "€22/mês",
+   "100GB",
+   "Net Fibra + Móvel 100GB",
+   "€20,00",
+   "1 Gbps",
+   "Inclui desconto €3/mês em cada cartão adicional",
+   "Net Fibra + Móvel 100GB + TV",
+   "€25,00",
+   "Tarifários para telemóvel UZO",
+   "Desconto especial",
+   "100GB sem fidelização",
+   "€5,00",
+   "100 GB",
+   "Inclui desconto €3/mês",
+   "€7,00",
+   "Net Fibra 1Gbps",
+   "Rede móvel cobre 99,9% da população portuguesa. Net Móvel 5G incluída em todos os tarifários.",
+   "Aderir a ofertas exclusivas",
+   "Mudar de tarifário",
+   "Pedir cartão grátis"
+  ],
+  "falhas": 0
+ },
+ "Starlink": {
+  "linhas": [
+   "Descontos no serviço Starlink Residencial estão disponíveis em áreas selecionadas. Registo até 30 de novembro.",
+   "Introduza a sua morada para ver os planos e os preços.",
+   "45 €"
+  ],
+  "falhas": 0
+ },
+ "SMAS Sintra": {
+  "falhas": 1
+ }
+}
