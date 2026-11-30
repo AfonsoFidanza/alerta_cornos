@@ -237,6 +237,10 @@ fontes:
 - nome: Starlink
   categoria: Internet/TV
   url: https://www.starlink.com/pt
+- nome: SMAS Sintra
+  categoria: Água
+  url: https://www.smas-sintra.pt/
+  padrao: "tarif|€|pre[cç]o|escal[aã]o|m3|m³"
 
 # Agregadores registados na ERSE sem site de consumidor conhecido (vigiados através do registo da ERSE).
 # Se algum tiver uma página de compra de excedentes, acrescenta-a acima.
@@ -246,8 +250,3 @@ fontes:
 #   Power Plus II · Gesternova · Infratrading · Resultbest · Gesto · Energya VM · TotalEnergies Gas & Power
 #   Bling Smart · Engie Comercialização de Energia · River-Energy · Frontrow · EDP GEM · EDP SA
 #   Iberdrola Energía España · Endesa Generación
-#
-# Água: depende do município. Acrescenta a página de tarifas da tua entidade gestora, ex.:
-# - nome: EPAL (Lisboa)
-#   categoria: Água
-#   url: https://www.epal.pt/

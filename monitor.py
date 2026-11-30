@@ -2,6 +2,8 @@
 import json
 import os
 import re
+from datetime import datetime
+from zoneinfo import ZoneInfo
 from pathlib import Path
 
 import requests
@@ -103,6 +105,7 @@ def main() -> None:
     fontes = yaml.safe_load((BASE / "fontes.yaml").read_text("utf-8"))["fontes"]
     estado = json.loads(ESTADO.read_text("utf-8")) if ESTADO.exists() else {}
 
+    ok, falhas, alteracoes = 0, [], []
     for f in fontes:
         nome, url = f["nome"], f["url"]
         info = estado.setdefault(nome, {})
@@ -113,10 +116,12 @@ def main() -> None:
         except Exception as e:
             info["falhas"] = info.get("falhas", 0) + 1
             print(f"✗ {nome}: {e}")
+            falhas.append(nome)
             if info["falhas"] == 3:  # avisa uma vez, ao fim de 3 falhas seguidas
                 notificar(f"⚠️ Não consigo ler: {nome}", f"{e}"[:300] + "\nVerifica o URL em fontes.yaml.", url, 2)
             continue
 
+        ok += 1
         anterior = info.get("linhas")
         estado[nome] = {"linhas": linhas, "falhas": 0}
         if anterior is None:
@@ -134,7 +139,17 @@ def main() -> None:
         extra = len(novas) + len(saiu) - len(partes)
         if extra > 0:
             partes.append(f"… e mais {extra} alterações")
+        alteracoes.append(nome)
         notificar(f"🔔 {f.get('categoria', '')} · {nome}".strip(" ·"), "\n".join(partes), url, 4)
+
+    # Resumo: todos os dias às 9h (Lisboa) e sempre que corres à mão — prova que está viva
+    agora = datetime.now(ZoneInfo("Europe/Lisbon"))
+    if os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch" or agora.hour == 9:
+        msg = f"{ok} de {len(fontes)} páginas lidas com sucesso.\n"
+        msg += f"Alterações nesta verificação: {len(alteracoes)}" + (f" ({', '.join(alteracoes)})" if alteracoes else "") + "\n"
+        if falhas:
+            msg += f"Não consegui ler: {', '.join(falhas)}"
+        notificar(f"✅ Vigia de preços a funcionar · {agora:%d/%m %H:%M}", msg, None, 2)
 
     ESTADO.write_text(json.dumps(estado, ensure_ascii=False, indent=1), "utf-8")
     if "b" in _PW:
