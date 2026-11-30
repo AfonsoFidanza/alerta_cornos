@@ -117,8 +117,6 @@ def main() -> None:
             info["falhas"] = info.get("falhas", 0) + 1
             print(f"✗ {nome}: {e}")
             falhas.append(nome)
-            if info["falhas"] == 3:  # avisa uma vez, ao fim de 3 falhas seguidas
-                notificar(f"⚠️ Não consigo ler: {nome}", f"{e}"[:300] + "\nVerifica o URL em fontes.yaml.", url, 2)
             continue
 
         ok += 1
@@ -142,9 +140,9 @@ def main() -> None:
         alteracoes.append(nome)
         notificar(f"🔔 {f.get('categoria', '')} · {nome}".strip(" ·"), "\n".join(partes), url, 4)
 
-    # Resumo: todos os dias às 9h (Lisboa) e sempre que corres à mão — prova que está viva
+    # Resumo: só quando corres à mão no separador Actions (para testar)
     agora = datetime.now(ZoneInfo("Europe/Lisbon"))
-    if os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch" or agora.hour == 9:
+    if os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch":
         msg = f"{ok} de {len(fontes)} páginas lidas com sucesso.\n"
         msg += f"Alterações nesta verificação: {len(alteracoes)}" + (f" ({', '.join(alteracoes)})" if alteracoes else "") + "\n"
         if falhas:
