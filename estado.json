@@ -233,7 +233,7 @@
   "falhas": 0
  },
  "Axpo": {
-  "falhas": 1
+  "falhas": 2
  },
  "A Eléctrica Moreira de Cónegos": {
   "linhas": [
@@ -243,7 +243,7 @@
   "falhas": 0
  },
  "Capwatt": {
-  "falhas": 1
+  "falhas": 2
  },
  "CB Power": {
   "linhas": [
@@ -253,13 +253,13 @@
   "falhas": 0
  },
  "Cepsa": {
-  "falhas": 1
+  "falhas": 2
  },
  "Holaluz (Clidomer)": {
-  "falhas": 1
+  "falhas": 2
  },
  "CEVE": {
-  "falhas": 1
+  "falhas": 2
  },
  "Coopérnico": {
   "linhas": [
@@ -336,19 +336,19 @@
  },
  "Eni Plenitude": {
   "linhas": [
-   "Black Days: congele a sua luz com o nosso melhor preço fixo durante 3 anos.",
-   "Contrate Fácil Plus 36 Meses a 0,148 €/kWh (sem impostos)* e esqueça os aumentos da eletricidade nos próximos 3 anos!",
+   "Congele a sua luz com o nosso melhor preço fixo durante 3 anos.",
+   "Contrate Fácil Plus 36 Meses a 0,137 €/kWh (sem impostos)* e esqueça os aumentos da eletricidade nos próximos 3 anos!",
    "mesmo custo por kWh",
    "único preço",
    "Ver a oferta",
-   "* Preço sem impostos (0,182348 €/kWh com impostos). Tarifa fixa nos preços de potência e kWh; encargos regulados e impostos sujeitos a variação.",
+   "* Preço sem impostos (0,169350 €/kWh com impostos). Tarifa fixa nos preços de potência e kWh; encargos regulados e impostos sujeitos a variação.",
    "Luz barata e 3 anos sem preocupações com o seu preço.",
-   "0,148250 €/kWh",
-   "(0,182348 €/kWh taxas incluídas).",
+   "0,137683 €/kWh",
+   "(0,169350 €/kWh taxas incluídas).",
    "melhor preço fixo",
    "Pague o mesmo por kWh a qualquer hora.",
-   "0,189752 €/kWh",
-   "(0,233395 €/kWh taxas incluídas).",
+   "0,199927 €/kWh",
+   "(0,245911 €/kWh taxas incluídas).",
    "Duas energias com preços fixos todo o ano.",
    "0,112242 €/kWh",
    "(0,138058 €/kWh taxas incluídas).",
@@ -373,7 +373,7 @@
   "falhas": 0
  },
  "EZU (Ezurimbol)": {
-  "falhas": 1
+  "falhas": 2
  },
  "Fortia": {
   "linhas": [
@@ -673,7 +673,7 @@
   "falhas": 0
  },
  "Iberdrola": {
-  "falhas": 1
+  "falhas": 2
  },
  "JAFplus": {
   "linhas": [
@@ -747,7 +747,6 @@
  },
  "MEO Energia": {
   "linhas": [
-   "Liguem-me grátis",
    "Fala com um especialista MEO e conhece a nossa melhor oferta"
   ],
   "falhas": 0
@@ -792,7 +791,7 @@
    "Com a energia da ODF poderemos mover o mundo! Verifique os nossos preços e esqueça as surpresas nas suas faturas.",
    "Conheça nossas tarifas"
   ],
-  "falhas": 0
+  "falhas": 1
  },
  "Ynerluz (Petrotermica)": {
   "linhas": [
@@ -977,25 +976,25 @@
   "falhas": 0
  },
  "Casa do Povo de Valongo do Vouga": {
-  "falhas": 1
+  "falhas": 2
  },
  "Coop. Eléctrica de Vilarinho": {
-  "falhas": 1
+  "falhas": 2
  },
  "Coop. Eléctrica de Loureiro": {
-  "falhas": 1
+  "falhas": 2
  },
  "Cooproriz": {
-  "falhas": 1
+  "falhas": 2
  },
  "A Lord": {
-  "falhas": 1
+  "falhas": 2
  },
  "Coop. Eléctrica S. Simão de Novais": {
-  "falhas": 1
+  "falhas": 2
  },
  "EDA (Açores)": {
-  "falhas": 1
+  "falhas": 2
  },
  "EEM (Madeira)": {
   "linhas": [
@@ -1013,7 +1012,7 @@
   "falhas": 0
  },
  "Junta Freg. Cortes do Meio": {
-  "falhas": 1
+  "falhas": 2
  },
  "Floene – gás regulado (Beiragás, Dianagás, Duriensegás, Medigás, Paxgás, Tagusgás)": {
   "linhas": [
@@ -1221,7 +1220,7 @@
   "falhas": 0
  },
  "Amigo (Vodafone)": {
-  "falhas": 1
+  "falhas": 2
  },
  "UZO": {
   "linhas": [
@@ -1257,13 +1256,12 @@
  },
  "Starlink": {
   "linhas": [
-   "Descontos no serviço Starlink Residencial estão disponíveis em áreas selecionadas. Registo até 30 de novembro.",
    "Introduza a sua morada para ver os planos e os preços.",
    "45 €"
   ],
   "falhas": 0
  },
  "SMAS Sintra": {
-  "falhas": 1
+  "falhas": 2
  }
 }
