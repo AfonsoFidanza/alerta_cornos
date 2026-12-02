@@ -233,7 +233,7 @@
   "falhas": 0
  },
  "Axpo": {
-  "falhas": 2
+  "falhas": 3
  },
  "A Eléctrica Moreira de Cónegos": {
   "linhas": [
@@ -243,7 +243,7 @@
   "falhas": 0
  },
  "Capwatt": {
-  "falhas": 2
+  "falhas": 3
  },
  "CB Power": {
   "linhas": [
@@ -253,13 +253,13 @@
   "falhas": 0
  },
  "Cepsa": {
-  "falhas": 2
+  "falhas": 3
  },
  "Holaluz (Clidomer)": {
-  "falhas": 2
+  "falhas": 3
  },
  "CEVE": {
-  "falhas": 2
+  "falhas": 3
  },
  "Coopérnico": {
   "linhas": [
@@ -373,7 +373,7 @@
   "falhas": 0
  },
  "EZU (Ezurimbol)": {
-  "falhas": 2
+  "falhas": 3
  },
  "Fortia": {
   "linhas": [
@@ -673,7 +673,7 @@
   "falhas": 0
  },
  "Iberdrola": {
-  "falhas": 2
+  "falhas": 3
  },
  "JAFplus": {
   "linhas": [
@@ -791,7 +791,7 @@
    "Com a energia da ODF poderemos mover o mundo! Verifique os nossos preços e esqueça as surpresas nas suas faturas.",
    "Conheça nossas tarifas"
   ],
-  "falhas": 1
+  "falhas": 0
  },
  "Ynerluz (Petrotermica)": {
   "linhas": [
@@ -976,25 +976,25 @@
   "falhas": 0
  },
  "Casa do Povo de Valongo do Vouga": {
-  "falhas": 2
+  "falhas": 3
  },
  "Coop. Eléctrica de Vilarinho": {
-  "falhas": 2
+  "falhas": 3
  },
  "Coop. Eléctrica de Loureiro": {
-  "falhas": 2
+  "falhas": 3
  },
  "Cooproriz": {
-  "falhas": 2
+  "falhas": 3
  },
  "A Lord": {
-  "falhas": 2
+  "falhas": 3
  },
  "Coop. Eléctrica S. Simão de Novais": {
-  "falhas": 2
+  "falhas": 3
  },
  "EDA (Açores)": {
-  "falhas": 2
+  "falhas": 3
  },
  "EEM (Madeira)": {
   "linhas": [
@@ -1012,7 +1012,7 @@
   "falhas": 0
  },
  "Junta Freg. Cortes do Meio": {
-  "falhas": 2
+  "falhas": 3
  },
  "Floene – gás regulado (Beiragás, Dianagás, Duriensegás, Medigás, Paxgás, Tagusgás)": {
   "linhas": [
@@ -1123,45 +1123,36 @@
    "Deixa o teu número e nós ligamos grátis",
    "Estes dados serão utilizados para o conhecer melhor e enviar propostas de produtos e serviços, informação acerca de temas da sua preferência, benefícios ou promoções. Estes dados são guardados por um período máximo de 24 meses, caso não tenha ou não venha a celebrar um contrato com a NOS.",
    "Liguem-me grátis",
-   "Acumula até €100 em Cartão Continente e poupa em",
-   "descontos até 50%",
+   "Até €370 de desconto",
    "256GB",
    "€1.499,99",
    "€",
    "-€",
-   "Ou €26/mês x 36 meses + €113,99 entrada",
-   "€479,99",
-   "Ou €11/mês x 24 meses + €75,99 entrada",
-   "€1.139,99",
-   "Ou €28/mês x 36 meses + €71,99 entrada",
+   "Ou €30/mês x 36 meses + €69,99 entrada",
+   "€939,99",
+   "Ou €16/mês x 36 meses + €103,99 entrada",
    "128GB",
+   "€559,99",
+   "Ou €16,5/mês x 24 meses + €53,99 entrada",
+   "€1.349,99",
+   "Ou €25/mês x 36 meses + €79,99 entrada",
    "€369,99",
-   "Ou €9/mês x 24 meses + €33,99 entrada",
-   "512GB",
-   "Ou €25/mês x 36 meses + €199,99 entrada",
-   "€449,99",
-   "Ou €12/mês x 24 meses + €61,99 entrada",
-   "€1.039,99",
-   "Ou €27,5/mês x 24 meses + €69,99 entrada",
-   "€909,99",
-   "Ou €17/mês x 36 meses + €157,99 entrada",
-   "€329,99",
-   "Ou €11/mês x 12 meses + €47,99 entrada",
-   "Ou €17/mês x 12 meses + €55,99 entrada",
-   "€249,99",
+   "Ou €9/mês x 24 meses + €43,99 entrada",
+   "€309,99",
+   "Ou €12,5/mês x 12 meses + €29,99 entrada",
+   "€629,99",
+   "Ou €12,5/mês x 24 meses + €79,99 entrada",
    "€429,99",
-   "Ou €7,5/mês x 24 meses + €48,99 entrada",
-   "€49,99",
-   "€169,99",
-   "Ou €2,5/mês x 24 meses + €29,99 entrada",
-   "Conhece todas as ofertas em pacotes e tarifários NOS",
-   "Tarifário para telemóvel Ilimitado​",
-   "Nesta Black Friday garante dados Ilimitados com 48% de desconto.",
-   "Tarifário Net Móvel Ilimitado​",
-   "Aproveita o desconto e navega na internet móvel da NOS sem preocupações.",
-   "Adere a um Alarme Inteligente NOS Securitas com um desconto de €5/mês",
+   "Ou €8/mês x 24 meses + €57,99 entrada",
+   "€179,99",
+   "Ou €5/mês x 24 meses + €19,99 entrada",
+   "€329,99",
+   "Ou €6,5/mês x 24 meses + €53,99 entrada",
+   "€749,99",
+   "Ou €25/mês x 24 meses + €79,99 entrada",
    "Ver tarifários móveis",
    "Combina o teu pacote NOS com a Galp e o Continente e podes poupar mais de €600 por ano",
+   "Leva os gigas que precisas neste Natal, sem surpresas na fatura. 5GB para usares em 8 dias por 20€",
    "Queres aderir? Ligamos grátis",
    "Adere a um tarifário NOS",
    "Subscreva e receba 1 mês de Panda+ grátis, seguido de mensalidades a 1,99€/mês para sempre."
@@ -1220,7 +1211,7 @@
   "falhas": 0
  },
  "Amigo (Vodafone)": {
-  "falhas": 2
+  "falhas": 3
  },
  "UZO": {
   "linhas": [
@@ -1262,6 +1253,6 @@
   "falhas": 0
  },
  "SMAS Sintra": {
-  "falhas": 2
+  "falhas": 3
  }
 }
