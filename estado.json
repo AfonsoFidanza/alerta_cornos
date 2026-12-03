@@ -233,7 +233,7 @@
   "falhas": 0
  },
  "Axpo": {
-  "falhas": 3
+  "falhas": 4
  },
  "A Eléctrica Moreira de Cónegos": {
   "linhas": [
@@ -243,7 +243,7 @@
   "falhas": 0
  },
  "Capwatt": {
-  "falhas": 3
+  "falhas": 4
  },
  "CB Power": {
   "linhas": [
@@ -253,13 +253,13 @@
   "falhas": 0
  },
  "Cepsa": {
-  "falhas": 3
+  "falhas": 4
  },
  "Holaluz (Clidomer)": {
-  "falhas": 3
+  "falhas": 4
  },
  "CEVE": {
-  "falhas": 3
+  "falhas": 4
  },
  "Coopérnico": {
   "linhas": [
@@ -373,7 +373,7 @@
   "falhas": 0
  },
  "EZU (Ezurimbol)": {
-  "falhas": 3
+  "falhas": 4
  },
  "Fortia": {
   "linhas": [
@@ -673,7 +673,7 @@
   "falhas": 0
  },
  "Iberdrola": {
-  "falhas": 3
+  "falhas": 4
  },
  "JAFplus": {
   "linhas": [
@@ -976,25 +976,25 @@
   "falhas": 0
  },
  "Casa do Povo de Valongo do Vouga": {
-  "falhas": 3
+  "falhas": 4
  },
  "Coop. Eléctrica de Vilarinho": {
-  "falhas": 3
+  "falhas": 4
  },
  "Coop. Eléctrica de Loureiro": {
-  "falhas": 3
+  "falhas": 4
  },
  "Cooproriz": {
-  "falhas": 3
+  "falhas": 4
  },
  "A Lord": {
-  "falhas": 3
+  "falhas": 4
  },
  "Coop. Eléctrica S. Simão de Novais": {
-  "falhas": 3
+  "falhas": 4
  },
  "EDA (Açores)": {
-  "falhas": 3
+  "falhas": 4
  },
  "EEM (Madeira)": {
   "linhas": [
@@ -1012,7 +1012,7 @@
   "falhas": 0
  },
  "Junta Freg. Cortes do Meio": {
-  "falhas": 3
+  "falhas": 4
  },
  "Floene – gás regulado (Beiragás, Dianagás, Duriensegás, Medigás, Paxgás, Tagusgás)": {
   "linhas": [
@@ -1150,34 +1150,31 @@
    "Ou €6,5/mês x 24 meses + €53,99 entrada",
    "€749,99",
    "Ou €25/mês x 24 meses + €79,99 entrada",
+   "Descobre na my NOS as ofertas que preparamos para ti",
    "Ver tarifários móveis",
-   "Combina o teu pacote NOS com a Galp e o Continente e podes poupar mais de €600 por ano",
+   "Acumula até 100€ em Cartão Continente e poupa em compras e combustível todo o ano",
    "Leva os gigas que precisas neste Natal, sem surpresas na fatura. 5GB para usares em 8 dias por 20€",
+   "Combina o teu pacote NOS com a Galp e o Continente e podes poupar mais de €600 por ano",
    "Queres aderir? Ligamos grátis",
-   "Adere a um tarifário NOS",
-   "Subscreva e receba 1 mês de Panda+ grátis, seguido de mensalidades a 1,99€/mês para sempre."
+   "Adere a um tarifário NOS"
   ],
   "falhas": 0
  },
  "Vodafone": {
   "linhas": [
-   "Adere ao Tv Net Voz + 2 Móveis a €62 com 24 meses de Amazon Prime e Netflix",
-   "Poupa até €975",
-   "Última oportunidade nas melhores marcas com descontos imperdíveis",
-   "Descontos imperdíveis",
+   "Neste Natal, grandes descontos até €650 em Clube Viva",
    "Tarifários Móveis",
-   "Black Friday é ter tudo ilimitado por apenas €13/mês: dados, minutos e SMS + Google One incluído, no tarifário Red Infinity.",
-   "Poupa até €260",
-   "Em tecnologia Samsung com grandes descontos, agora por ainda menos pontos Clube Viva.",
-   "A Black Friday também é para ti. Conhece já a tua oferta exclusiva e personalizada.",
+   "Recebe €150 para os teus presentes",
+   "Neste Natal, ao aderires ao Tv Net Voz por apenas €29/mês durante 4 meses, recebes €150 para usares nos teus presentes na Loja Online.",
+   "Xiaomi a um preço especial",
+   "Grandes descontos até €530 em Clube Viva nos novos smartphones Xiaomi.",
    "Adere a um pacote fibra e recebe um voucher de €150 para comprares as tuas prendas de Natal na Loja Online Vodafone.",
    "€{{currencyNumber(binding.price)}}",
    "€{{currencyNumber(pricePerNumber)}}",
    "€{{currencyNumber(discountTimePrice)}}",
    "€{{currencyNumber(binding.previousPrice)}}/mês",
    "Convida os teus amigos para a fibra da Vodafone e recebe até €70 por cada amigo que aderir. Quanto mais amigos convidares, mais podes ganhar.",
-   "Aproveita a Black Friday para aderires à Net Móvel desde €20/mês durante 6 meses e recebe um voucher de €150 para usar na Loja Online.",
-   "Samsung com grandes descontos, agora por ainda menos pontos Clube Viva.",
+   "Neste Natal, grandes descontos em Clube Viva.",
    "Como encontrar as melhores ofertas da Black Friday em Portugal",
    "911691200 (taxação à tarifa rede móvel Vodafone) | 16912 (tarifa aplicável e outras linhas de contacto"
   ],
@@ -1211,7 +1208,7 @@
   "falhas": 0
  },
  "Amigo (Vodafone)": {
-  "falhas": 3
+  "falhas": 4
  },
  "UZO": {
   "linhas": [
@@ -1219,7 +1216,7 @@
    "Móvel 5G desde €5/mês",
    "Ver tarifários móveis",
    "€15",
-   "É o mínimo. Net Fibra 1Gbps.",
+   "Net Fibra 1Gbps.",
    "€25",
    "Com 1 cartão 100GB",
    "€22/mês",
@@ -1253,6 +1250,6 @@
   "falhas": 0
  },
  "SMAS Sintra": {
-  "falhas": 3
+  "falhas": 4
  }
 }
