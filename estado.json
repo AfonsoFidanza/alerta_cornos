@@ -230,10 +230,10 @@
    "Autoconsumo",
    "TARIFAS"
   ],
-  "falhas": 0
+  "falhas": 1
  },
  "Axpo": {
-  "falhas": 4
+  "falhas": 5
  },
  "A Eléctrica Moreira de Cónegos": {
   "linhas": [
@@ -243,7 +243,7 @@
   "falhas": 0
  },
  "Capwatt": {
-  "falhas": 4
+  "falhas": 5
  },
  "CB Power": {
   "linhas": [
@@ -253,13 +253,13 @@
   "falhas": 0
  },
  "Cepsa": {
-  "falhas": 4
+  "falhas": 5
  },
  "Holaluz (Clidomer)": {
-  "falhas": 4
+  "falhas": 5
  },
  "CEVE": {
-  "falhas": 4
+  "falhas": 5
  },
  "Coopérnico": {
   "linhas": [
@@ -297,10 +297,10 @@
  },
  "Endesa": {
   "linhas": [
-   "Chegou a campanha mais black do ano ⚡ Aproveite já as nossas ofertas de Black Friday! Ligue",
-   "Chegou a campanha mais black do ano: adira agora e ilumine a sua poupança com",
-   "uma fatura grátis todos os anos",
-   "bónus de 20€",
+   "Ao seu lado nos momentos que verdadeiramente contam: contrate agora com 20% de desconto para sempre. Ligue",
+   "20% de desconto para sempre",
+   "melhor preço",
+   "por kWh.",
    "Estamos a selecionar as melhores tarifas para si...",
    "Não sabe que tarifa contratar?",
    "Descubra qual é a melhor tarifa para si",
@@ -373,7 +373,7 @@
   "falhas": 0
  },
  "EZU (Ezurimbol)": {
-  "falhas": 4
+  "falhas": 5
  },
  "Fortia": {
   "linhas": [
@@ -673,7 +673,7 @@
   "falhas": 0
  },
  "Iberdrola": {
-  "falhas": 4
+  "falhas": 5
  },
  "JAFplus": {
   "linhas": [
@@ -747,6 +747,36 @@
  },
  "MEO Energia": {
   "linhas": [
+   "€0,10",
+   "/kWh",
+   "Acelera com a Tarifa Fixa ou Tarifa Dinâmica, tu escolhes.",
+   "Conhecer Tarifas",
+   "O fornecedor de eletricidade com tarifas e serviços pensados para ti e para a tua rotina diária.",
+   "Escolhe a tarifa de eletricidade que melhor se adequa a ti e à tua família, com desconto para clientes MEO.",
+   "Tarifa Fixa",
+   "Tarifa Dinâmica",
+   "Venda de excedente solar",
+   "Vende excedente solar",
+   "Combina a energia 100% verde do MEO Energia com o teu pacote MEO",
+   "Desconto clientes MEO",
+   "Eletricidade 100% verde desde €0,1599/kWh, para clientes com pacotes MEO M5/M4.",
+   "Ao aderires ao MEO Energia, passas a receber o dobro dos MEOS por cada € que pagas em telecomunicações. Duplica os MEOS para trocares por smartphones, tablets e muito mais na loja online.",
+   "Conhecer ofertas",
+   "Eletricidade 100% verde",
+   "Adere à nossa energia 100% verde e contribui para um futuro mais sustentável.",
+   "Conhecer tarifa",
+   "€39,99",
+   "€29,99",
+   "€18,99",
+   "€9,99",
+   "Kit painéis solares com instalação para varandas",
+   "€918,90",
+   "€12,86",
+   "Kit painéis solares auto instaláveis para varandas",
+   "€670,58",
+   "€9,39",
+   "€16,99",
+   "€10,99",
    "Fala com um especialista MEO e conhece a nossa melhor oferta"
   ],
   "falhas": 0
@@ -791,7 +821,7 @@
    "Com a energia da ODF poderemos mover o mundo! Verifique os nossos preços e esqueça as surpresas nas suas faturas.",
    "Conheça nossas tarifas"
   ],
-  "falhas": 0
+  "falhas": 1
  },
  "Ynerluz (Petrotermica)": {
   "linhas": [
@@ -976,25 +1006,25 @@
   "falhas": 0
  },
  "Casa do Povo de Valongo do Vouga": {
-  "falhas": 4
+  "falhas": 5
  },
  "Coop. Eléctrica de Vilarinho": {
-  "falhas": 4
+  "falhas": 5
  },
  "Coop. Eléctrica de Loureiro": {
-  "falhas": 4
+  "falhas": 5
  },
  "Cooproriz": {
-  "falhas": 4
+  "falhas": 5
  },
  "A Lord": {
-  "falhas": 4
+  "falhas": 5
  },
  "Coop. Eléctrica S. Simão de Novais": {
-  "falhas": 4
+  "falhas": 5
  },
  "EDA (Açores)": {
-  "falhas": 4
+  "falhas": 5
  },
  "EEM (Madeira)": {
   "linhas": [
@@ -1012,7 +1042,7 @@
   "falhas": 0
  },
  "Junta Freg. Cortes do Meio": {
-  "falhas": 4
+  "falhas": 5
  },
  "Floene – gás regulado (Beiragás, Dianagás, Duriensegás, Medigás, Paxgás, Tagusgás)": {
   "linhas": [
@@ -1152,9 +1182,8 @@
    "Ou €25/mês x 24 meses + €79,99 entrada",
    "Descobre na my NOS as ofertas que preparamos para ti",
    "Ver tarifários móveis",
-   "Acumula até 100€ em Cartão Continente e poupa em compras e combustível todo o ano",
-   "Leva os gigas que precisas neste Natal, sem surpresas na fatura. 5GB para usares em 8 dias por 20€",
    "Combina o teu pacote NOS com a Galp e o Continente e podes poupar mais de €600 por ano",
+   "Leva os gigas que precisas neste Natal, sem surpresas na fatura. 5GB para usares em 8 dias por 20€",
    "Queres aderir? Ligamos grátis",
    "Adere a um tarifário NOS"
   ],
@@ -1208,7 +1237,7 @@
   "falhas": 0
  },
  "Amigo (Vodafone)": {
-  "falhas": 4
+  "falhas": 5
  },
  "UZO": {
   "linhas": [
@@ -1244,12 +1273,13 @@
  },
  "Starlink": {
   "linhas": [
+   "Obtenha o Starlink a partir de €167,30 (normalmente €239).",
    "Introduza a sua morada para ver os planos e os preços.",
    "45 €"
   ],
   "falhas": 0
  },
  "SMAS Sintra": {
-  "falhas": 4
+  "falhas": 5
  }
 }
