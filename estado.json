@@ -233,7 +233,7 @@
   "falhas": 0
  },
  "Axpo": {
-  "falhas": 8
+  "falhas": 9
  },
  "A Eléctrica Moreira de Cónegos": {
   "linhas": [
@@ -243,7 +243,7 @@
   "falhas": 0
  },
  "Capwatt": {
-  "falhas": 8
+  "falhas": 9
  },
  "CB Power": {
   "linhas": [
@@ -253,13 +253,13 @@
   "falhas": 0
  },
  "Cepsa": {
-  "falhas": 8
+  "falhas": 9
  },
  "Holaluz (Clidomer)": {
-  "falhas": 8
+  "falhas": 9
  },
  "CEVE": {
-  "falhas": 8
+  "falhas": 9
  },
  "Coopérnico": {
   "linhas": [
@@ -373,7 +373,7 @@
   "falhas": 0
  },
  "EZU (Ezurimbol)": {
-  "falhas": 8
+  "falhas": 9
  },
  "Fortia": {
   "linhas": [
@@ -673,7 +673,7 @@
   "falhas": 0
  },
  "Iberdrola": {
-  "falhas": 8
+  "falhas": 9
  },
  "JAFplus": {
   "linhas": [
@@ -747,6 +747,7 @@
  },
  "MEO Energia": {
   "linhas": [
+   "Liguem-me grátis",
    "Fala com um especialista MEO e conhece a nossa melhor oferta"
   ],
   "falhas": 0
@@ -791,7 +792,7 @@
    "Com a energia da ODF poderemos mover o mundo! Verifique os nossos preços e esqueça as surpresas nas suas faturas.",
    "Conheça nossas tarifas"
   ],
-  "falhas": 1
+  "falhas": 0
  },
  "Ynerluz (Petrotermica)": {
   "linhas": [
@@ -976,25 +977,25 @@
   "falhas": 0
  },
  "Casa do Povo de Valongo do Vouga": {
-  "falhas": 8
+  "falhas": 9
  },
  "Coop. Eléctrica de Vilarinho": {
-  "falhas": 8
+  "falhas": 9
  },
  "Coop. Eléctrica de Loureiro": {
-  "falhas": 8
+  "falhas": 9
  },
  "Cooproriz": {
-  "falhas": 8
+  "falhas": 9
  },
  "A Lord": {
-  "falhas": 8
+  "falhas": 9
  },
  "Coop. Eléctrica S. Simão de Novais": {
-  "falhas": 8
+  "falhas": 9
  },
  "EDA (Açores)": {
-  "falhas": 8
+  "falhas": 9
  },
  "EEM (Madeira)": {
   "linhas": [
@@ -1012,7 +1013,7 @@
   "falhas": 0
  },
  "Junta Freg. Cortes do Meio": {
-  "falhas": 8
+  "falhas": 9
  },
  "Floene – gás regulado (Beiragás, Dianagás, Duriensegás, Medigás, Paxgás, Tagusgás)": {
   "linhas": [
@@ -1211,7 +1212,7 @@
   "falhas": 0
  },
  "Amigo (Vodafone)": {
-  "falhas": 8
+  "falhas": 9
  },
  "UZO": {
   "linhas": [
@@ -1250,9 +1251,9 @@
    "Introduza a sua morada para ver os planos e os preços.",
    "45 €"
   ],
-  "falhas": 0
+  "falhas": 1
  },
  "SMAS Sintra": {
-  "falhas": 8
+  "falhas": 9
  }
 }
