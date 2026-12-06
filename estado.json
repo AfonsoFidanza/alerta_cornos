@@ -233,7 +233,7 @@
   "falhas": 0
  },
  "Axpo": {
-  "falhas": 12
+  "falhas": 13
  },
  "A Eléctrica Moreira de Cónegos": {
   "linhas": [
@@ -243,7 +243,7 @@
   "falhas": 0
  },
  "Capwatt": {
-  "falhas": 12
+  "falhas": 13
  },
  "CB Power": {
   "linhas": [
@@ -253,13 +253,13 @@
   "falhas": 0
  },
  "Cepsa": {
-  "falhas": 12
+  "falhas": 13
  },
  "Holaluz (Clidomer)": {
-  "falhas": 12
+  "falhas": 13
  },
  "CEVE": {
-  "falhas": 12
+  "falhas": 13
  },
  "Coopérnico": {
   "linhas": [
@@ -373,7 +373,7 @@
   "falhas": 0
  },
  "EZU (Ezurimbol)": {
-  "falhas": 12
+  "falhas": 13
  },
  "Fortia": {
   "linhas": [
@@ -673,7 +673,7 @@
   "falhas": 0
  },
  "Iberdrola": {
-  "falhas": 12
+  "falhas": 13
  },
  "JAFplus": {
   "linhas": [
@@ -792,7 +792,7 @@
    "Com a energia da ODF poderemos mover o mundo! Verifique os nossos preços e esqueça as surpresas nas suas faturas.",
    "Conheça nossas tarifas"
   ],
-  "falhas": 0
+  "falhas": 1
  },
  "Ynerluz (Petrotermica)": {
   "linhas": [
@@ -977,25 +977,25 @@
   "falhas": 0
  },
  "Casa do Povo de Valongo do Vouga": {
-  "falhas": 12
+  "falhas": 13
  },
  "Coop. Eléctrica de Vilarinho": {
-  "falhas": 12
+  "falhas": 13
  },
  "Coop. Eléctrica de Loureiro": {
-  "falhas": 12
+  "falhas": 13
  },
  "Cooproriz": {
-  "falhas": 12
+  "falhas": 13
  },
  "A Lord": {
-  "falhas": 12
+  "falhas": 13
  },
  "Coop. Eléctrica S. Simão de Novais": {
-  "falhas": 12
+  "falhas": 13
  },
  "EDA (Açores)": {
-  "falhas": 12
+  "falhas": 13
  },
  "EEM (Madeira)": {
   "linhas": [
@@ -1013,7 +1013,7 @@
   "falhas": 0
  },
  "Junta Freg. Cortes do Meio": {
-  "falhas": 12
+  "falhas": 13
  },
  "Floene – gás regulado (Beiragás, Dianagás, Duriensegás, Medigás, Paxgás, Tagusgás)": {
   "linhas": [
@@ -1212,7 +1212,7 @@
   "falhas": 0
  },
  "Amigo (Vodafone)": {
-  "falhas": 12
+  "falhas": 13
  },
  "UZO": {
   "linhas": [
@@ -1255,6 +1255,6 @@
   "falhas": 0
  },
  "SMAS Sintra": {
-  "falhas": 12
+  "falhas": 13
  }
 }
