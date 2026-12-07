@@ -190,7 +190,7 @@
    "+ 3600 kWh",
    "Autoconsumo"
   ],
-  "falhas": 1
+  "falhas": 0
  },
  "Ágoraluz": {
   "linhas": [
@@ -233,17 +233,17 @@
   "falhas": 0
  },
  "Axpo": {
-  "falhas": 14
+  "falhas": 15
  },
  "A Eléctrica Moreira de Cónegos": {
   "linhas": [
    "R. L., os nossos tarifários e todas as informações que sejam consideradas pertinentes.",
    "Os cookies de publicidade são usados para fornecer aos visitantes anúncios e campanhas de marketing relevantes. Estes cookies rastreiam os visitantes em sites e recolhem informações para fornecer anúncios personalizados."
   ],
-  "falhas": 1
+  "falhas": 0
  },
  "Capwatt": {
-  "falhas": 14
+  "falhas": 15
  },
  "CB Power": {
   "linhas": [
@@ -253,13 +253,13 @@
   "falhas": 0
  },
  "Cepsa": {
-  "falhas": 14
+  "falhas": 15
  },
  "Holaluz (Clidomer)": {
-  "falhas": 14
+  "falhas": 15
  },
  "CEVE": {
-  "falhas": 14
+  "falhas": 15
  },
  "Coopérnico": {
   "linhas": [
@@ -270,8 +270,7 @@
  "EDP": {
   "linhas": [
    "Eletricidade 100% verde",
-   "Cartão grátis",
-   "Desconto +400 parceiros",
+   "Eletricidade grátis das 20h-23h",
    "600€",
    "50€ por mês para usar em compras do dia a dia",
    "8% de desconto",
@@ -373,7 +372,7 @@
   "falhas": 0
  },
  "EZU (Ezurimbol)": {
-  "falhas": 14
+  "falhas": 15
  },
  "Fortia": {
   "linhas": [
@@ -670,10 +669,10 @@
    "Abastecimento mínimo de 50€",
    "Desconto 10%"
   ],
-  "falhas": 1
+  "falhas": 0
  },
  "Iberdrola": {
-  "falhas": 14
+  "falhas": 15
  },
  "JAFplus": {
   "linhas": [
@@ -711,7 +710,7 @@
    "Popup casa | eletricidade | tarifa social",
    "Os valores apresentados têm como base as tarifas de acesso às redes reguladas pela ERSE para 2021."
   ],
-  "falhas": 1
+  "falhas": 0
  },
  "Logica Energy": {
   "linhas": [
@@ -720,7 +719,7 @@
    "Energia Excedente",
    "CONSULTE OS NOSSOS TARIFÁRIOS"
   ],
-  "falhas": 1
+  "falhas": 0
  },
  "Luzboa": {
   "linhas": [
@@ -743,7 +742,7 @@
    "TARIFÁRIOS",
    "Explicaram-me bem os planos de tarifários que têm, e a partir daí foi muito rápido ser cliente, além de poupar sei que não sou mais um “numero”, pois já lhes pedi informações e estão sempre disponíveis e apesar do tratamento cordial dos colaboradores, sabem esclarecer as minhas duvidas."
   ],
-  "falhas": 1
+  "falhas": 0
  },
  "MEO Energia": {
   "linhas": [
@@ -751,17 +750,6 @@
    "/kWh",
    "Acelera com a Tarifa Fixa ou Tarifa Dinâmica, tu escolhes.",
    "Conhecer Tarifas",
-   "O fornecedor de eletricidade com tarifas e serviços pensados para ti e para a tua rotina diária.",
-   "Escolhe a tarifa de eletricidade que melhor se adequa a ti e à tua família, com desconto para clientes MEO.",
-   "Tarifa Fixa",
-   "Tarifa Dinâmica",
-   "Venda de excedente solar",
-   "Vende excedente solar",
-   "Combina a energia 100% verde do MEO Energia com o teu pacote MEO",
-   "Desconto clientes MEO",
-   "Eletricidade 100% verde desde €0,1599/kWh, para clientes com pacotes MEO M5/M4.",
-   "Ao aderires ao MEO Energia, passas a receber o dobro dos MEOS por cada € que pagas em telecomunicações. Duplica os MEOS para trocares por smartphones, tablets e muito mais na loja online.",
-   "Conhecer ofertas",
    "Eletricidade 100% verde",
    "Adere à nossa energia 100% verde e contribui para um futuro mais sustentável.",
    "Conhecer tarifa",
@@ -769,6 +757,7 @@
    "€29,99",
    "€18,99",
    "€9,99",
+   "€10,99",
    "Kit painéis solares com instalação para varandas",
    "€918,90",
    "€12,86",
@@ -776,7 +765,7 @@
    "€670,58",
    "€9,39",
    "€16,99",
-   "€10,99",
+   "Liguem-me grátis",
    "Fala com um especialista MEO e conhece a nossa melhor oferta"
   ],
   "falhas": 0
@@ -838,7 +827,7 @@
    "Campanha não acumulável com outras em vigor.",
    "Preços de Referência"
   ],
-  "falhas": 1
+  "falhas": 0
  },
  "Portulogos": {
   "linhas": [
@@ -848,7 +837,7 @@
    "Trabalhamos arduamente para garantir que as necessidades energéticas sejam atendidas de forma responsável, promovendo um futuro mais sustentável. Combinamos inovação tecnológica com práticas ecológicas para oferecer soluções energéticas eficientes e amigas do ambiente",
    "de contratar energia 100% verde."
   ],
-  "falhas": 1
+  "falhas": 0
  },
  "Nabalia (Propensalternativa)": {
   "linhas": [
@@ -958,7 +947,7 @@
    "Apoiamos a constituição e licenciamento de Comunidades de Energia Renovável (CER), promovendo a partilha de energia entre vizinhos e empresas.",
    "Promovemos a digitalização e a gestão inteligente da procura de energia, otimizando o consumo e reduzindo desperdícios."
   ],
-  "falhas": 1
+  "falhas": 0
  },
  "ZUG Power": {
   "linhas": [
@@ -969,7 +958,7 @@
    "Um preço à medida da sua empresa, sem surpresas na fatura.",
    "Ver tarifas de luz"
   ],
-  "falhas": 1
+  "falhas": 0
  },
  "Dourogás": {
   "linhas": [
@@ -978,7 +967,7 @@
    "imediata no preço do gás",
    "Preços de referência"
   ],
-  "falhas": 1
+  "falhas": 0
  },
  "Naturgy (G.N. Comercializadora)": {
   "linhas": [
@@ -1003,28 +992,28 @@
    "Tarifários",
    "Organizamos atividades e eventos culturais que enriquecem a vida comunitária, promovendo a arte e a cultura em Rebordosa."
   ],
-  "falhas": 1
+  "falhas": 0
  },
  "Casa do Povo de Valongo do Vouga": {
-  "falhas": 14
+  "falhas": 15
  },
  "Coop. Eléctrica de Vilarinho": {
-  "falhas": 14
+  "falhas": 15
  },
  "Coop. Eléctrica de Loureiro": {
-  "falhas": 14
+  "falhas": 15
  },
  "Cooproriz": {
-  "falhas": 14
+  "falhas": 15
  },
  "A Lord": {
-  "falhas": 14
+  "falhas": 15
  },
  "Coop. Eléctrica S. Simão de Novais": {
-  "falhas": 14
+  "falhas": 15
  },
  "EDA (Açores)": {
-  "falhas": 14
+  "falhas": 15
  },
  "EEM (Madeira)": {
   "linhas": [
@@ -1042,7 +1031,7 @@
   "falhas": 0
  },
  "Junta Freg. Cortes do Meio": {
-  "falhas": 14
+  "falhas": 15
  },
  "Floene – gás regulado (Beiragás, Dianagás, Duriensegás, Medigás, Paxgás, Tagusgás)": {
   "linhas": [
@@ -1090,7 +1079,7 @@
    "A Sonorgas promoveu uma recolha solidária de bens nas suas instalações, em parceria com a delegação de Vila Pouca de Aguiar da",
    "Tarifa social"
   ],
-  "falhas": 1
+  "falhas": 0
  },
  "Goldenergy · venda de excedentes": {
   "linhas": [
@@ -1154,34 +1143,33 @@
    "Estes dados serão utilizados para o conhecer melhor e enviar propostas de produtos e serviços, informação acerca de temas da sua preferência, benefícios ou promoções. Estes dados são guardados por um período máximo de 24 meses, caso não tenha ou não venha a celebrar um contrato com a NOS.",
    "Liguem-me grátis",
    "Na adesão a um pacote NOS 4, aproveita uma oferta de Natal exclusiva online",
-   "Até €380 de desconto",
-   "128GB",
-   "€1.039,99",
-   "€",
-   "-€",
-   "Ou €21/mês x 36 meses + €193,99 entrada",
+   "Até €370 de desconto",
    "256GB",
    "€1.499,99",
-   "Ou €35/mês x 36 meses + €189,99 entrada",
-   "€889,99",
-   "Ou €27,5/mês x 36 meses + €169,99 entrada",
-   "€3.149,99",
-   "Ou €47,5/mês x 36 meses + €1.379,99 entrada",
-   "€2.999,99",
-   "Ou €47,5/mês x 36 meses + €1.229,99 entrada",
-   "512GB",
-   "Ou €28/mês x 36 meses + €111,99 entrada",
-   "€909,99",
-   "Ou €17/mês x 36 meses + €157,99 entrada",
-   "€199,99",
-   "Ou €11/mês x 12 meses + €42,99 entrada",
-   "€149,99",
-   "Ou €8/mês x 12 meses + €33,99 entrada",
-   "€579,99",
-   "Ou €17/mês x 24 meses + €121,99 entrada",
-   "€809,99",
-   "Ou €16/mês x 36 meses + €153,99 entrada",
-   "Ou €17/mês x 24 meses + €131,99 entrada",
+   "€",
+   "-€",
+   "Ou €30/mês x 36 meses + €69,99 entrada",
+   "€939,99",
+   "Ou €16/mês x 36 meses + €103,99 entrada",
+   "128GB",
+   "€559,99",
+   "Ou €16,5/mês x 24 meses + €53,99 entrada",
+   "€1.349,99",
+   "Ou €25/mês x 36 meses + €79,99 entrada",
+   "€369,99",
+   "Ou €9/mês x 24 meses + €43,99 entrada",
+   "€309,99",
+   "Ou €12,5/mês x 12 meses + €29,99 entrada",
+   "€629,99",
+   "Ou €12,5/mês x 24 meses + €79,99 entrada",
+   "€429,99",
+   "Ou €8/mês x 24 meses + €57,99 entrada",
+   "€179,99",
+   "Ou €5/mês x 24 meses + €19,99 entrada",
+   "€329,99",
+   "Ou €6,5/mês x 24 meses + €53,99 entrada",
+   "€749,99",
+   "Ou €25/mês x 24 meses + €79,99 entrada",
    "Tarifário para telemóvel",
    "Recebe €50 em voucher para novas adesões",
    "Com um desconto de 50% em todas as câmaras",
@@ -1242,7 +1230,7 @@
   "falhas": 0
  },
  "Amigo (Vodafone)": {
-  "falhas": 14
+  "falhas": 15
  },
  "UZO": {
   "linhas": [
@@ -1285,6 +1273,6 @@
   "falhas": 0
  },
  "SMAS Sintra": {
-  "falhas": 14
+  "falhas": 15
  }
 }
