@@ -233,7 +233,7 @@
   "falhas": 0
  },
  "Axpo": {
-  "falhas": 15
+  "falhas": 16
  },
  "A Eléctrica Moreira de Cónegos": {
   "linhas": [
@@ -243,7 +243,7 @@
   "falhas": 0
  },
  "Capwatt": {
-  "falhas": 15
+  "falhas": 16
  },
  "CB Power": {
   "linhas": [
@@ -253,13 +253,13 @@
   "falhas": 0
  },
  "Cepsa": {
-  "falhas": 15
+  "falhas": 16
  },
  "Holaluz (Clidomer)": {
-  "falhas": 15
+  "falhas": 16
  },
  "CEVE": {
-  "falhas": 15
+  "falhas": 16
  },
  "Coopérnico": {
   "linhas": [
@@ -372,7 +372,7 @@
   "falhas": 0
  },
  "EZU (Ezurimbol)": {
-  "falhas": 15
+  "falhas": 16
  },
  "Fortia": {
   "linhas": [
@@ -672,7 +672,7 @@
   "falhas": 0
  },
  "Iberdrola": {
-  "falhas": 15
+  "falhas": 16
  },
  "JAFplus": {
   "linhas": [
@@ -746,26 +746,6 @@
  },
  "MEO Energia": {
   "linhas": [
-   "€0,10",
-   "/kWh",
-   "Acelera com a Tarifa Fixa ou Tarifa Dinâmica, tu escolhes.",
-   "Conhecer Tarifas",
-   "Eletricidade 100% verde",
-   "Adere à nossa energia 100% verde e contribui para um futuro mais sustentável.",
-   "Conhecer tarifa",
-   "€39,99",
-   "€29,99",
-   "€18,99",
-   "€9,99",
-   "€10,99",
-   "Kit painéis solares com instalação para varandas",
-   "€918,90",
-   "€12,86",
-   "Kit painéis solares auto instaláveis para varandas",
-   "€670,58",
-   "€9,39",
-   "€16,99",
-   "Liguem-me grátis",
    "Fala com um especialista MEO e conhece a nossa melhor oferta"
   ],
   "falhas": 0
@@ -947,7 +927,7 @@
    "Apoiamos a constituição e licenciamento de Comunidades de Energia Renovável (CER), promovendo a partilha de energia entre vizinhos e empresas.",
    "Promovemos a digitalização e a gestão inteligente da procura de energia, otimizando o consumo e reduzindo desperdícios."
   ],
-  "falhas": 0
+  "falhas": 1
  },
  "ZUG Power": {
   "linhas": [
@@ -995,25 +975,25 @@
   "falhas": 0
  },
  "Casa do Povo de Valongo do Vouga": {
-  "falhas": 15
+  "falhas": 16
  },
  "Coop. Eléctrica de Vilarinho": {
-  "falhas": 15
+  "falhas": 16
  },
  "Coop. Eléctrica de Loureiro": {
-  "falhas": 15
+  "falhas": 16
  },
  "Cooproriz": {
-  "falhas": 15
+  "falhas": 16
  },
  "A Lord": {
-  "falhas": 15
+  "falhas": 16
  },
  "Coop. Eléctrica S. Simão de Novais": {
-  "falhas": 15
+  "falhas": 16
  },
  "EDA (Açores)": {
-  "falhas": 15
+  "falhas": 16
  },
  "EEM (Madeira)": {
   "linhas": [
@@ -1031,7 +1011,7 @@
   "falhas": 0
  },
  "Junta Freg. Cortes do Meio": {
-  "falhas": 15
+  "falhas": 16
  },
  "Floene – gás regulado (Beiragás, Dianagás, Duriensegás, Medigás, Paxgás, Tagusgás)": {
   "linhas": [
@@ -1230,7 +1210,7 @@
   "falhas": 0
  },
  "Amigo (Vodafone)": {
-  "falhas": 15
+  "falhas": 16
  },
  "UZO": {
   "linhas": [
@@ -1273,6 +1253,6 @@
   "falhas": 0
  },
  "SMAS Sintra": {
-  "falhas": 15
+  "falhas": 16
  }
 }
