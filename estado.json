@@ -233,7 +233,7 @@
   "falhas": 0
  },
  "Axpo": {
-  "falhas": 16
+  "falhas": 17
  },
  "A Eléctrica Moreira de Cónegos": {
   "linhas": [
@@ -243,7 +243,7 @@
   "falhas": 0
  },
  "Capwatt": {
-  "falhas": 16
+  "falhas": 17
  },
  "CB Power": {
   "linhas": [
@@ -253,13 +253,13 @@
   "falhas": 0
  },
  "Cepsa": {
-  "falhas": 16
+  "falhas": 17
  },
  "Holaluz (Clidomer)": {
-  "falhas": 16
+  "falhas": 17
  },
  "CEVE": {
-  "falhas": 16
+  "falhas": 17
  },
  "Coopérnico": {
   "linhas": [
@@ -372,7 +372,7 @@
   "falhas": 0
  },
  "EZU (Ezurimbol)": {
-  "falhas": 16
+  "falhas": 17
  },
  "Fortia": {
   "linhas": [
@@ -672,7 +672,7 @@
   "falhas": 0
  },
  "Iberdrola": {
-  "falhas": 16
+  "falhas": 17
  },
  "JAFplus": {
   "linhas": [
@@ -746,7 +746,24 @@
  },
  "MEO Energia": {
   "linhas": [
-   "Fala com um especialista MEO e conhece a nossa melhor oferta"
+   "€0,10",
+   "/kWh",
+   "Acelera com a Tarifa Fixa ou Tarifa Dinâmica, tu escolhes.",
+   "Conhecer Tarifas",
+   "O fornecedor de eletricidade com tarifas e serviços pensados para ti e para a tua rotina diária.",
+   "Escolhe a tarifa de eletricidade que melhor se adequa a ti e à tua família, com desconto para clientes MEO.",
+   "Tarifa Fixa",
+   "Tarifa Dinâmica",
+   "Venda de excedente solar",
+   "Vende excedente solar",
+   "Combina a energia 100% verde do MEO Energia com o teu pacote MEO",
+   "Desconto clientes MEO",
+   "Eletricidade 100% verde desde €0,1599/kWh, para clientes com pacotes MEO M5/M4.",
+   "Ao aderires ao MEO Energia, passas a receber o dobro dos MEOS por cada € que pagas em telecomunicações. Duplica os MEOS para trocares por smartphones, tablets e muito mais na loja online.",
+   "Conhecer ofertas",
+   "Eletricidade 100% verde",
+   "Adere à nossa energia 100% verde e contribui para um futuro mais sustentável.",
+   "Conhecer tarifa"
   ],
   "falhas": 0
  },
@@ -927,7 +944,7 @@
    "Apoiamos a constituição e licenciamento de Comunidades de Energia Renovável (CER), promovendo a partilha de energia entre vizinhos e empresas.",
    "Promovemos a digitalização e a gestão inteligente da procura de energia, otimizando o consumo e reduzindo desperdícios."
   ],
-  "falhas": 1
+  "falhas": 0
  },
  "ZUG Power": {
   "linhas": [
@@ -975,25 +992,25 @@
   "falhas": 0
  },
  "Casa do Povo de Valongo do Vouga": {
-  "falhas": 16
+  "falhas": 17
  },
  "Coop. Eléctrica de Vilarinho": {
-  "falhas": 16
+  "falhas": 17
  },
  "Coop. Eléctrica de Loureiro": {
-  "falhas": 16
+  "falhas": 17
  },
  "Cooproriz": {
-  "falhas": 16
+  "falhas": 17
  },
  "A Lord": {
-  "falhas": 16
+  "falhas": 17
  },
  "Coop. Eléctrica S. Simão de Novais": {
-  "falhas": 16
+  "falhas": 17
  },
  "EDA (Açores)": {
-  "falhas": 16
+  "falhas": 17
  },
  "EEM (Madeira)": {
   "linhas": [
@@ -1011,7 +1028,7 @@
   "falhas": 0
  },
  "Junta Freg. Cortes do Meio": {
-  "falhas": 16
+  "falhas": 17
  },
  "Floene – gás regulado (Beiragás, Dianagás, Duriensegás, Medigás, Paxgás, Tagusgás)": {
   "linhas": [
@@ -1210,7 +1227,7 @@
   "falhas": 0
  },
  "Amigo (Vodafone)": {
-  "falhas": 16
+  "falhas": 17
  },
  "UZO": {
   "linhas": [
@@ -1246,13 +1263,12 @@
  },
  "Starlink": {
   "linhas": [
-   "Obtenha o Starlink a partir de 167,30€ (normalmente 239€).",
    "Introduza a sua morada para ver os planos e os preços.",
    "45 €"
   ],
   "falhas": 0
  },
  "SMAS Sintra": {
-  "falhas": 16
+  "falhas": 17
  }
 }
