@@ -233,7 +233,7 @@
   "falhas": 0
  },
  "Axpo": {
-  "falhas": 19
+  "falhas": 20
  },
  "A Eléctrica Moreira de Cónegos": {
   "linhas": [
@@ -243,7 +243,7 @@
   "falhas": 0
  },
  "Capwatt": {
-  "falhas": 19
+  "falhas": 20
  },
  "CB Power": {
   "linhas": [
@@ -253,13 +253,13 @@
   "falhas": 0
  },
  "Cepsa": {
-  "falhas": 19
+  "falhas": 20
  },
  "Holaluz (Clidomer)": {
-  "falhas": 19
+  "falhas": 20
  },
  "CEVE": {
-  "falhas": 19
+  "falhas": 20
  },
  "Coopérnico": {
   "linhas": [
@@ -372,7 +372,7 @@
   "falhas": 0
  },
  "EZU (Ezurimbol)": {
-  "falhas": 19
+  "falhas": 20
  },
  "Fortia": {
   "linhas": [
@@ -672,7 +672,7 @@
   "falhas": 0
  },
  "Iberdrola": {
-  "falhas": 19
+  "falhas": 20
  },
  "JAFplus": {
   "linhas": [
@@ -746,7 +746,6 @@
  },
  "MEO Energia": {
   "linhas": [
-   "Liguem-me grátis",
    "Fala com um especialista MEO e conhece a nossa melhor oferta"
   ],
   "falhas": 0
@@ -976,25 +975,25 @@
   "falhas": 0
  },
  "Casa do Povo de Valongo do Vouga": {
-  "falhas": 19
+  "falhas": 20
  },
  "Coop. Eléctrica de Vilarinho": {
-  "falhas": 19
+  "falhas": 20
  },
  "Coop. Eléctrica de Loureiro": {
-  "falhas": 19
+  "falhas": 20
  },
  "Cooproriz": {
-  "falhas": 19
+  "falhas": 20
  },
  "A Lord": {
-  "falhas": 19
+  "falhas": 20
  },
  "Coop. Eléctrica S. Simão de Novais": {
-  "falhas": 19
+  "falhas": 20
  },
  "EDA (Açores)": {
-  "falhas": 19
+  "falhas": 20
  },
  "EEM (Madeira)": {
   "linhas": [
@@ -1012,7 +1011,7 @@
   "falhas": 0
  },
  "Junta Freg. Cortes do Meio": {
-  "falhas": 19
+  "falhas": 20
  },
  "Floene – gás regulado (Beiragás, Dianagás, Duriensegás, Medigás, Paxgás, Tagusgás)": {
   "linhas": [
@@ -1179,7 +1178,6 @@
    "€{{currencyNumber(binding.previousPrice)}}/mês",
    "Convida os teus amigos para a fibra da Vodafone e recebe até €70 por cada amigo que aderir. Quanto mais amigos convidares, mais podes ganhar.",
    "Neste Natal, grandes descontos em Clube Viva.",
-   "Como encontrar as melhores ofertas da Black Friday em Portugal",
    "911691200 (taxação à tarifa rede móvel Vodafone) | 16912 (tarifa aplicável e outras linhas de contacto"
   ],
   "falhas": 0
@@ -1212,7 +1210,7 @@
   "falhas": 0
  },
  "Amigo (Vodafone)": {
-  "falhas": 19
+  "falhas": 20
  },
  "UZO": {
   "linhas": [
@@ -1257,9 +1255,9 @@
    "normalmente €239",
    "45 €"
   ],
-  "falhas": 0
+  "falhas": 1
  },
  "SMAS Sintra": {
-  "falhas": 19
+  "falhas": 20
  }
 }
