@@ -233,7 +233,7 @@
   "falhas": 0
  },
  "Axpo": {
-  "falhas": 21
+  "falhas": 22
  },
  "A Eléctrica Moreira de Cónegos": {
   "linhas": [
@@ -243,7 +243,7 @@
   "falhas": 0
  },
  "Capwatt": {
-  "falhas": 21
+  "falhas": 22
  },
  "CB Power": {
   "linhas": [
@@ -253,13 +253,13 @@
   "falhas": 0
  },
  "Cepsa": {
-  "falhas": 21
+  "falhas": 22
  },
  "Holaluz (Clidomer)": {
-  "falhas": 21
+  "falhas": 22
  },
  "CEVE": {
-  "falhas": 21
+  "falhas": 22
  },
  "Coopérnico": {
   "linhas": [
@@ -372,7 +372,7 @@
   "falhas": 0
  },
  "EZU (Ezurimbol)": {
-  "falhas": 21
+  "falhas": 22
  },
  "Fortia": {
   "linhas": [
@@ -672,7 +672,7 @@
   "falhas": 0
  },
  "Iberdrola": {
-  "falhas": 21
+  "falhas": 22
  },
  "JAFplus": {
   "linhas": [
@@ -746,9 +746,10 @@
  },
  "MEO Energia": {
   "linhas": [
+   "Liguem-me grátis",
    "Fala com um especialista MEO e conhece a nossa melhor oferta"
   ],
-  "falhas": 1
+  "falhas": 0
  },
  "Muon": {
   "linhas": [
@@ -790,7 +791,7 @@
    "Com a energia da ODF poderemos mover o mundo! Verifique os nossos preços e esqueça as surpresas nas suas faturas.",
    "Conheça nossas tarifas"
   ],
-  "falhas": 0
+  "falhas": 1
  },
  "Ynerluz (Petrotermica)": {
   "linhas": [
@@ -975,25 +976,25 @@
   "falhas": 0
  },
  "Casa do Povo de Valongo do Vouga": {
-  "falhas": 21
+  "falhas": 22
  },
  "Coop. Eléctrica de Vilarinho": {
-  "falhas": 21
+  "falhas": 22
  },
  "Coop. Eléctrica de Loureiro": {
-  "falhas": 21
+  "falhas": 22
  },
  "Cooproriz": {
-  "falhas": 21
+  "falhas": 22
  },
  "A Lord": {
-  "falhas": 21
+  "falhas": 22
  },
  "Coop. Eléctrica S. Simão de Novais": {
-  "falhas": 21
+  "falhas": 22
  },
  "EDA (Açores)": {
-  "falhas": 21
+  "falhas": 22
  },
  "EEM (Madeira)": {
   "linhas": [
@@ -1011,7 +1012,7 @@
   "falhas": 0
  },
  "Junta Freg. Cortes do Meio": {
-  "falhas": 21
+  "falhas": 22
  },
  "Floene – gás regulado (Beiragás, Dianagás, Duriensegás, Medigás, Paxgás, Tagusgás)": {
   "linhas": [
@@ -1152,7 +1153,7 @@
    "Ou €16/mês x 36 meses + €153,99 entrada",
    "Ou €17/mês x 24 meses + €131,99 entrada",
    "Tarifário para telemóvel",
-   "Recebe €50 em voucher para novas adesões",
+   "Recebe uma máquina Nescafé Dolce Gusto NEO Caffè para novas adesões. Campanha exclusiva online.",
    "Com um desconto de 50% em todas as câmaras",
    "Descobre na my NOS as ofertas que preparamos para ti",
    "Ver tarifários móveis",
@@ -1210,7 +1211,7 @@
   "falhas": 0
  },
  "Amigo (Vodafone)": {
-  "falhas": 21
+  "falhas": 22
  },
  "UZO": {
   "linhas": [
@@ -1249,15 +1250,12 @@
  },
  "Starlink": {
   "linhas": [
-   "Obtenha o Starlink a partir de 167,30€ (normalmente 239€).",
    "Introduza a sua morada para ver os planos e os preços.",
-   "A partir de €167.30 ·",
-   "normalmente €239",
    "45 €"
   ],
   "falhas": 0
  },
  "SMAS Sintra": {
-  "falhas": 21
+  "falhas": 22
  }
 }
