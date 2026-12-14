@@ -233,7 +233,7 @@
   "falhas": 0
  },
  "Axpo": {
-  "falhas": 26
+  "falhas": 27
  },
  "A Eléctrica Moreira de Cónegos": {
   "linhas": [
@@ -243,7 +243,7 @@
   "falhas": 0
  },
  "Capwatt": {
-  "falhas": 26
+  "falhas": 27
  },
  "CB Power": {
   "linhas": [
@@ -253,13 +253,13 @@
   "falhas": 0
  },
  "Cepsa": {
-  "falhas": 26
+  "falhas": 27
  },
  "Holaluz (Clidomer)": {
-  "falhas": 26
+  "falhas": 27
  },
  "CEVE": {
-  "falhas": 26
+  "falhas": 27
  },
  "Coopérnico": {
   "linhas": [
@@ -372,7 +372,7 @@
   "falhas": 0
  },
  "EZU (Ezurimbol)": {
-  "falhas": 26
+  "falhas": 27
  },
  "Fortia": {
   "linhas": [
@@ -672,7 +672,7 @@
   "falhas": 0
  },
  "Iberdrola": {
-  "falhas": 26
+  "falhas": 27
  },
  "JAFplus": {
   "linhas": [
@@ -776,6 +776,7 @@
    "€9,39",
    "€16,99",
    "€10,99",
+   "Liguem-me grátis",
    "Fala com um especialista MEO e conhece a nossa melhor oferta"
   ],
   "falhas": 0
@@ -820,7 +821,7 @@
    "Com a energia da ODF poderemos mover o mundo! Verifique os nossos preços e esqueça as surpresas nas suas faturas.",
    "Conheça nossas tarifas"
   ],
-  "falhas": 0
+  "falhas": 1
  },
  "Ynerluz (Petrotermica)": {
   "linhas": [
@@ -858,6 +859,7 @@
    "Tarifas personalizadas",
    "Receba a melhor oferta",
    "tarifa que melhor adapta",
+   "Saiba o que avaliar num contrato de energia a longo prazo: preços, duração, condições de renovação e rescisão, para uma decisão informada na sua empresa.",
    "Saiba como preparar a estratégia energética da sua empresa para 2027. Descubra como controlar custos, analisar consumos e escolher o tarifário de eletricidade mais adequado.",
    "Mercado energético: o que é o OMIP e como influencia os preços da eletricidade",
    "Descubra o que é o OMIP, como funciona o mercado de futuros de eletricidade e de que forma influencia os preços da energia e os custos das empresas em Portugal.",
@@ -1005,25 +1007,25 @@
   "falhas": 0
  },
  "Casa do Povo de Valongo do Vouga": {
-  "falhas": 26
+  "falhas": 27
  },
  "Coop. Eléctrica de Vilarinho": {
-  "falhas": 26
+  "falhas": 27
  },
  "Coop. Eléctrica de Loureiro": {
-  "falhas": 26
+  "falhas": 27
  },
  "Cooproriz": {
-  "falhas": 26
+  "falhas": 27
  },
  "A Lord": {
-  "falhas": 26
+  "falhas": 27
  },
  "Coop. Eléctrica S. Simão de Novais": {
-  "falhas": 26
+  "falhas": 27
  },
  "EDA (Açores)": {
-  "falhas": 26
+  "falhas": 27
  },
  "EEM (Madeira)": {
   "linhas": [
@@ -1041,7 +1043,7 @@
   "falhas": 0
  },
  "Junta Freg. Cortes do Meio": {
-  "falhas": 26
+  "falhas": 27
  },
  "Floene – gás regulado (Beiragás, Dianagás, Duriensegás, Medigás, Paxgás, Tagusgás)": {
   "linhas": [
@@ -1203,7 +1205,7 @@
    "Adere ao Tv Net Voz + Móvel com o router Ultra Hub Wi-Fi 7 desde €55/mês.",
    "Neste Natal, grandes descontos até €800 em Clube Viva",
    "Tarifários Móveis",
-   "Recebe €150 para os teus presentes",
+   "€150 para os teus presentes",
    "Neste Natal, ao aderires ao Tv Net Voz por apenas €29/mês durante 4 meses, recebes €150 para usares nos teus presentes na Loja Online.",
    "Xiaomi a um preço especial",
    "Grandes descontos até €530 em Clube Viva nos novos smartphones Xiaomi.",
@@ -1213,6 +1215,7 @@
    "€{{currencyNumber(discountTimePrice)}}",
    "€{{currencyNumber(binding.previousPrice)}}/mês",
    "Convida os teus amigos para a fibra da Vodafone e recebe até €70 por cada amigo que aderir. Quanto mais amigos convidares, mais podes ganhar.",
+   "Adere ao RED Infinity Giga, com dados ilimitados e 400 GB de Google AI Plus incluídos. Mais espaço para guardares tudo o que torna este Natal inesquecível.",
    "Neste Natal, grandes descontos em Clube Viva.",
    "911691200 (taxação à tarifa rede móvel Vodafone) | 16912 (tarifa aplicável e outras linhas de contacto"
   ],
@@ -1246,7 +1249,7 @@
   "falhas": 0
  },
  "Amigo (Vodafone)": {
-  "falhas": 26
+  "falhas": 27
  },
  "UZO": {
   "linhas": [
@@ -1291,9 +1294,9 @@
    "normalmente €239",
    "45 €"
   ],
-  "falhas": 1
+  "falhas": 0
  },
  "SMAS Sintra": {
-  "falhas": 26
+  "falhas": 27
  }
 }
