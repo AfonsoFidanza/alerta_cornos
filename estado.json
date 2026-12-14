@@ -233,7 +233,7 @@
   "falhas": 0
  },
  "Axpo": {
-  "falhas": 25
+  "falhas": 26
  },
  "A Eléctrica Moreira de Cónegos": {
   "linhas": [
@@ -243,7 +243,7 @@
   "falhas": 0
  },
  "Capwatt": {
-  "falhas": 25
+  "falhas": 26
  },
  "CB Power": {
   "linhas": [
@@ -253,13 +253,13 @@
   "falhas": 0
  },
  "Cepsa": {
-  "falhas": 25
+  "falhas": 26
  },
  "Holaluz (Clidomer)": {
-  "falhas": 25
+  "falhas": 26
  },
  "CEVE": {
-  "falhas": 25
+  "falhas": 26
  },
  "Coopérnico": {
   "linhas": [
@@ -372,7 +372,7 @@
   "falhas": 0
  },
  "EZU (Ezurimbol)": {
-  "falhas": 25
+  "falhas": 26
  },
  "Fortia": {
   "linhas": [
@@ -672,7 +672,7 @@
   "falhas": 0
  },
  "Iberdrola": {
-  "falhas": 25
+  "falhas": 26
  },
  "JAFplus": {
   "linhas": [
@@ -776,7 +776,6 @@
    "€9,39",
    "€16,99",
    "€10,99",
-   "Liguem-me grátis",
    "Fala com um especialista MEO e conhece a nossa melhor oferta"
   ],
   "falhas": 0
@@ -1006,25 +1005,25 @@
   "falhas": 0
  },
  "Casa do Povo de Valongo do Vouga": {
-  "falhas": 25
+  "falhas": 26
  },
  "Coop. Eléctrica de Vilarinho": {
-  "falhas": 25
+  "falhas": 26
  },
  "Coop. Eléctrica de Loureiro": {
-  "falhas": 25
+  "falhas": 26
  },
  "Cooproriz": {
-  "falhas": 25
+  "falhas": 26
  },
  "A Lord": {
-  "falhas": 25
+  "falhas": 26
  },
  "Coop. Eléctrica S. Simão de Novais": {
-  "falhas": 25
+  "falhas": 26
  },
  "EDA (Açores)": {
-  "falhas": 25
+  "falhas": 26
  },
  "EEM (Madeira)": {
   "linhas": [
@@ -1042,7 +1041,7 @@
   "falhas": 0
  },
  "Junta Freg. Cortes do Meio": {
-  "falhas": 25
+  "falhas": 26
  },
  "Floene – gás regulado (Beiragás, Dianagás, Duriensegás, Medigás, Paxgás, Tagusgás)": {
   "linhas": [
@@ -1154,34 +1153,38 @@
    "Estes dados serão utilizados para o conhecer melhor e enviar propostas de produtos e serviços, informação acerca de temas da sua preferência, benefícios ou promoções. Estes dados são guardados por um período máximo de 24 meses, caso não tenha ou não venha a celebrar um contrato com a NOS.",
    "Liguem-me grátis",
    "Na adesão a um pacote NOS 4, aproveita uma oferta de Natal exclusiva online",
-   "Até €380 de desconto",
+   "até -€310 de desconto",
    "128GB",
-   "€1.039,99",
+   "€559,99",
    "€",
    "-€",
-   "Ou €21/mês x 36 meses + €193,99 entrada",
+   "Ou €14/mês x 24 meses + €43,99 entrada",
    "256GB",
-   "€1.499,99",
-   "Ou €35/mês x 36 meses + €189,99 entrada",
-   "€889,99",
-   "Ou €27,5/mês x 36 meses + €169,99 entrada",
-   "€3.149,99",
-   "Ou €47,5/mês x 36 meses + €1.379,99 entrada",
-   "€2.999,99",
-   "Ou €47,5/mês x 36 meses + €1.229,99 entrada",
+   "€379,99",
+   "Ou €9/mês x 24 meses + €73,99 entrada",
+   "€939,99",
+   "Ou €23/mês x 24 meses + €77,99 entrada",
+   "€1.039,99",
+   "Ou €24/mês x 36 meses + €105,99 entrada",
    "512GB",
-   "Ou €28/mês x 36 meses + €111,99 entrada",
-   "€909,99",
-   "Ou €17/mês x 36 meses + €157,99 entrada",
+   "€1.499,99",
+   "Ou €30/mês x 36 meses + €319,99 entrada",
+   "€449,99",
+   "Ou €11/mês x 24 meses + €95,99 entrada",
+   "€309,99",
+   "Ou €8/mês x 24 meses + €37,99 entrada",
    "€199,99",
-   "Ou €11/mês x 12 meses + €42,99 entrada",
+   "Ou €11/mês x 12 meses + €47,99 entrada",
+   "€179,99",
+   "Ou €8/mês x 12 meses + €13,99 entrada",
+   "€409,99",
+   "Ou €7,5/mês x 24 meses + €59,99 entrada",
+   "€909,99",
+   "Ou €17/mês x 36 meses + €162,99 entrada",
    "€149,99",
    "Ou €8/mês x 12 meses + €33,99 entrada",
    "€579,99",
    "Ou €17/mês x 24 meses + €121,99 entrada",
-   "€809,99",
-   "Ou €16/mês x 36 meses + €153,99 entrada",
-   "Ou €17/mês x 24 meses + €131,99 entrada",
    "Tarifário para telemóvel",
    "Recebe uma máquina Nescafé Dolce Gusto NEO Caffè para novas adesões. Campanha exclusiva online.",
    "Com um desconto de 50% em todas as câmaras",
@@ -1243,7 +1246,7 @@
   "falhas": 0
  },
  "Amigo (Vodafone)": {
-  "falhas": 25
+  "falhas": 26
  },
  "UZO": {
   "linhas": [
@@ -1288,9 +1291,9 @@
    "normalmente €239",
    "45 €"
   ],
-  "falhas": 0
+  "falhas": 1
  },
  "SMAS Sintra": {
-  "falhas": 25
+  "falhas": 26
  }
 }
