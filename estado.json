@@ -213,7 +213,7 @@
    "Para mais informaÃ§Ãµes sobre tarifas reguladas e regime",
    "A escolha do tarifÃ¡rio depende do perfil de consumo e da disposiÃ§Ã£o"
   ],
-  "falhas": 0
+  "falhas": 1
  },
  "Alfa Energia": {
   "linhas": [
@@ -222,7 +222,7 @@
    "Encontre a tarifa mais adequada ao seu perfil de consumo.",
    "Autoconsumo FV"
   ],
-  "falhas": 0
+  "falhas": 1
  },
  "Audax": {
   "linhas": [
@@ -233,7 +233,7 @@
   "falhas": 0
  },
  "Axpo": {
-  "falhas": 28
+  "falhas": 29
  },
  "A Eléctrica Moreira de Cónegos": {
   "linhas": [
@@ -243,7 +243,7 @@
   "falhas": 0
  },
  "Capwatt": {
-  "falhas": 28
+  "falhas": 29
  },
  "CB Power": {
   "linhas": [
@@ -253,13 +253,13 @@
   "falhas": 0
  },
  "Cepsa": {
-  "falhas": 28
+  "falhas": 29
  },
  "Holaluz (Clidomer)": {
-  "falhas": 28
+  "falhas": 29
  },
  "CEVE": {
-  "falhas": 28
+  "falhas": 29
  },
  "Coopérnico": {
   "linhas": [
@@ -372,7 +372,7 @@
   "falhas": 0
  },
  "EZU (Ezurimbol)": {
-  "falhas": 28
+  "falhas": 29
  },
  "Fortia": {
   "linhas": [
@@ -672,7 +672,7 @@
   "falhas": 0
  },
  "Iberdrola": {
-  "falhas": 28
+  "falhas": 29
  },
  "JAFplus": {
   "linhas": [
@@ -776,7 +776,6 @@
    "€9,39",
    "€16,99",
    "€10,99",
-   "Liguem-me grátis",
    "Fala com um especialista MEO e conhece a nossa melhor oferta"
   ],
   "falhas": 0
@@ -821,7 +820,7 @@
    "Com a energia da ODF poderemos mover o mundo! Verifique os nossos preços e esqueça as surpresas nas suas faturas.",
    "Conheça nossas tarifas"
   ],
-  "falhas": 0
+  "falhas": 1
  },
  "Ynerluz (Petrotermica)": {
   "linhas": [
@@ -1007,25 +1006,25 @@
   "falhas": 0
  },
  "Casa do Povo de Valongo do Vouga": {
-  "falhas": 28
+  "falhas": 29
  },
  "Coop. Eléctrica de Vilarinho": {
-  "falhas": 28
+  "falhas": 29
  },
  "Coop. Eléctrica de Loureiro": {
-  "falhas": 28
+  "falhas": 29
  },
  "Cooproriz": {
-  "falhas": 28
+  "falhas": 29
  },
  "A Lord": {
-  "falhas": 28
+  "falhas": 29
  },
  "Coop. Eléctrica S. Simão de Novais": {
-  "falhas": 28
+  "falhas": 29
  },
  "EDA (Açores)": {
-  "falhas": 28
+  "falhas": 29
  },
  "EEM (Madeira)": {
   "linhas": [
@@ -1043,7 +1042,7 @@
   "falhas": 0
  },
  "Junta Freg. Cortes do Meio": {
-  "falhas": 28
+  "falhas": 29
  },
  "Floene – gás regulado (Beiragás, Dianagás, Duriensegás, Medigás, Paxgás, Tagusgás)": {
   "linhas": [
@@ -1075,7 +1074,7 @@
    "A Tarifa Social de gás natural é um apoio social que permite, às famílias em situação vulnerável e que a ela tenham direito, beneficiar de um desconto na Tarifa de Acesso às redes.",
    "Saiba quais são as condições de acesso à tarifa social, como é atribuída, o que pode fazer se não lhe foi atribuída aqui e quanto poderá poupar na fatura."
   ],
-  "falhas": 0
+  "falhas": 1
  },
  "CUR Gás Natural (Lisboagás, Lusitaniagás, Setgás)": {
   "linhas": [
@@ -1215,7 +1214,7 @@
    "€{{currencyNumber(discountTimePrice)}}",
    "€{{currencyNumber(binding.previousPrice)}}/mês",
    "Convida os teus amigos para a fibra da Vodafone e recebe até €70 por cada amigo que aderir. Quanto mais amigos convidares, mais podes ganhar.",
-   "Adere ao RED Infinity Giga, com dados ilimitados e 400 GB de Google AI Plus incluídos. Mais espaço para guardares tudo o que torna este Natal inesquecível.",
+   "Adere ao RED Infinity Giga, com dados ilimitados e 400GB de armazenamento incluídos. Aproveita o Gemini para criar e tornar este Natal inesquecível.",
    "Neste Natal, grandes descontos em Clube Viva.",
    "911691200 (taxação à tarifa rede móvel Vodafone) | 16912 (tarifa aplicável e outras linhas de contacto"
   ],
@@ -1249,7 +1248,7 @@
   "falhas": 0
  },
  "Amigo (Vodafone)": {
-  "falhas": 28
+  "falhas": 29
  },
  "UZO": {
   "linhas": [
@@ -1297,6 +1296,6 @@
   "falhas": 0
  },
  "SMAS Sintra": {
-  "falhas": 28
+  "falhas": 29
  }
 }
