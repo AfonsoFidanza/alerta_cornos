@@ -213,7 +213,7 @@
    "Para mais informaÃ§Ãµes sobre tarifas reguladas e regime",
    "A escolha do tarifÃ¡rio depende do perfil de consumo e da disposiÃ§Ã£o"
   ],
-  "falhas": 4
+  "falhas": 5
  },
  "Alfa Energia": {
   "linhas": [
@@ -233,7 +233,7 @@
   "falhas": 0
  },
  "Axpo": {
-  "falhas": 32
+  "falhas": 33
  },
  "A Eléctrica Moreira de Cónegos": {
   "linhas": [
@@ -243,7 +243,7 @@
   "falhas": 0
  },
  "Capwatt": {
-  "falhas": 32
+  "falhas": 33
  },
  "CB Power": {
   "linhas": [
@@ -253,13 +253,13 @@
   "falhas": 0
  },
  "Cepsa": {
-  "falhas": 32
+  "falhas": 33
  },
  "Holaluz (Clidomer)": {
-  "falhas": 32
+  "falhas": 33
  },
  "CEVE": {
-  "falhas": 32
+  "falhas": 33
  },
  "Coopérnico": {
   "linhas": [
@@ -372,7 +372,7 @@
   "falhas": 0
  },
  "EZU (Ezurimbol)": {
-  "falhas": 32
+  "falhas": 33
  },
  "Fortia": {
   "linhas": [
@@ -672,7 +672,7 @@
   "falhas": 0
  },
  "Iberdrola": {
-  "falhas": 32
+  "falhas": 33
  },
  "JAFplus": {
   "linhas": [
@@ -768,14 +768,15 @@
    "€29,99",
    "€18,99",
    "€9,99",
+   "€16,99",
    "Kit painéis solares com instalação para varandas",
    "€918,90",
    "€12,86",
    "Kit painéis solares auto instaláveis para varandas",
    "€670,58",
    "€9,39",
-   "€16,99",
    "€10,99",
+   "Liguem-me grátis",
    "Fala com um especialista MEO e conhece a nossa melhor oferta"
   ],
   "falhas": 0
@@ -1006,25 +1007,25 @@
   "falhas": 0
  },
  "Casa do Povo de Valongo do Vouga": {
-  "falhas": 32
+  "falhas": 33
  },
  "Coop. Eléctrica de Vilarinho": {
-  "falhas": 32
+  "falhas": 33
  },
  "Coop. Eléctrica de Loureiro": {
-  "falhas": 32
+  "falhas": 33
  },
  "Cooproriz": {
-  "falhas": 32
+  "falhas": 33
  },
  "A Lord": {
-  "falhas": 32
+  "falhas": 33
  },
  "Coop. Eléctrica S. Simão de Novais": {
-  "falhas": 32
+  "falhas": 33
  },
  "EDA (Açores)": {
-  "falhas": 32
+  "falhas": 33
  },
  "EEM (Madeira)": {
   "linhas": [
@@ -1042,7 +1043,7 @@
   "falhas": 0
  },
  "Junta Freg. Cortes do Meio": {
-  "falhas": 32
+  "falhas": 33
  },
  "Floene – gás regulado (Beiragás, Dianagás, Duriensegás, Medigás, Paxgás, Tagusgás)": {
   "linhas": [
@@ -1248,7 +1249,7 @@
   "falhas": 0
  },
  "Amigo (Vodafone)": {
-  "falhas": 32
+  "falhas": 33
  },
  "UZO": {
   "linhas": [
@@ -1296,6 +1297,6 @@
   "falhas": 0
  },
  "SMAS Sintra": {
-  "falhas": 32
+  "falhas": 33
  }
 }
