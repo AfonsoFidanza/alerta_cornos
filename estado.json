@@ -213,7 +213,7 @@
    "Para mais informaÃ§Ãµes sobre tarifas reguladas e regime",
    "A escolha do tarifÃ¡rio depende do perfil de consumo e da disposiÃ§Ã£o"
   ],
-  "falhas": 12
+  "falhas": 13
  },
  "Alfa Energia": {
   "linhas": [
@@ -233,7 +233,7 @@
   "falhas": 0
  },
  "Axpo": {
-  "falhas": 40
+  "falhas": 41
  },
  "A Eléctrica Moreira de Cónegos": {
   "linhas": [
@@ -243,7 +243,7 @@
   "falhas": 0
  },
  "Capwatt": {
-  "falhas": 40
+  "falhas": 41
  },
  "CB Power": {
   "linhas": [
@@ -253,13 +253,13 @@
   "falhas": 0
  },
  "Cepsa": {
-  "falhas": 40
+  "falhas": 41
  },
  "Holaluz (Clidomer)": {
-  "falhas": 40
+  "falhas": 41
  },
  "CEVE": {
-  "falhas": 40
+  "falhas": 41
  },
  "Coopérnico": {
   "linhas": [
@@ -372,7 +372,7 @@
   "falhas": 0
  },
  "EZU (Ezurimbol)": {
-  "falhas": 40
+  "falhas": 41
  },
  "Fortia": {
   "linhas": [
@@ -672,7 +672,7 @@
   "falhas": 0
  },
  "Iberdrola": {
-  "falhas": 40
+  "falhas": 41
  },
  "JAFplus": {
   "linhas": [
@@ -820,7 +820,7 @@
    "Com a energia da ODF poderemos mover o mundo! Verifique os nossos preços e esqueça as surpresas nas suas faturas.",
    "Conheça nossas tarifas"
   ],
-  "falhas": 1
+  "falhas": 2
  },
  "Ynerluz (Petrotermica)": {
   "linhas": [
@@ -1017,25 +1017,25 @@
   "falhas": 0
  },
  "Casa do Povo de Valongo do Vouga": {
-  "falhas": 40
+  "falhas": 41
  },
  "Coop. Eléctrica de Vilarinho": {
-  "falhas": 40
+  "falhas": 41
  },
  "Coop. Eléctrica de Loureiro": {
-  "falhas": 40
+  "falhas": 41
  },
  "Cooproriz": {
-  "falhas": 40
+  "falhas": 41
  },
  "A Lord": {
-  "falhas": 40
+  "falhas": 41
  },
  "Coop. Eléctrica S. Simão de Novais": {
-  "falhas": 40
+  "falhas": 41
  },
  "EDA (Açores)": {
-  "falhas": 40
+  "falhas": 41
  },
  "EEM (Madeira)": {
   "linhas": [
@@ -1053,7 +1053,7 @@
   "falhas": 0
  },
  "Junta Freg. Cortes do Meio": {
-  "falhas": 40
+  "falhas": 41
  },
  "Floene – gás regulado (Beiragás, Dianagás, Duriensegás, Medigás, Paxgás, Tagusgás)": {
   "linhas": [
@@ -1085,7 +1085,7 @@
    "A Tarifa Social de gás natural é um apoio social que permite, às famílias em situação vulnerável e que a ela tenham direito, beneficiar de um desconto na Tarifa de Acesso às redes.",
    "Saiba quais são as condições de acesso à tarifa social, como é atribuída, o que pode fazer se não lhe foi atribuída aqui e quanto poderá poupar na fatura."
   ],
-  "falhas": 3
+  "falhas": 4
  },
  "CUR Gás Natural (Lisboagás, Lusitaniagás, Setgás)": {
   "linhas": [
@@ -1262,7 +1262,7 @@
   "falhas": 0
  },
  "Amigo (Vodafone)": {
-  "falhas": 40
+  "falhas": 41
  },
  "UZO": {
   "linhas": [
@@ -1310,6 +1310,6 @@
   "falhas": 0
  },
  "SMAS Sintra": {
-  "falhas": 40
+  "falhas": 41
  }
 }
