@@ -213,7 +213,7 @@
    "Para mais informaÃ§Ãµes sobre tarifas reguladas e regime",
    "A escolha do tarifÃ¡rio depende do perfil de consumo e da disposiÃ§Ã£o"
   ],
-  "falhas": 18
+  "falhas": 19
  },
  "Alfa Energia": {
   "linhas": [
@@ -233,7 +233,7 @@
   "falhas": 0
  },
  "Axpo": {
-  "falhas": 46
+  "falhas": 47
  },
  "A Eléctrica Moreira de Cónegos": {
   "linhas": [
@@ -243,7 +243,7 @@
   "falhas": 0
  },
  "Capwatt": {
-  "falhas": 46
+  "falhas": 47
  },
  "CB Power": {
   "linhas": [
@@ -253,13 +253,13 @@
   "falhas": 0
  },
  "Cepsa": {
-  "falhas": 46
+  "falhas": 47
  },
  "Holaluz (Clidomer)": {
-  "falhas": 46
+  "falhas": 47
  },
  "CEVE": {
-  "falhas": 46
+  "falhas": 47
  },
  "Coopérnico": {
   "linhas": [
@@ -372,7 +372,7 @@
   "falhas": 0
  },
  "EZU (Ezurimbol)": {
-  "falhas": 46
+  "falhas": 47
  },
  "Fortia": {
   "linhas": [
@@ -672,7 +672,7 @@
   "falhas": 0
  },
  "Iberdrola": {
-  "falhas": 46
+  "falhas": 47
  },
  "JAFplus": {
   "linhas": [
@@ -776,6 +776,7 @@
    "€9,39",
    "€16,99",
    "€10,99",
+   "Liguem-me grátis",
    "Fala com um especialista MEO e conhece a nossa melhor oferta"
   ],
   "falhas": 0
@@ -1017,25 +1018,25 @@
   "falhas": 0
  },
  "Casa do Povo de Valongo do Vouga": {
-  "falhas": 46
+  "falhas": 47
  },
  "Coop. Eléctrica de Vilarinho": {
-  "falhas": 46
+  "falhas": 47
  },
  "Coop. Eléctrica de Loureiro": {
-  "falhas": 46
+  "falhas": 47
  },
  "Cooproriz": {
-  "falhas": 46
+  "falhas": 47
  },
  "A Lord": {
-  "falhas": 46
+  "falhas": 47
  },
  "Coop. Eléctrica S. Simão de Novais": {
-  "falhas": 46
+  "falhas": 47
  },
  "EDA (Açores)": {
-  "falhas": 46
+  "falhas": 47
  },
  "EEM (Madeira)": {
   "linhas": [
@@ -1053,7 +1054,7 @@
   "falhas": 0
  },
  "Junta Freg. Cortes do Meio": {
-  "falhas": 46
+  "falhas": 47
  },
  "Floene – gás regulado (Beiragás, Dianagás, Duriensegás, Medigás, Paxgás, Tagusgás)": {
   "linhas": [
@@ -1085,7 +1086,7 @@
    "A Tarifa Social de gás natural é um apoio social que permite, às famílias em situação vulnerável e que a ela tenham direito, beneficiar de um desconto na Tarifa de Acesso às redes.",
    "Saiba quais são as condições de acesso à tarifa social, como é atribuída, o que pode fazer se não lhe foi atribuída aqui e quanto poderá poupar na fatura."
   ],
-  "falhas": 9
+  "falhas": 10
  },
  "CUR Gás Natural (Lisboagás, Lusitaniagás, Setgás)": {
   "linhas": [
@@ -1262,7 +1263,7 @@
   "falhas": 0
  },
  "Amigo (Vodafone)": {
-  "falhas": 46
+  "falhas": 47
  },
  "UZO": {
   "linhas": [
@@ -1307,9 +1308,9 @@
    "normalmente €239",
    "45 €"
   ],
-  "falhas": 0
+  "falhas": 1
  },
  "SMAS Sintra": {
-  "falhas": 46
+  "falhas": 47
  }
 }
