@@ -213,7 +213,7 @@
    "Para mais informaÃ§Ãµes sobre tarifas reguladas e regime",
    "A escolha do tarifÃ¡rio depende do perfil de consumo e da disposiÃ§Ã£o"
   ],
-  "falhas": 23
+  "falhas": 24
  },
  "Alfa Energia": {
   "linhas": [
@@ -233,17 +233,17 @@
   "falhas": 0
  },
  "Axpo": {
-  "falhas": 51
+  "falhas": 52
  },
  "A Eléctrica Moreira de Cónegos": {
   "linhas": [
    "R. L., os nossos tarifários e todas as informações que sejam consideradas pertinentes.",
    "Os cookies de publicidade são usados para fornecer aos visitantes anúncios e campanhas de marketing relevantes. Estes cookies rastreiam os visitantes em sites e recolhem informações para fornecer anúncios personalizados."
   ],
-  "falhas": 1
+  "falhas": 0
  },
  "Capwatt": {
-  "falhas": 51
+  "falhas": 52
  },
  "CB Power": {
   "linhas": [
@@ -253,13 +253,13 @@
   "falhas": 0
  },
  "Cepsa": {
-  "falhas": 51
+  "falhas": 52
  },
  "Holaluz (Clidomer)": {
-  "falhas": 51
+  "falhas": 52
  },
  "CEVE": {
-  "falhas": 51
+  "falhas": 52
  },
  "Coopérnico": {
   "linhas": [
@@ -283,7 +283,8 @@
    "Um mundo de benefícios em mais de 100 parceiros com descontos todos os meses.",
    "Oferta de",
    "€/mês",
-   "Associe o cartão Poupa Mais ao seu contrato EDP Comercial e poupe até 20€/Mês na fatura de energia."
+   "Associe o cartão Poupa Mais ao seu contrato EDP Comercial e poupe até 20€/Mês na fatura de energia.",
+   "A EDP mantém-se entre as elétricas mais sustentáveis do mundo, com uma pontuação de 87/100 que a coloca no Top 5% do Corporate Sustainability Assessment (CSA) 2025 da S&P Global."
   ],
   "falhas": 0
  },
@@ -372,7 +373,7 @@
   "falhas": 0
  },
  "EZU (Ezurimbol)": {
-  "falhas": 51
+  "falhas": 52
  },
  "Fortia": {
   "linhas": [
@@ -669,10 +670,10 @@
    "Abastecimento mínimo de 50€",
    "Desconto 10%"
   ],
-  "falhas": 1
+  "falhas": 0
  },
  "Iberdrola": {
-  "falhas": 51
+  "falhas": 52
  },
  "JAFplus": {
   "linhas": [
@@ -685,8 +686,8 @@
    "Potência (€/dia)",
    "Energia (€/kWh)",
    "Consultar preços de referência",
-   "Os valores apresentados não incluem as tarifas de acesso às redes reguladas pela ERSE a partir de 01 de janeiro de 2026.",
-   "os valores da energia com as tarifas de acesso às redes em vigor.",
+   "Os valores apresentados não incluem as tarifas de acesso às redes reguladas pela ERSE a partir de 01 de janeiro de 2027.",
+   "Consulte, aqui os valores da energia com as tarifas de acesso às redes em vigor.",
    "De momento, a JAFplus não dispõe de uma oferta em condições de preço regulado.",
    "Composição do preço de eletricidade",
    "O preço da eletricidade é composto por:",
@@ -710,7 +711,7 @@
    "Popup casa | eletricidade | tarifa social",
    "Os valores apresentados têm como base as tarifas de acesso às redes reguladas pela ERSE para 2021."
   ],
-  "falhas": 1
+  "falhas": 0
  },
  "Logica Energy": {
   "linhas": [
@@ -719,7 +720,7 @@
    "Energia Excedente",
    "CONSULTE OS NOSSOS TARIFÁRIOS"
   ],
-  "falhas": 1
+  "falhas": 0
  },
  "Luzboa": {
   "linhas": [
@@ -768,7 +769,6 @@
    "€29,99",
    "€18,99",
    "€9,99",
-   "€10,99",
    "Kit painéis solares com instalação para varandas",
    "€918,90",
    "€12,86",
@@ -776,6 +776,8 @@
    "€670,58",
    "€9,39",
    "€16,99",
+   "€10,99",
+   "Liguem-me grátis",
    "Fala com um especialista MEO e conhece a nossa melhor oferta"
   ],
   "falhas": 0
@@ -837,7 +839,7 @@
    "Campanha não acumulável com outras em vigor.",
    "Preços de Referência"
   ],
-  "falhas": 1
+  "falhas": 0
  },
  "Portulogos": {
   "linhas": [
@@ -847,7 +849,7 @@
    "Trabalhamos arduamente para garantir que as necessidades energéticas sejam atendidas de forma responsável, promovendo um futuro mais sustentável. Combinamos inovação tecnológica com práticas ecológicas para oferecer soluções energéticas eficientes e amigas do ambiente",
    "de contratar energia 100% verde."
   ],
-  "falhas": 1
+  "falhas": 0
  },
  "Nabalia (Propensalternativa)": {
   "linhas": [
@@ -969,7 +971,7 @@
    "Apoiamos a constituição e licenciamento de Comunidades de Energia Renovável (CER), promovendo a partilha de energia entre vizinhos e empresas.",
    "Promovemos a digitalização e a gestão inteligente da procura de energia, otimizando o consumo e reduzindo desperdícios."
   ],
-  "falhas": 1
+  "falhas": 0
  },
  "ZUG Power": {
   "linhas": [
@@ -980,7 +982,7 @@
    "Um preço à medida da sua empresa, sem surpresas na fatura.",
    "Ver tarifas de luz"
   ],
-  "falhas": 1
+  "falhas": 0
  },
  "Dourogás": {
   "linhas": [
@@ -989,7 +991,7 @@
    "imediata no preço do gás",
    "Preços de referência"
   ],
-  "falhas": 1
+  "falhas": 0
  },
  "Naturgy (G.N. Comercializadora)": {
   "linhas": [
@@ -1014,28 +1016,28 @@
    "Tarifários",
    "Organizamos atividades e eventos culturais que enriquecem a vida comunitária, promovendo a arte e a cultura em Rebordosa."
   ],
-  "falhas": 1
+  "falhas": 0
  },
  "Casa do Povo de Valongo do Vouga": {
-  "falhas": 51
+  "falhas": 52
  },
  "Coop. Eléctrica de Vilarinho": {
-  "falhas": 51
+  "falhas": 52
  },
  "Coop. Eléctrica de Loureiro": {
-  "falhas": 51
+  "falhas": 52
  },
  "Cooproriz": {
-  "falhas": 51
+  "falhas": 52
  },
  "A Lord": {
-  "falhas": 51
+  "falhas": 52
  },
  "Coop. Eléctrica S. Simão de Novais": {
-  "falhas": 51
+  "falhas": 52
  },
  "EDA (Açores)": {
-  "falhas": 51
+  "falhas": 52
  },
  "EEM (Madeira)": {
   "linhas": [
@@ -1053,7 +1055,7 @@
   "falhas": 0
  },
  "Junta Freg. Cortes do Meio": {
-  "falhas": 51
+  "falhas": 52
  },
  "Floene – gás regulado (Beiragás, Dianagás, Duriensegás, Medigás, Paxgás, Tagusgás)": {
   "linhas": [
@@ -1085,7 +1087,7 @@
    "A Tarifa Social de gás natural é um apoio social que permite, às famílias em situação vulnerável e que a ela tenham direito, beneficiar de um desconto na Tarifa de Acesso às redes.",
    "Saiba quais são as condições de acesso à tarifa social, como é atribuída, o que pode fazer se não lhe foi atribuída aqui e quanto poderá poupar na fatura."
   ],
-  "falhas": 14
+  "falhas": 15
  },
  "CUR Gás Natural (Lisboagás, Lusitaniagás, Setgás)": {
   "linhas": [
@@ -1101,7 +1103,7 @@
    "Entre os dias 9 e 12 de novembro, a Sonorgas promoveu a Semana da Segurança, em Vila Pouca de Aguiar, subordinada ao tema “A Segurança como Pilar da Prevenção: Preparar,...",
    "Tarifa social"
   ],
-  "falhas": 1
+  "falhas": 0
  },
  "Goldenergy · venda de excedentes": {
   "linhas": [
@@ -1164,9 +1166,15 @@
    "Deixa o teu número e nós ligamos grátis",
    "Estes dados serão utilizados para o conhecer melhor e enviar propostas de produtos e serviços, informação acerca de temas da sua preferência, benefícios ou promoções. Estes dados são guardados por um período máximo de 24 meses, caso não tenha ou não venha a celebrar um contrato com a NOS.",
    "Liguem-me grátis",
-   "Na adesão a um pacote NOS 4, aproveita uma oferta de Natal exclusiva online",
+   "Ver tarifários móveis",
+   "Recebe €50 em voucher",
+   "Na adesão a um tarifário para telemóvel",
+   "Ver tarifários",
+   "Com um desconto de 50% em todas as câmaras",
+   "Desde €10/mês e com €20 de desconto só para clientes NOS",
    "Últimos descontos",
    "até €310",
+   "Compra agora e aproveita os descontos",
    "128GB",
    "€559,99",
    "€",
@@ -1198,15 +1206,10 @@
    "Ou €8/mês x 12 meses + €33,99 entrada",
    "€579,99",
    "Ou €17/mês x 24 meses + €121,99 entrada",
-   "Tarifário para telemóvel",
-   "Recebe €50 em voucher para novas adesões",
-   "Com um desconto de 50% em todas as câmaras",
-   "Desde €10/mês e com €20 de desconto só para clientes NOS",
    "Descobre na my NOS as ofertas que preparamos para ti",
-   "Ver tarifários móveis",
+   "Aproveita as melhores ofertas da NOS",
+   "Leva os gigas que precisas neste Natal, sem surpresas na fatura. 5GB para usares em 8 dias por €20",
    "Combina o teu pacote NOS com a Galp e o Continente e podes poupar mais de €600 por ano",
-   "Leva os gigas que precisas neste Natal, sem surpresas na fatura. 5GB para usares em 8 dias por 20€",
-   "Queres aderir? Ligamos grátis",
    "Adere a um tarifário NOS"
   ],
   "falhas": 0
@@ -1262,7 +1265,7 @@
   "falhas": 0
  },
  "Amigo (Vodafone)": {
-  "falhas": 51
+  "falhas": 52
  },
  "UZO": {
   "linhas": [
@@ -1310,6 +1313,6 @@
   "falhas": 0
  },
  "SMAS Sintra": {
-  "falhas": 51
+  "falhas": 52
  }
 }
