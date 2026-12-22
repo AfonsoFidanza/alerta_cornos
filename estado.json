@@ -213,7 +213,7 @@
    "Para mais informaÃ§Ãµes sobre tarifas reguladas e regime",
    "A escolha do tarifÃ¡rio depende do perfil de consumo e da disposiÃ§Ã£o"
   ],
-  "falhas": 27
+  "falhas": 28
  },
  "Alfa Energia": {
   "linhas": [
@@ -233,7 +233,7 @@
   "falhas": 0
  },
  "Axpo": {
-  "falhas": 55
+  "falhas": 56
  },
  "A Eléctrica Moreira de Cónegos": {
   "linhas": [
@@ -243,7 +243,7 @@
   "falhas": 0
  },
  "Capwatt": {
-  "falhas": 55
+  "falhas": 56
  },
  "CB Power": {
   "linhas": [
@@ -253,13 +253,13 @@
   "falhas": 0
  },
  "Cepsa": {
-  "falhas": 55
+  "falhas": 56
  },
  "Holaluz (Clidomer)": {
-  "falhas": 55
+  "falhas": 56
  },
  "CEVE": {
-  "falhas": 55
+  "falhas": 56
  },
  "Coopérnico": {
   "linhas": [
@@ -373,7 +373,7 @@
   "falhas": 0
  },
  "EZU (Ezurimbol)": {
-  "falhas": 55
+  "falhas": 56
  },
  "Fortia": {
   "linhas": [
@@ -673,7 +673,7 @@
   "falhas": 0
  },
  "Iberdrola": {
-  "falhas": 55
+  "falhas": 56
  },
  "JAFplus": {
   "linhas": [
@@ -769,7 +769,6 @@
    "€29,99",
    "€18,99",
    "€9,99",
-   "€10,99",
    "Kit painéis solares com instalação para varandas",
    "€918,90",
    "€12,86",
@@ -777,6 +776,7 @@
    "€670,58",
    "€9,39",
    "€16,99",
+   "€10,99",
    "Liguem-me grátis",
    "Fala com um especialista MEO e conhece a nossa melhor oferta"
   ],
@@ -1019,25 +1019,25 @@
   "falhas": 0
  },
  "Casa do Povo de Valongo do Vouga": {
-  "falhas": 55
+  "falhas": 56
  },
  "Coop. Eléctrica de Vilarinho": {
-  "falhas": 55
+  "falhas": 56
  },
  "Coop. Eléctrica de Loureiro": {
-  "falhas": 55
+  "falhas": 56
  },
  "Cooproriz": {
-  "falhas": 55
+  "falhas": 56
  },
  "A Lord": {
-  "falhas": 55
+  "falhas": 56
  },
  "Coop. Eléctrica S. Simão de Novais": {
-  "falhas": 55
+  "falhas": 56
  },
  "EDA (Açores)": {
-  "falhas": 55
+  "falhas": 56
  },
  "EEM (Madeira)": {
   "linhas": [
@@ -1055,7 +1055,7 @@
   "falhas": 0
  },
  "Junta Freg. Cortes do Meio": {
-  "falhas": 55
+  "falhas": 56
  },
  "Floene – gás regulado (Beiragás, Dianagás, Duriensegás, Medigás, Paxgás, Tagusgás)": {
   "linhas": [
@@ -1087,7 +1087,7 @@
    "A Tarifa Social de gás natural é um apoio social que permite, às famílias em situação vulnerável e que a ela tenham direito, beneficiar de um desconto na Tarifa de Acesso às redes.",
    "Saiba quais são as condições de acesso à tarifa social, como é atribuída, o que pode fazer se não lhe foi atribuída aqui e quanto poderá poupar na fatura."
   ],
-  "falhas": 18
+  "falhas": 19
  },
  "CUR Gás Natural (Lisboagás, Lusitaniagás, Setgás)": {
   "linhas": [
@@ -1266,7 +1266,7 @@
   "falhas": 0
  },
  "Amigo (Vodafone)": {
-  "falhas": 55
+  "falhas": 56
  },
  "UZO": {
   "linhas": [
@@ -1314,6 +1314,6 @@
   "falhas": 0
  },
  "SMAS Sintra": {
-  "falhas": 55
+  "falhas": 56
  }
 }
