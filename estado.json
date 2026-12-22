@@ -213,7 +213,7 @@
    "Para mais informaÃ§Ãµes sobre tarifas reguladas e regime",
    "A escolha do tarifÃ¡rio depende do perfil de consumo e da disposiÃ§Ã£o"
   ],
-  "falhas": 24
+  "falhas": 25
  },
  "Alfa Energia": {
   "linhas": [
@@ -233,7 +233,7 @@
   "falhas": 0
  },
  "Axpo": {
-  "falhas": 52
+  "falhas": 53
  },
  "A Eléctrica Moreira de Cónegos": {
   "linhas": [
@@ -243,7 +243,7 @@
   "falhas": 0
  },
  "Capwatt": {
-  "falhas": 52
+  "falhas": 53
  },
  "CB Power": {
   "linhas": [
@@ -253,13 +253,13 @@
   "falhas": 0
  },
  "Cepsa": {
-  "falhas": 52
+  "falhas": 53
  },
  "Holaluz (Clidomer)": {
-  "falhas": 52
+  "falhas": 53
  },
  "CEVE": {
-  "falhas": 52
+  "falhas": 53
  },
  "Coopérnico": {
   "linhas": [
@@ -373,7 +373,7 @@
   "falhas": 0
  },
  "EZU (Ezurimbol)": {
-  "falhas": 52
+  "falhas": 53
  },
  "Fortia": {
   "linhas": [
@@ -673,7 +673,7 @@
   "falhas": 0
  },
  "Iberdrola": {
-  "falhas": 52
+  "falhas": 53
  },
  "JAFplus": {
   "linhas": [
@@ -777,7 +777,6 @@
    "€9,39",
    "€16,99",
    "€10,99",
-   "Liguem-me grátis",
    "Fala com um especialista MEO e conhece a nossa melhor oferta"
   ],
   "falhas": 0
@@ -822,7 +821,7 @@
    "Com a energia da ODF poderemos mover o mundo! Verifique os nossos preços e esqueça as surpresas nas suas faturas.",
    "Conheça nossas tarifas"
   ],
-  "falhas": 0
+  "falhas": 1
  },
  "Ynerluz (Petrotermica)": {
   "linhas": [
@@ -1019,25 +1018,25 @@
   "falhas": 0
  },
  "Casa do Povo de Valongo do Vouga": {
-  "falhas": 52
+  "falhas": 53
  },
  "Coop. Eléctrica de Vilarinho": {
-  "falhas": 52
+  "falhas": 53
  },
  "Coop. Eléctrica de Loureiro": {
-  "falhas": 52
+  "falhas": 53
  },
  "Cooproriz": {
-  "falhas": 52
+  "falhas": 53
  },
  "A Lord": {
-  "falhas": 52
+  "falhas": 53
  },
  "Coop. Eléctrica S. Simão de Novais": {
-  "falhas": 52
+  "falhas": 53
  },
  "EDA (Açores)": {
-  "falhas": 52
+  "falhas": 53
  },
  "EEM (Madeira)": {
   "linhas": [
@@ -1055,7 +1054,7 @@
   "falhas": 0
  },
  "Junta Freg. Cortes do Meio": {
-  "falhas": 52
+  "falhas": 53
  },
  "Floene – gás regulado (Beiragás, Dianagás, Duriensegás, Medigás, Paxgás, Tagusgás)": {
   "linhas": [
@@ -1087,7 +1086,7 @@
    "A Tarifa Social de gás natural é um apoio social que permite, às famílias em situação vulnerável e que a ela tenham direito, beneficiar de um desconto na Tarifa de Acesso às redes.",
    "Saiba quais são as condições de acesso à tarifa social, como é atribuída, o que pode fazer se não lhe foi atribuída aqui e quanto poderá poupar na fatura."
   ],
-  "falhas": 15
+  "falhas": 16
  },
  "CUR Gás Natural (Lisboagás, Lusitaniagás, Setgás)": {
   "linhas": [
@@ -1265,7 +1264,7 @@
   "falhas": 0
  },
  "Amigo (Vodafone)": {
-  "falhas": 52
+  "falhas": 53
  },
  "UZO": {
   "linhas": [
@@ -1313,6 +1312,6 @@
   "falhas": 0
  },
  "SMAS Sintra": {
-  "falhas": 52
+  "falhas": 53
  }
 }
