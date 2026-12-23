@@ -213,7 +213,7 @@
    "Para mais informaÃ§Ãµes sobre tarifas reguladas e regime",
    "A escolha do tarifÃ¡rio depende do perfil de consumo e da disposiÃ§Ã£o"
   ],
-  "falhas": 28
+  "falhas": 29
  },
  "Alfa Energia": {
   "linhas": [
@@ -233,7 +233,7 @@
   "falhas": 0
  },
  "Axpo": {
-  "falhas": 56
+  "falhas": 57
  },
  "A Eléctrica Moreira de Cónegos": {
   "linhas": [
@@ -243,7 +243,7 @@
   "falhas": 0
  },
  "Capwatt": {
-  "falhas": 56
+  "falhas": 57
  },
  "CB Power": {
   "linhas": [
@@ -253,13 +253,13 @@
   "falhas": 0
  },
  "Cepsa": {
-  "falhas": 56
+  "falhas": 57
  },
  "Holaluz (Clidomer)": {
-  "falhas": 56
+  "falhas": 57
  },
  "CEVE": {
-  "falhas": 56
+  "falhas": 57
  },
  "Coopérnico": {
   "linhas": [
@@ -373,7 +373,7 @@
   "falhas": 0
  },
  "EZU (Ezurimbol)": {
-  "falhas": 56
+  "falhas": 57
  },
  "Fortia": {
   "linhas": [
@@ -673,7 +673,7 @@
   "falhas": 0
  },
  "Iberdrola": {
-  "falhas": 56
+  "falhas": 57
  },
  "JAFplus": {
   "linhas": [
@@ -777,7 +777,6 @@
    "€9,39",
    "€16,99",
    "€10,99",
-   "Liguem-me grátis",
    "Fala com um especialista MEO e conhece a nossa melhor oferta"
   ],
   "falhas": 0
@@ -1019,25 +1018,25 @@
   "falhas": 0
  },
  "Casa do Povo de Valongo do Vouga": {
-  "falhas": 56
+  "falhas": 57
  },
  "Coop. Eléctrica de Vilarinho": {
-  "falhas": 56
+  "falhas": 57
  },
  "Coop. Eléctrica de Loureiro": {
-  "falhas": 56
+  "falhas": 57
  },
  "Cooproriz": {
-  "falhas": 56
+  "falhas": 57
  },
  "A Lord": {
-  "falhas": 56
+  "falhas": 57
  },
  "Coop. Eléctrica S. Simão de Novais": {
-  "falhas": 56
+  "falhas": 57
  },
  "EDA (Açores)": {
-  "falhas": 56
+  "falhas": 57
  },
  "EEM (Madeira)": {
   "linhas": [
@@ -1055,7 +1054,7 @@
   "falhas": 0
  },
  "Junta Freg. Cortes do Meio": {
-  "falhas": 56
+  "falhas": 57
  },
  "Floene – gás regulado (Beiragás, Dianagás, Duriensegás, Medigás, Paxgás, Tagusgás)": {
   "linhas": [
@@ -1087,7 +1086,7 @@
    "A Tarifa Social de gás natural é um apoio social que permite, às famílias em situação vulnerável e que a ela tenham direito, beneficiar de um desconto na Tarifa de Acesso às redes.",
    "Saiba quais são as condições de acesso à tarifa social, como é atribuída, o que pode fazer se não lhe foi atribuída aqui e quanto poderá poupar na fatura."
   ],
-  "falhas": 19
+  "falhas": 20
  },
  "CUR Gás Natural (Lisboagás, Lusitaniagás, Setgás)": {
   "linhas": [
@@ -1217,6 +1216,12 @@
  },
  "Vodafone": {
   "linhas": [
+   "Condições de Oferta de Serviços",
+   "Tarifários Pós Pagos",
+   "Tarifários Pré Pagos",
+   "Melhorar o meu tarifário",
+   "Clube Viva (2 pontos = 1€)",
+   "Para tornar a palavra-passe mais segura inclua maiúsculas, dígitos e caracteres especiais (permitidos: @ - _ + / \\ # $ % ! ? : . ( ) { } [ ] ^ ~)",
    "€55/mês.",
    "Neste Natal, grandes descontos até €800 em Clube Viva",
    "Tarifários Móveis",
@@ -1225,14 +1230,57 @@
    "Xiaomi a um preço especial",
    "Grandes descontos até €530 em Clube Viva nos novos smartphones Xiaomi.",
    "Adere a um pacote fibra e recebe um voucher de €150 para comprares as tuas prendas de Natal na Loja Online Vodafone.",
-   "€{{currencyNumber(binding.price)}}",
-   "€{{currencyNumber(pricePerNumber)}}",
-   "€{{currencyNumber(discountTimePrice)}}",
-   "€{{currencyNumber(binding.previousPrice)}}/mês",
+   "€29",
+   "€47",
+   "1/1 Gbps",
+   "Desconto online €18 x 4 meses",
+   "Desconto €3 x 24 meses",
+   "Oferta 1ª mensalidade",
+   "Voucher €150 na loja online",
+   "€55",
+   "€58/mês",
+   "200 GB",
+   "Voucher €100 para Smart TV",
+   "€63",
+   "€66/mês",
    "Convida os teus amigos para a fibra da Vodafone e recebe até €70 por cada amigo que aderir. Quanto mais amigos convidares, mais podes ganhar.",
+   "Poupa até €460 em Clube Viva",
+   "Oferta 3 meses de seguro",
+   "€1149,90",
+   "€1399,90",
+   "€939,90",
+   "Poupa até €250 em Clube Viva",
+   "€1089,90",
+   "€1139,90",
+   "€889,90",
+   "Poupa até €420 em Clube Viva",
+   "€649,91",
+   "€899,90",
+   "€479,90",
+   "Poupa até €220 em Clube Viva",
+   "€1499,90",
+   "€1279,90",
+   "Poupa até €135 em Clube Viva",
+   "€849,89",
+   "€909,90",
+   "€774,90",
+   "Poupa até €145 em Clube Viva",
+   "€499,90",
+   "€549,90",
+   "€404,90",
+   "Poupa até €5 em Clube Viva",
+   "€59,90",
+   "€54,90",
+   "Poupa até €15 em Clube Viva",
+   "€149,90",
+   "€134,90",
    "Adere ao RED Infinity Giga, com dados ilimitados e 400GB de armazenamento incluídos. Aproveita o Gemini para criar e tornar este Natal inesquecível.",
    "Neste Natal, grandes descontos em Clube Viva.",
-   "911691200 (taxação à tarifa rede móvel Vodafone) | 16912 (tarifa aplicável e outras linhas de contacto"
+   "911691200 (taxação à tarifa rede móvel Vodafone) | 16912 (tarifa aplicável e outras linhas de contacto",
+   "Descobre as ofertas",
+   "Liguem-me grátis",
+   "Contacto telefónico (taxação à tarifa rede móvel Vodafone):",
+   "Ligamos-lhe grátis"
   ],
   "falhas": 0
  },
@@ -1266,7 +1314,7 @@
   "falhas": 0
  },
  "Amigo (Vodafone)": {
-  "falhas": 56
+  "falhas": 57
  },
  "UZO": {
   "linhas": [
@@ -1314,6 +1362,6 @@
   "falhas": 0
  },
  "SMAS Sintra": {
-  "falhas": 56
+  "falhas": 57
  }
 }
