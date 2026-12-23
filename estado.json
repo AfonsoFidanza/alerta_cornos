@@ -213,7 +213,7 @@
    "Para mais informaÃ§Ãµes sobre tarifas reguladas e regime",
    "A escolha do tarifÃ¡rio depende do perfil de consumo e da disposiÃ§Ã£o"
   ],
-  "falhas": 31
+  "falhas": 32
  },
  "Alfa Energia": {
   "linhas": [
@@ -233,7 +233,7 @@
   "falhas": 0
  },
  "Axpo": {
-  "falhas": 59
+  "falhas": 60
  },
  "A Eléctrica Moreira de Cónegos": {
   "linhas": [
@@ -243,7 +243,7 @@
   "falhas": 0
  },
  "Capwatt": {
-  "falhas": 59
+  "falhas": 60
  },
  "CB Power": {
   "linhas": [
@@ -253,13 +253,13 @@
   "falhas": 0
  },
  "Cepsa": {
-  "falhas": 59
+  "falhas": 60
  },
  "Holaluz (Clidomer)": {
-  "falhas": 59
+  "falhas": 60
  },
  "CEVE": {
-  "falhas": 59
+  "falhas": 60
  },
  "Coopérnico": {
   "linhas": [
@@ -292,7 +292,7 @@
    "Com a otimização dos fatores Momento, Informação e Risco aplicamos estratégias de aquisição para a melhor oferta de preço ao Cliente.",
    "Desenvolvemos e testamos soluções que promovem a flexibilidade do lado do consumo"
   ],
-  "falhas": 1
+  "falhas": 2
  },
  "Endesa": {
   "linhas": [
@@ -363,7 +363,6 @@
    "Seja verão ou inverno, o preço por kWh mantém-se igual durante 12 meses.",
    "Esqueça os horários específicos! Com Fácil Plus paga sempre o mesmo preço por kWh, para que possa usar a luz e o gás quando quiser, e às horas que quiser!",
    "Guias e dicas sobre tarifas de eletricidade e energia",
-   "Respondemos a todas as suas perguntas para que possa começar a poupar logo que possível com as nossas tarifas.",
    "Qual a melhor tarifa de eletricidade em dezembro de 2026",
    "Descubra qual é a melhor tarifa de luz em Portugal, em 2026, segundo o seu consumo, potência, perfil e a comparação entre fixa, indexada e bi-horária.",
    "TARIFAS",
@@ -373,7 +372,7 @@
   "falhas": 0
  },
  "EZU (Ezurimbol)": {
-  "falhas": 59
+  "falhas": 60
  },
  "Fortia": {
   "linhas": [
@@ -674,7 +673,7 @@
   "falhas": 0
  },
  "Iberdrola": {
-  "falhas": 59
+  "falhas": 60
  },
  "JAFplus": {
   "linhas": [
@@ -1023,25 +1022,25 @@
   "falhas": 0
  },
  "Casa do Povo de Valongo do Vouga": {
-  "falhas": 59
+  "falhas": 60
  },
  "Coop. Eléctrica de Vilarinho": {
-  "falhas": 59
+  "falhas": 60
  },
  "Coop. Eléctrica de Loureiro": {
-  "falhas": 59
+  "falhas": 60
  },
  "Cooproriz": {
-  "falhas": 59
+  "falhas": 60
  },
  "A Lord": {
-  "falhas": 59
+  "falhas": 60
  },
  "Coop. Eléctrica S. Simão de Novais": {
-  "falhas": 59
+  "falhas": 60
  },
  "EDA (Açores)": {
-  "falhas": 59
+  "falhas": 60
  },
  "EEM (Madeira)": {
   "linhas": [
@@ -1059,7 +1058,7 @@
   "falhas": 0
  },
  "Junta Freg. Cortes do Meio": {
-  "falhas": 59
+  "falhas": 60
  },
  "Floene – gás regulado (Beiragás, Dianagás, Duriensegás, Medigás, Paxgás, Tagusgás)": {
   "linhas": [
@@ -1091,7 +1090,7 @@
    "A Tarifa Social de gás natural é um apoio social que permite, às famílias em situação vulnerável e que a ela tenham direito, beneficiar de um desconto na Tarifa de Acesso às redes.",
    "Saiba quais são as condições de acesso à tarifa social, como é atribuída, o que pode fazer se não lhe foi atribuída aqui e quanto poderá poupar na fatura."
   ],
-  "falhas": 22
+  "falhas": 23
  },
  "CUR Gás Natural (Lisboagás, Lusitaniagás, Setgás)": {
   "linhas": [
@@ -1270,7 +1269,7 @@
   "falhas": 0
  },
  "Amigo (Vodafone)": {
-  "falhas": 59
+  "falhas": 60
  },
  "UZO": {
   "linhas": [
@@ -1318,6 +1317,6 @@
   "falhas": 0
  },
  "SMAS Sintra": {
-  "falhas": 59
+  "falhas": 60
  }
 }
