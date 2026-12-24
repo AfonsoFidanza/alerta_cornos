@@ -213,7 +213,7 @@
    "Para mais informaÃ§Ãµes sobre tarifas reguladas e regime",
    "A escolha do tarifÃ¡rio depende do perfil de consumo e da disposiÃ§Ã£o"
   ],
-  "falhas": 33
+  "falhas": 34
  },
  "Alfa Energia": {
   "linhas": [
@@ -230,20 +230,20 @@
    "Autoconsumo",
    "TARIFAS"
   ],
-  "falhas": 0
+  "falhas": 1
  },
  "Axpo": {
-  "falhas": 61
+  "falhas": 62
  },
  "A Eléctrica Moreira de Cónegos": {
   "linhas": [
    "R. L., os nossos tarifários e todas as informações que sejam consideradas pertinentes.",
    "Os cookies de publicidade são usados para fornecer aos visitantes anúncios e campanhas de marketing relevantes. Estes cookies rastreiam os visitantes em sites e recolhem informações para fornecer anúncios personalizados."
   ],
-  "falhas": 0
+  "falhas": 1
  },
  "Capwatt": {
-  "falhas": 61
+  "falhas": 62
  },
  "CB Power": {
   "linhas": [
@@ -253,13 +253,13 @@
   "falhas": 0
  },
  "Cepsa": {
-  "falhas": 61
+  "falhas": 62
  },
  "Holaluz (Clidomer)": {
-  "falhas": 61
+  "falhas": 62
  },
  "CEVE": {
-  "falhas": 61
+  "falhas": 62
  },
  "Coopérnico": {
   "linhas": [
@@ -292,7 +292,7 @@
    "Com a otimização dos fatores Momento, Informação e Risco aplicamos estratégias de aquisição para a melhor oferta de preço ao Cliente.",
    "Desenvolvemos e testamos soluções que promovem a flexibilidade do lado do consumo"
   ],
-  "falhas": 3
+  "falhas": 4
  },
  "Endesa": {
   "linhas": [
@@ -372,7 +372,7 @@
   "falhas": 0
  },
  "EZU (Ezurimbol)": {
-  "falhas": 61
+  "falhas": 62
  },
  "Fortia": {
   "linhas": [
@@ -670,10 +670,10 @@
    "Abastecimento mínimo de 50€",
    "Desconto 10%"
   ],
-  "falhas": 0
+  "falhas": 1
  },
  "Iberdrola": {
-  "falhas": 61
+  "falhas": 62
  },
  "JAFplus": {
   "linhas": [
@@ -711,7 +711,7 @@
    "Popup casa | eletricidade | tarifa social",
    "Os valores apresentados têm como base as tarifas de acesso às redes reguladas pela ERSE para 2021."
   ],
-  "falhas": 0
+  "falhas": 1
  },
  "Logica Energy": {
   "linhas": [
@@ -720,7 +720,7 @@
    "Energia Excedente",
    "CONSULTE OS NOSSOS TARIFÁRIOS"
   ],
-  "falhas": 0
+  "falhas": 1
  },
  "Luzboa": {
   "linhas": [
@@ -777,6 +777,7 @@
    "€9,39",
    "€16,99",
    "€10,99",
+   "Liguem-me grátis",
    "Fala com um especialista MEO e conhece a nossa melhor oferta"
   ],
   "falhas": 0
@@ -821,7 +822,7 @@
    "Com a energia da ODF poderemos mover o mundo! Verifique os nossos preços e esqueça as surpresas nas suas faturas.",
    "Conheça nossas tarifas"
   ],
-  "falhas": 0
+  "falhas": 1
  },
  "Ynerluz (Petrotermica)": {
   "linhas": [
@@ -838,7 +839,7 @@
    "Campanha não acumulável com outras em vigor.",
    "Preços de Referência"
   ],
-  "falhas": 0
+  "falhas": 1
  },
  "Portulogos": {
   "linhas": [
@@ -848,7 +849,7 @@
    "Trabalhamos arduamente para garantir que as necessidades energéticas sejam atendidas de forma responsável, promovendo um futuro mais sustentável. Combinamos inovação tecnológica com práticas ecológicas para oferecer soluções energéticas eficientes e amigas do ambiente",
    "de contratar energia 100% verde."
   ],
-  "falhas": 0
+  "falhas": 1
  },
  "Nabalia (Propensalternativa)": {
   "linhas": [
@@ -970,7 +971,7 @@
    "Apoiamos a constituição e licenciamento de Comunidades de Energia Renovável (CER), promovendo a partilha de energia entre vizinhos e empresas.",
    "Promovemos a digitalização e a gestão inteligente da procura de energia, otimizando o consumo e reduzindo desperdícios."
   ],
-  "falhas": 0
+  "falhas": 1
  },
  "ZUG Power": {
   "linhas": [
@@ -981,7 +982,7 @@
    "Um preço à medida da sua empresa, sem surpresas na fatura.",
    "Ver tarifas de luz"
   ],
-  "falhas": 0
+  "falhas": 1
  },
  "Dourogás": {
   "linhas": [
@@ -990,7 +991,7 @@
    "imediata no preço do gás",
    "Preços de referência"
   ],
-  "falhas": 0
+  "falhas": 1
  },
  "Naturgy (G.N. Comercializadora)": {
   "linhas": [
@@ -1018,28 +1019,28 @@
    "Tarifários",
    "Organizamos atividades e eventos culturais que enriquecem a vida comunitária, promovendo a arte e a cultura em Rebordosa."
   ],
-  "falhas": 0
+  "falhas": 1
  },
  "Casa do Povo de Valongo do Vouga": {
-  "falhas": 61
+  "falhas": 62
  },
  "Coop. Eléctrica de Vilarinho": {
-  "falhas": 61
+  "falhas": 62
  },
  "Coop. Eléctrica de Loureiro": {
-  "falhas": 61
+  "falhas": 62
  },
  "Cooproriz": {
-  "falhas": 61
+  "falhas": 62
  },
  "A Lord": {
-  "falhas": 61
+  "falhas": 62
  },
  "Coop. Eléctrica S. Simão de Novais": {
-  "falhas": 61
+  "falhas": 62
  },
  "EDA (Açores)": {
-  "falhas": 61
+  "falhas": 62
  },
  "EEM (Madeira)": {
   "linhas": [
@@ -1057,7 +1058,7 @@
   "falhas": 0
  },
  "Junta Freg. Cortes do Meio": {
-  "falhas": 61
+  "falhas": 62
  },
  "Floene – gás regulado (Beiragás, Dianagás, Duriensegás, Medigás, Paxgás, Tagusgás)": {
   "linhas": [
@@ -1089,7 +1090,7 @@
    "A Tarifa Social de gás natural é um apoio social que permite, às famílias em situação vulnerável e que a ela tenham direito, beneficiar de um desconto na Tarifa de Acesso às redes.",
    "Saiba quais são as condições de acesso à tarifa social, como é atribuída, o que pode fazer se não lhe foi atribuída aqui e quanto poderá poupar na fatura."
   ],
-  "falhas": 24
+  "falhas": 25
  },
  "CUR Gás Natural (Lisboagás, Lusitaniagás, Setgás)": {
   "linhas": [
@@ -1105,7 +1106,7 @@
    "Entre os dias 9 e 12 de novembro, a Sonorgas promoveu a Semana da Segurança, em Vila Pouca de Aguiar, subordinada ao tema “A Segurança como Pilar da Prevenção: Preparar,...",
    "Tarifa social"
   ],
-  "falhas": 0
+  "falhas": 1
  },
  "Goldenergy · venda de excedentes": {
   "linhas": [
@@ -1268,7 +1269,7 @@
   "falhas": 0
  },
  "Amigo (Vodafone)": {
-  "falhas": 61
+  "falhas": 62
  },
  "UZO": {
   "linhas": [
@@ -1316,6 +1317,6 @@
   "falhas": 0
  },
  "SMAS Sintra": {
-  "falhas": 61
+  "falhas": 62
  }
 }
