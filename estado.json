@@ -54,7 +54,7 @@
    "Empresa de Eletricidade da Madeira, S.A.",
    "SU Eletricidade, S.A."
   ],
-  "falhas": 3
+  "falhas": 0
  },
  "ERSE · lista de comercializadores de gás": {
   "linhas": [
@@ -96,7 +96,7 @@
    "Tagusgás – Empresa de Gás do Vale do Tejo, S.A.",
    "Transgás, S.A."
   ],
-  "falhas": 3
+  "falhas": 0
  },
  "ERSE · registo de agregadores (compra de excedentes)": {
   "linhas": [
@@ -170,7 +170,7 @@
    "AGR0493EE Frontrow, Lda",
    "AUR0098EE SU Eletricidade, S.A."
   ],
-  "falhas": 3
+  "falhas": 0
  },
  "ACCIONA Green Energy": {
   "linhas": [
@@ -213,7 +213,7 @@
    "Para mais informaÃ§Ãµes sobre tarifas reguladas e regime",
    "A escolha do tarifÃ¡rio depende do perfil de consumo e da disposiÃ§Ã£o"
   ],
-  "falhas": 37
+  "falhas": 38
  },
  "Alfa Energia": {
   "linhas": [
@@ -233,17 +233,17 @@
   "falhas": 0
  },
  "Axpo": {
-  "falhas": 65
+  "falhas": 66
  },
  "A Eléctrica Moreira de Cónegos": {
   "linhas": [
    "R. L., os nossos tarifários e todas as informações que sejam consideradas pertinentes.",
    "Os cookies de publicidade são usados para fornecer aos visitantes anúncios e campanhas de marketing relevantes. Estes cookies rastreiam os visitantes em sites e recolhem informações para fornecer anúncios personalizados."
   ],
-  "falhas": 0
+  "falhas": 1
  },
  "Capwatt": {
-  "falhas": 65
+  "falhas": 66
  },
  "CB Power": {
   "linhas": [
@@ -253,13 +253,13 @@
   "falhas": 0
  },
  "Cepsa": {
-  "falhas": 65
+  "falhas": 66
  },
  "Holaluz (Clidomer)": {
-  "falhas": 65
+  "falhas": 66
  },
  "CEVE": {
-  "falhas": 65
+  "falhas": 66
  },
  "Coopérnico": {
   "linhas": [
@@ -292,7 +292,7 @@
    "Com a otimização dos fatores Momento, Informação e Risco aplicamos estratégias de aquisição para a melhor oferta de preço ao Cliente.",
    "Desenvolvemos e testamos soluções que promovem a flexibilidade do lado do consumo"
   ],
-  "falhas": 7
+  "falhas": 8
  },
  "Endesa": {
   "linhas": [
@@ -372,7 +372,7 @@
   "falhas": 0
  },
  "EZU (Ezurimbol)": {
-  "falhas": 65
+  "falhas": 66
  },
  "Fortia": {
   "linhas": [
@@ -670,10 +670,10 @@
    "Abastecimento mínimo de 50€",
    "Desconto 10%"
   ],
-  "falhas": 0
+  "falhas": 1
  },
  "Iberdrola": {
-  "falhas": 65
+  "falhas": 66
  },
  "JAFplus": {
   "linhas": [
@@ -711,7 +711,7 @@
    "Popup casa | eletricidade | tarifa social",
    "Os valores apresentados têm como base as tarifas de acesso às redes reguladas pela ERSE para 2021."
   ],
-  "falhas": 0
+  "falhas": 1
  },
  "Logica Energy": {
   "linhas": [
@@ -720,7 +720,7 @@
    "Energia Excedente",
    "CONSULTE OS NOSSOS TARIFÁRIOS"
   ],
-  "falhas": 0
+  "falhas": 1
  },
  "Luzboa": {
   "linhas": [
@@ -769,7 +769,6 @@
    "€29,99",
    "€18,99",
    "€9,99",
-   "€10,99",
    "Kit painéis solares com instalação para varandas",
    "€918,90",
    "€12,86",
@@ -777,6 +776,8 @@
    "€670,58",
    "€9,39",
    "€16,99",
+   "€10,99",
+   "Liguem-me grátis",
    "Fala com um especialista MEO e conhece a nossa melhor oferta"
   ],
   "falhas": 0
@@ -821,7 +822,7 @@
    "Com a energia da ODF poderemos mover o mundo! Verifique os nossos preços e esqueça as surpresas nas suas faturas.",
    "Conheça nossas tarifas"
   ],
-  "falhas": 1
+  "falhas": 2
  },
  "Ynerluz (Petrotermica)": {
   "linhas": [
@@ -838,7 +839,7 @@
    "Campanha não acumulável com outras em vigor.",
    "Preços de Referência"
   ],
-  "falhas": 0
+  "falhas": 1
  },
  "Portulogos": {
   "linhas": [
@@ -848,7 +849,7 @@
    "Trabalhamos arduamente para garantir que as necessidades energéticas sejam atendidas de forma responsável, promovendo um futuro mais sustentável. Combinamos inovação tecnológica com práticas ecológicas para oferecer soluções energéticas eficientes e amigas do ambiente",
    "de contratar energia 100% verde."
   ],
-  "falhas": 0
+  "falhas": 1
  },
  "Nabalia (Propensalternativa)": {
   "linhas": [
@@ -949,7 +950,7 @@
    "e outros descontos Repsol.",
    "Para mudar para a Repsol, basta escolher uma tarifa de eletricidade e/ou gás natural e iniciar o processo de contratação. Para"
   ],
-  "falhas": 0
+  "falhas": 1
  },
  "Usenergy": {
   "linhas": [
@@ -970,7 +971,7 @@
    "Apoiamos a constituição e licenciamento de Comunidades de Energia Renovável (CER), promovendo a partilha de energia entre vizinhos e empresas.",
    "Promovemos a digitalização e a gestão inteligente da procura de energia, otimizando o consumo e reduzindo desperdícios."
   ],
-  "falhas": 0
+  "falhas": 1
  },
  "ZUG Power": {
   "linhas": [
@@ -981,7 +982,7 @@
    "Um preço à medida da sua empresa, sem surpresas na fatura.",
    "Ver tarifas de luz"
   ],
-  "falhas": 0
+  "falhas": 1
  },
  "Dourogás": {
   "linhas": [
@@ -990,7 +991,7 @@
    "imediata no preço do gás",
    "Preços de referência"
   ],
-  "falhas": 0
+  "falhas": 1
  },
  "Naturgy (G.N. Comercializadora)": {
   "linhas": [
@@ -1018,28 +1019,28 @@
    "Tarifários",
    "Organizamos atividades e eventos culturais que enriquecem a vida comunitária, promovendo a arte e a cultura em Rebordosa."
   ],
-  "falhas": 0
+  "falhas": 1
  },
  "Casa do Povo de Valongo do Vouga": {
-  "falhas": 65
+  "falhas": 66
  },
  "Coop. Eléctrica de Vilarinho": {
-  "falhas": 65
+  "falhas": 66
  },
  "Coop. Eléctrica de Loureiro": {
-  "falhas": 65
+  "falhas": 66
  },
  "Cooproriz": {
-  "falhas": 65
+  "falhas": 66
  },
  "A Lord": {
-  "falhas": 65
+  "falhas": 66
  },
  "Coop. Eléctrica S. Simão de Novais": {
-  "falhas": 65
+  "falhas": 66
  },
  "EDA (Açores)": {
-  "falhas": 65
+  "falhas": 66
  },
  "EEM (Madeira)": {
   "linhas": [
@@ -1057,7 +1058,7 @@
   "falhas": 0
  },
  "Junta Freg. Cortes do Meio": {
-  "falhas": 65
+  "falhas": 66
  },
  "Floene – gás regulado (Beiragás, Dianagás, Duriensegás, Medigás, Paxgás, Tagusgás)": {
   "linhas": [
@@ -1105,7 +1106,7 @@
    "Entre os dias 9 e 12 de novembro, a Sonorgas promoveu a Semana da Segurança, em Vila Pouca de Aguiar, subordinada ao tema “A Segurança como Pilar da Prevenção: Preparar,...",
    "Tarifa social"
   ],
-  "falhas": 0
+  "falhas": 1
  },
  "Goldenergy · venda de excedentes": {
   "linhas": [
@@ -1268,7 +1269,7 @@
   "falhas": 0
  },
  "Amigo (Vodafone)": {
-  "falhas": 65
+  "falhas": 66
  },
  "UZO": {
   "linhas": [
@@ -1316,6 +1317,6 @@
   "falhas": 0
  },
  "SMAS Sintra": {
-  "falhas": 65
+  "falhas": 66
  }
 }
