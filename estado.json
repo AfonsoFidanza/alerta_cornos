@@ -54,7 +54,7 @@
    "Empresa de Eletricidade da Madeira, S.A.",
    "SU Eletricidade, S.A."
   ],
-  "falhas": 2
+  "falhas": 3
  },
  "ERSE · lista de comercializadores de gás": {
   "linhas": [
@@ -96,7 +96,7 @@
    "Tagusgás – Empresa de Gás do Vale do Tejo, S.A.",
    "Transgás, S.A."
   ],
-  "falhas": 2
+  "falhas": 3
  },
  "ERSE · registo de agregadores (compra de excedentes)": {
   "linhas": [
@@ -170,7 +170,7 @@
    "AGR0493EE Frontrow, Lda",
    "AUR0098EE SU Eletricidade, S.A."
   ],
-  "falhas": 2
+  "falhas": 3
  },
  "ACCIONA Green Energy": {
   "linhas": [
@@ -213,7 +213,7 @@
    "Para mais informaÃ§Ãµes sobre tarifas reguladas e regime",
    "A escolha do tarifÃ¡rio depende do perfil de consumo e da disposiÃ§Ã£o"
   ],
-  "falhas": 36
+  "falhas": 37
  },
  "Alfa Energia": {
   "linhas": [
@@ -233,7 +233,7 @@
   "falhas": 0
  },
  "Axpo": {
-  "falhas": 64
+  "falhas": 65
  },
  "A Eléctrica Moreira de Cónegos": {
   "linhas": [
@@ -243,7 +243,7 @@
   "falhas": 0
  },
  "Capwatt": {
-  "falhas": 64
+  "falhas": 65
  },
  "CB Power": {
   "linhas": [
@@ -253,13 +253,13 @@
   "falhas": 0
  },
  "Cepsa": {
-  "falhas": 64
+  "falhas": 65
  },
  "Holaluz (Clidomer)": {
-  "falhas": 64
+  "falhas": 65
  },
  "CEVE": {
-  "falhas": 64
+  "falhas": 65
  },
  "Coopérnico": {
   "linhas": [
@@ -292,7 +292,7 @@
    "Com a otimização dos fatores Momento, Informação e Risco aplicamos estratégias de aquisição para a melhor oferta de preço ao Cliente.",
    "Desenvolvemos e testamos soluções que promovem a flexibilidade do lado do consumo"
   ],
-  "falhas": 6
+  "falhas": 7
  },
  "Endesa": {
   "linhas": [
@@ -372,7 +372,7 @@
   "falhas": 0
  },
  "EZU (Ezurimbol)": {
-  "falhas": 64
+  "falhas": 65
  },
  "Fortia": {
   "linhas": [
@@ -673,7 +673,7 @@
   "falhas": 0
  },
  "Iberdrola": {
-  "falhas": 64
+  "falhas": 65
  },
  "JAFplus": {
   "linhas": [
@@ -769,6 +769,7 @@
    "€29,99",
    "€18,99",
    "€9,99",
+   "€10,99",
    "Kit painéis solares com instalação para varandas",
    "€918,90",
    "€12,86",
@@ -776,7 +777,6 @@
    "€670,58",
    "€9,39",
    "€16,99",
-   "€10,99",
    "Fala com um especialista MEO e conhece a nossa melhor oferta"
   ],
   "falhas": 0
@@ -821,7 +821,7 @@
    "Com a energia da ODF poderemos mover o mundo! Verifique os nossos preços e esqueça as surpresas nas suas faturas.",
    "Conheça nossas tarifas"
   ],
-  "falhas": 0
+  "falhas": 1
  },
  "Ynerluz (Petrotermica)": {
   "linhas": [
@@ -1021,25 +1021,25 @@
   "falhas": 0
  },
  "Casa do Povo de Valongo do Vouga": {
-  "falhas": 64
+  "falhas": 65
  },
  "Coop. Eléctrica de Vilarinho": {
-  "falhas": 64
+  "falhas": 65
  },
  "Coop. Eléctrica de Loureiro": {
-  "falhas": 64
+  "falhas": 65
  },
  "Cooproriz": {
-  "falhas": 64
+  "falhas": 65
  },
  "A Lord": {
-  "falhas": 64
+  "falhas": 65
  },
  "Coop. Eléctrica S. Simão de Novais": {
-  "falhas": 64
+  "falhas": 65
  },
  "EDA (Açores)": {
-  "falhas": 64
+  "falhas": 65
  },
  "EEM (Madeira)": {
   "linhas": [
@@ -1057,7 +1057,7 @@
   "falhas": 0
  },
  "Junta Freg. Cortes do Meio": {
-  "falhas": 64
+  "falhas": 65
  },
  "Floene – gás regulado (Beiragás, Dianagás, Duriensegás, Medigás, Paxgás, Tagusgás)": {
   "linhas": [
@@ -1268,7 +1268,7 @@
   "falhas": 0
  },
  "Amigo (Vodafone)": {
-  "falhas": 64
+  "falhas": 65
  },
  "UZO": {
   "linhas": [
@@ -1316,6 +1316,6 @@
   "falhas": 0
  },
  "SMAS Sintra": {
-  "falhas": 64
+  "falhas": 65
  }
 }
