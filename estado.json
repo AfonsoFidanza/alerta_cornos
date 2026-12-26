@@ -213,7 +213,7 @@
    "Para mais informaÃ§Ãµes sobre tarifas reguladas e regime",
    "A escolha do tarifÃ¡rio depende do perfil de consumo e da disposiÃ§Ã£o"
   ],
-  "falhas": 40
+  "falhas": 41
  },
  "Alfa Energia": {
   "linhas": [
@@ -233,7 +233,7 @@
   "falhas": 0
  },
  "Axpo": {
-  "falhas": 68
+  "falhas": 69
  },
  "A Eléctrica Moreira de Cónegos": {
   "linhas": [
@@ -243,7 +243,7 @@
   "falhas": 0
  },
  "Capwatt": {
-  "falhas": 68
+  "falhas": 69
  },
  "CB Power": {
   "linhas": [
@@ -253,13 +253,13 @@
   "falhas": 0
  },
  "Cepsa": {
-  "falhas": 68
+  "falhas": 69
  },
  "Holaluz (Clidomer)": {
-  "falhas": 68
+  "falhas": 69
  },
  "CEVE": {
-  "falhas": 68
+  "falhas": 69
  },
  "Coopérnico": {
   "linhas": [
@@ -292,7 +292,7 @@
    "Com a otimização dos fatores Momento, Informação e Risco aplicamos estratégias de aquisição para a melhor oferta de preço ao Cliente.",
    "Desenvolvemos e testamos soluções que promovem a flexibilidade do lado do consumo"
   ],
-  "falhas": 10
+  "falhas": 11
  },
  "Endesa": {
   "linhas": [
@@ -372,7 +372,7 @@
   "falhas": 0
  },
  "EZU (Ezurimbol)": {
-  "falhas": 68
+  "falhas": 69
  },
  "Fortia": {
   "linhas": [
@@ -673,7 +673,7 @@
   "falhas": 0
  },
  "Iberdrola": {
-  "falhas": 68
+  "falhas": 69
  },
  "JAFplus": {
   "linhas": [
@@ -769,6 +769,7 @@
    "€29,99",
    "€18,99",
    "€9,99",
+   "€10,99",
    "Kit painéis solares com instalação para varandas",
    "€918,90",
    "€12,86",
@@ -776,7 +777,6 @@
    "€670,58",
    "€9,39",
    "€16,99",
-   "€10,99",
    "Fala com um especialista MEO e conhece a nossa melhor oferta"
   ],
   "falhas": 0
@@ -821,7 +821,7 @@
    "Com a energia da ODF poderemos mover o mundo! Verifique os nossos preços e esqueça as surpresas nas suas faturas.",
    "Conheça nossas tarifas"
   ],
-  "falhas": 0
+  "falhas": 1
  },
  "Ynerluz (Petrotermica)": {
   "linhas": [
@@ -1021,25 +1021,25 @@
   "falhas": 0
  },
  "Casa do Povo de Valongo do Vouga": {
-  "falhas": 68
+  "falhas": 69
  },
  "Coop. Eléctrica de Vilarinho": {
-  "falhas": 68
+  "falhas": 69
  },
  "Coop. Eléctrica de Loureiro": {
-  "falhas": 68
+  "falhas": 69
  },
  "Cooproriz": {
-  "falhas": 68
+  "falhas": 69
  },
  "A Lord": {
-  "falhas": 68
+  "falhas": 69
  },
  "Coop. Eléctrica S. Simão de Novais": {
-  "falhas": 68
+  "falhas": 69
  },
  "EDA (Açores)": {
-  "falhas": 68
+  "falhas": 69
  },
  "EEM (Madeira)": {
   "linhas": [
@@ -1057,7 +1057,7 @@
   "falhas": 0
  },
  "Junta Freg. Cortes do Meio": {
-  "falhas": 68
+  "falhas": 69
  },
  "Floene – gás regulado (Beiragás, Dianagás, Duriensegás, Medigás, Paxgás, Tagusgás)": {
   "linhas": [
@@ -1169,49 +1169,42 @@
    "Estes dados serão utilizados para o conhecer melhor e enviar propostas de produtos e serviços, informação acerca de temas da sua preferência, benefícios ou promoções. Estes dados são guardados por um período máximo de 24 meses, caso não tenha ou não venha a celebrar um contrato com a NOS.",
    "Liguem-me grátis",
    "Ver tarifários móveis",
-   "Adere a um pacote NOS com 6 meses de Sport TV e DAZN, desde €44,49/mês",
-   "Tarifários para telemóvel a partir de €11,99/mês",
-   "Com oferta voucher €50 em smartphones e acessórios",
-   "Ver tarifários",
-   "Com um desconto de 50% em todas as câmaras",
-   "Últimos descontos",
-   "até €310",
-   "Compra agora e aproveita os descontos",
-   "128GB",
-   "€559,99",
+   "Adere a um tarifário Ilimitado por apenas €12,99/mês​",
+   "Conhece os tarifários",
+   "Aproveita o desconto e navega na internet móvel da NOS sem preocupações",
+   "Explora os tarifários",
+   "Descontos até €795",
+   "256GB",
+   "€1.499,99",
    "€",
    "-€",
-   "Ou €14/mês x 24 meses + €43,99 entrada",
-   "256GB",
-   "€379,99",
-   "Ou €9/mês x 24 meses + €73,99 entrada",
-   "€939,99",
-   "Ou €23/mês x 24 meses + €77,99 entrada",
+   "Ou €26/mês x 36 meses + €112,99 entrada",
+   "€1.399,99",
+   "Ou €30/mês x 36 meses + €69,99 entrada",
+   "128GB",
+   "€459,99",
+   "Ou €11/mês x 24 meses + €55,99 entrada",
    "€1.039,99",
-   "Ou €24/mês x 36 meses + €105,99 entrada",
+   "Ou €24/mês x 36 meses + €100,99 entrada",
    "512GB",
-   "€1.499,99",
-   "Ou €30/mês x 36 meses + €319,99 entrada",
+   "€1.099,99",
+   "Ou €27,5/mês x 24 meses + €79,99 entrada",
    "€449,99",
-   "Ou €11/mês x 24 meses + €95,99 entrada",
-   "€309,99",
-   "Ou €8/mês x 24 meses + €37,99 entrada",
+   "Ou €10/mês x 24 meses + €59,99 entrada",
    "€199,99",
-   "Ou €11/mês x 12 meses + €47,99 entrada",
+   "Ou €11/mês x 12 meses + €42,99 entrada",
+   "Ou €11/mês x 24 meses + €85,99 entrada",
    "€179,99",
-   "Ou €8/mês x 12 meses + €13,99 entrada",
-   "€409,99",
-   "Ou €7,5/mês x 24 meses + €59,99 entrada",
+   "Ou €8/mês x 12 meses + €28,99 entrada",
    "€909,99",
-   "Ou €17/mês x 36 meses + €162,99 entrada",
+   "Ou €17/mês x 36 meses + €157,99 entrada",
+   "€409,99",
+   "Ou €7,5/mês x 24 meses + €49,99 entrada",
    "€149,99",
-   "Ou €8/mês x 12 meses + €33,99 entrada",
-   "€579,99",
-   "Ou €17/mês x 24 meses + €121,99 entrada",
-   "Descobre na my NOS as ofertas que preparamos para ti",
+   "Campanha válida de 26-12-26 a 31-01-27. Valores com IVA incluído. Consulta",
+   "preços mínimos dos últimos 30 dias.",
    "Aproveita as melhores ofertas da NOS",
    "Desde €10/mês e com €20 de desconto só para clientes NOS",
-   "Leva os gigas que precisas neste Natal, sem surpresas na fatura. 5GB para usares em 8 dias por €20",
    "Combina o teu pacote NOS com a Galp e o Continente e podes poupar mais de €600 por ano",
    "Adere a um tarifário NOS"
   ],
@@ -1268,7 +1261,7 @@
   "falhas": 0
  },
  "Amigo (Vodafone)": {
-  "falhas": 68
+  "falhas": 69
  },
  "UZO": {
   "linhas": [
@@ -1316,6 +1309,6 @@
   "falhas": 0
  },
  "SMAS Sintra": {
-  "falhas": 68
+  "falhas": 69
  }
 }
