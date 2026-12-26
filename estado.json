@@ -213,7 +213,7 @@
    "Para mais informaÃ§Ãµes sobre tarifas reguladas e regime",
    "A escolha do tarifÃ¡rio depende do perfil de consumo e da disposiÃ§Ã£o"
   ],
-  "falhas": 42
+  "falhas": 43
  },
  "Alfa Energia": {
   "linhas": [
@@ -233,7 +233,7 @@
   "falhas": 0
  },
  "Axpo": {
-  "falhas": 70
+  "falhas": 71
  },
  "A Eléctrica Moreira de Cónegos": {
   "linhas": [
@@ -243,7 +243,7 @@
   "falhas": 0
  },
  "Capwatt": {
-  "falhas": 70
+  "falhas": 71
  },
  "CB Power": {
   "linhas": [
@@ -253,13 +253,13 @@
   "falhas": 0
  },
  "Cepsa": {
-  "falhas": 70
+  "falhas": 71
  },
  "Holaluz (Clidomer)": {
-  "falhas": 70
+  "falhas": 71
  },
  "CEVE": {
-  "falhas": 70
+  "falhas": 71
  },
  "Coopérnico": {
   "linhas": [
@@ -292,7 +292,7 @@
    "Com a otimização dos fatores Momento, Informação e Risco aplicamos estratégias de aquisição para a melhor oferta de preço ao Cliente.",
    "Desenvolvemos e testamos soluções que promovem a flexibilidade do lado do consumo"
   ],
-  "falhas": 12
+  "falhas": 13
  },
  "Endesa": {
   "linhas": [
@@ -372,7 +372,7 @@
   "falhas": 0
  },
  "EZU (Ezurimbol)": {
-  "falhas": 70
+  "falhas": 71
  },
  "Fortia": {
   "linhas": [
@@ -673,7 +673,7 @@
   "falhas": 0
  },
  "Iberdrola": {
-  "falhas": 70
+  "falhas": 71
  },
  "JAFplus": {
   "linhas": [
@@ -822,7 +822,7 @@
    "Com a energia da ODF poderemos mover o mundo! Verifique os nossos preços e esqueça as surpresas nas suas faturas.",
    "Conheça nossas tarifas"
   ],
-  "falhas": 2
+  "falhas": 3
  },
  "Ynerluz (Petrotermica)": {
   "linhas": [
@@ -1022,25 +1022,25 @@
   "falhas": 0
  },
  "Casa do Povo de Valongo do Vouga": {
-  "falhas": 70
+  "falhas": 71
  },
  "Coop. Eléctrica de Vilarinho": {
-  "falhas": 70
+  "falhas": 71
  },
  "Coop. Eléctrica de Loureiro": {
-  "falhas": 70
+  "falhas": 71
  },
  "Cooproriz": {
-  "falhas": 70
+  "falhas": 71
  },
  "A Lord": {
-  "falhas": 70
+  "falhas": 71
  },
  "Coop. Eléctrica S. Simão de Novais": {
-  "falhas": 70
+  "falhas": 71
  },
  "EDA (Açores)": {
-  "falhas": 70
+  "falhas": 71
  },
  "EEM (Madeira)": {
   "linhas": [
@@ -1058,7 +1058,7 @@
   "falhas": 0
  },
  "Junta Freg. Cortes do Meio": {
-  "falhas": 70
+  "falhas": 71
  },
  "Floene – gás regulado (Beiragás, Dianagás, Duriensegás, Medigás, Paxgás, Tagusgás)": {
   "linhas": [
@@ -1170,10 +1170,10 @@
    "Estes dados serão utilizados para o conhecer melhor e enviar propostas de produtos e serviços, informação acerca de temas da sua preferência, benefícios ou promoções. Estes dados são guardados por um período máximo de 24 meses, caso não tenha ou não venha a celebrar um contrato com a NOS.",
    "Liguem-me grátis",
    "Ver tarifários móveis",
+   "Adere a um pacote NOS com 6 meses de Sport TV e DAZN, desde €44,49/mês",
    "Adere a um tarifário Ilimitado por apenas €12,99/mês​",
    "Conhece os tarifários",
    "Aproveita o desconto e navega na internet móvel da NOS sem preocupações",
-   "Explora os tarifários",
    "Descontos até €600",
    "256GB",
    "€1.499,99",
@@ -1261,7 +1261,7 @@
   "falhas": 0
  },
  "Amigo (Vodafone)": {
-  "falhas": 70
+  "falhas": 71
  },
  "UZO": {
   "linhas": [
@@ -1309,6 +1309,6 @@
   "falhas": 0
  },
  "SMAS Sintra": {
-  "falhas": 70
+  "falhas": 71
  }
 }
