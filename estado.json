@@ -213,7 +213,7 @@
    "Para mais informaÃ§Ãµes sobre tarifas reguladas e regime",
    "A escolha do tarifÃ¡rio depende do perfil de consumo e da disposiÃ§Ã£o"
   ],
-  "falhas": 43
+  "falhas": 44
  },
  "Alfa Energia": {
   "linhas": [
@@ -233,7 +233,7 @@
   "falhas": 0
  },
  "Axpo": {
-  "falhas": 71
+  "falhas": 72
  },
  "A Eléctrica Moreira de Cónegos": {
   "linhas": [
@@ -243,7 +243,7 @@
   "falhas": 0
  },
  "Capwatt": {
-  "falhas": 71
+  "falhas": 72
  },
  "CB Power": {
   "linhas": [
@@ -253,13 +253,13 @@
   "falhas": 0
  },
  "Cepsa": {
-  "falhas": 71
+  "falhas": 72
  },
  "Holaluz (Clidomer)": {
-  "falhas": 71
+  "falhas": 72
  },
  "CEVE": {
-  "falhas": 71
+  "falhas": 72
  },
  "Coopérnico": {
   "linhas": [
@@ -292,7 +292,7 @@
    "Com a otimização dos fatores Momento, Informação e Risco aplicamos estratégias de aquisição para a melhor oferta de preço ao Cliente.",
    "Desenvolvemos e testamos soluções que promovem a flexibilidade do lado do consumo"
   ],
-  "falhas": 13
+  "falhas": 14
  },
  "Endesa": {
   "linhas": [
@@ -372,7 +372,7 @@
   "falhas": 0
  },
  "EZU (Ezurimbol)": {
-  "falhas": 71
+  "falhas": 72
  },
  "Fortia": {
   "linhas": [
@@ -673,7 +673,7 @@
   "falhas": 0
  },
  "Iberdrola": {
-  "falhas": 71
+  "falhas": 72
  },
  "JAFplus": {
   "linhas": [
@@ -822,7 +822,7 @@
    "Com a energia da ODF poderemos mover o mundo! Verifique os nossos preços e esqueça as surpresas nas suas faturas.",
    "Conheça nossas tarifas"
   ],
-  "falhas": 3
+  "falhas": 4
  },
  "Ynerluz (Petrotermica)": {
   "linhas": [
@@ -1022,25 +1022,25 @@
   "falhas": 0
  },
  "Casa do Povo de Valongo do Vouga": {
-  "falhas": 71
+  "falhas": 72
  },
  "Coop. Eléctrica de Vilarinho": {
-  "falhas": 71
+  "falhas": 72
  },
  "Coop. Eléctrica de Loureiro": {
-  "falhas": 71
+  "falhas": 72
  },
  "Cooproriz": {
-  "falhas": 71
+  "falhas": 72
  },
  "A Lord": {
-  "falhas": 71
+  "falhas": 72
  },
  "Coop. Eléctrica S. Simão de Novais": {
-  "falhas": 71
+  "falhas": 72
  },
  "EDA (Açores)": {
-  "falhas": 71
+  "falhas": 72
  },
  "EEM (Madeira)": {
   "linhas": [
@@ -1058,7 +1058,7 @@
   "falhas": 0
  },
  "Junta Freg. Cortes do Meio": {
-  "falhas": 71
+  "falhas": 72
  },
  "Floene – gás regulado (Beiragás, Dianagás, Duriensegás, Medigás, Paxgás, Tagusgás)": {
   "linhas": [
@@ -1261,7 +1261,7 @@
   "falhas": 0
  },
  "Amigo (Vodafone)": {
-  "falhas": 71
+  "falhas": 72
  },
  "UZO": {
   "linhas": [
@@ -1309,6 +1309,6 @@
   "falhas": 0
  },
  "SMAS Sintra": {
-  "falhas": 71
+  "falhas": 72
  }
 }
