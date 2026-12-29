@@ -213,7 +213,7 @@
    "Para mais informaÃ§Ãµes sobre tarifas reguladas e regime",
    "A escolha do tarifÃ¡rio depende do perfil de consumo e da disposiÃ§Ã£o"
   ],
-  "falhas": 53
+  "falhas": 54
  },
  "Alfa Energia": {
   "linhas": [
@@ -233,7 +233,7 @@
   "falhas": 0
  },
  "Axpo": {
-  "falhas": 81
+  "falhas": 82
  },
  "A Eléctrica Moreira de Cónegos": {
   "linhas": [
@@ -243,7 +243,7 @@
   "falhas": 0
  },
  "Capwatt": {
-  "falhas": 81
+  "falhas": 82
  },
  "CB Power": {
   "linhas": [
@@ -253,13 +253,13 @@
   "falhas": 0
  },
  "Cepsa": {
-  "falhas": 81
+  "falhas": 82
  },
  "Holaluz (Clidomer)": {
-  "falhas": 81
+  "falhas": 82
  },
  "CEVE": {
-  "falhas": 81
+  "falhas": 82
  },
  "Coopérnico": {
   "linhas": [
@@ -292,7 +292,7 @@
    "Com a otimização dos fatores Momento, Informação e Risco aplicamos estratégias de aquisição para a melhor oferta de preço ao Cliente.",
    "Desenvolvemos e testamos soluções que promovem a flexibilidade do lado do consumo"
   ],
-  "falhas": 23
+  "falhas": 0
  },
  "Endesa": {
   "linhas": [
@@ -372,7 +372,7 @@
   "falhas": 0
  },
  "EZU (Ezurimbol)": {
-  "falhas": 81
+  "falhas": 82
  },
  "Fortia": {
   "linhas": [
@@ -383,7 +383,6 @@
  },
  "Galp": {
   "linhas": [
-   "Com um preço promocional, o aquecedor a gás vai gerar conforto em casa.",
    "Pode poupar mais de 600€ por ano com o Plano COMBINA",
    "A parceria que combina Galp, Continente e NOS, e dá descontos para aproveitar todo o ano.",
    "Aproveite o desconto de até 800€ ou até 2.400€ a pronto pagamento na instalação de painéis solares e baterias.",
@@ -673,7 +672,7 @@
   "falhas": 0
  },
  "Iberdrola": {
-  "falhas": 81
+  "falhas": 82
  },
  "JAFplus": {
   "linhas": [
@@ -822,7 +821,7 @@
    "Com a energia da ODF poderemos mover o mundo! Verifique os nossos preços e esqueça as surpresas nas suas faturas.",
    "Conheça nossas tarifas"
   ],
-  "falhas": 0
+  "falhas": 1
  },
  "Ynerluz (Petrotermica)": {
   "linhas": [
@@ -1022,25 +1021,25 @@
   "falhas": 0
  },
  "Casa do Povo de Valongo do Vouga": {
-  "falhas": 81
+  "falhas": 82
  },
  "Coop. Eléctrica de Vilarinho": {
-  "falhas": 81
+  "falhas": 82
  },
  "Coop. Eléctrica de Loureiro": {
-  "falhas": 81
+  "falhas": 82
  },
  "Cooproriz": {
-  "falhas": 81
+  "falhas": 82
  },
  "A Lord": {
-  "falhas": 81
+  "falhas": 82
  },
  "Coop. Eléctrica S. Simão de Novais": {
-  "falhas": 81
+  "falhas": 82
  },
  "EDA (Açores)": {
-  "falhas": 81
+  "falhas": 82
  },
  "EEM (Madeira)": {
   "linhas": [
@@ -1058,7 +1057,7 @@
   "falhas": 0
  },
  "Junta Freg. Cortes do Meio": {
-  "falhas": 81
+  "falhas": 82
  },
  "Floene – gás regulado (Beiragás, Dianagás, Duriensegás, Medigás, Paxgás, Tagusgás)": {
   "linhas": [
@@ -1170,7 +1169,7 @@
    "Estes dados serão utilizados para o conhecer melhor e enviar propostas de produtos e serviços, informação acerca de temas da sua preferência, benefícios ou promoções. Estes dados são guardados por um período máximo de 24 meses, caso não tenha ou não venha a celebrar um contrato com a NOS.",
    "Liguem-me grátis",
    "Ver tarifários móveis",
-   "Adere a um pacote NOS com 6 meses de Sport TV e DAZN, desde €44,49/mês",
+   "Aproveita €200 em Cartão Continente",
    "Adere a um tarifário Ilimitado por apenas €12,99/mês​",
    "Conhece os tarifários",
    "Aproveita o desconto e navega na internet móvel da NOS sem preocupações",
@@ -1262,7 +1261,7 @@
   "falhas": 0
  },
  "Amigo (Vodafone)": {
-  "falhas": 81
+  "falhas": 82
  },
  "UZO": {
   "linhas": [
@@ -1310,6 +1309,6 @@
   "falhas": 0
  },
  "SMAS Sintra": {
-  "falhas": 81
+  "falhas": 82
  }
 }
