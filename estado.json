@@ -213,7 +213,7 @@
    "Para mais informaÃ§Ãµes sobre tarifas reguladas e regime",
    "A escolha do tarifÃ¡rio depende do perfil de consumo e da disposiÃ§Ã£o"
   ],
-  "falhas": 56
+  "falhas": 57
  },
  "Alfa Energia": {
   "linhas": [
@@ -233,7 +233,7 @@
   "falhas": 0
  },
  "Axpo": {
-  "falhas": 84
+  "falhas": 85
  },
  "A Eléctrica Moreira de Cónegos": {
   "linhas": [
@@ -243,7 +243,7 @@
   "falhas": 0
  },
  "Capwatt": {
-  "falhas": 84
+  "falhas": 85
  },
  "CB Power": {
   "linhas": [
@@ -253,13 +253,13 @@
   "falhas": 0
  },
  "Cepsa": {
-  "falhas": 84
+  "falhas": 85
  },
  "Holaluz (Clidomer)": {
-  "falhas": 84
+  "falhas": 85
  },
  "CEVE": {
-  "falhas": 84
+  "falhas": 85
  },
  "Coopérnico": {
   "linhas": [
@@ -370,7 +370,7 @@
   "falhas": 0
  },
  "EZU (Ezurimbol)": {
-  "falhas": 84
+  "falhas": 85
  },
  "Fortia": {
   "linhas": [
@@ -670,7 +670,7 @@
   "falhas": 0
  },
  "Iberdrola": {
-  "falhas": 84
+  "falhas": 85
  },
  "JAFplus": {
   "linhas": [
@@ -774,6 +774,7 @@
    "€9,39",
    "€16,99",
    "€10,99",
+   "Liguem-me grátis",
    "Fala com um especialista MEO e conhece a nossa melhor oferta"
   ],
   "falhas": 0
@@ -1018,25 +1019,25 @@
   "falhas": 0
  },
  "Casa do Povo de Valongo do Vouga": {
-  "falhas": 84
+  "falhas": 85
  },
  "Coop. Eléctrica de Vilarinho": {
-  "falhas": 84
+  "falhas": 85
  },
  "Coop. Eléctrica de Loureiro": {
-  "falhas": 84
+  "falhas": 85
  },
  "Cooproriz": {
-  "falhas": 84
+  "falhas": 85
  },
  "A Lord": {
-  "falhas": 84
+  "falhas": 85
  },
  "Coop. Eléctrica S. Simão de Novais": {
-  "falhas": 84
+  "falhas": 85
  },
  "EDA (Açores)": {
-  "falhas": 84
+  "falhas": 85
  },
  "EEM (Madeira)": {
   "linhas": [
@@ -1054,7 +1055,7 @@
   "falhas": 0
  },
  "Junta Freg. Cortes do Meio": {
-  "falhas": 84
+  "falhas": 85
  },
  "Floene – gás regulado (Beiragás, Dianagás, Duriensegás, Medigás, Paxgás, Tagusgás)": {
   "linhas": [
@@ -1156,23 +1157,7 @@
  },
  "MEO": {
   "linhas": [
-   "Com acesso a ofertas exclusivas.",
-   "Acumula voucher €150 exclusivo online",
-   "Tarifário M Móvel Ilimitado",
-   "Saldos tarifários",
-   "Fibra desde €29,49/mês",
-   "Acumula voucher €150 exclusivo ​online.",
-   "TV Net Voz com 1Gbps de velocidade.",
-   "Já disponível, d​esde €23,14 /mês com SmartCycle.",
-   "100% verde",
-   "hp icon tarifarios movel 5g",
-   "Tarifários",
-   "Oferta de dados móveis ilimitados e 2x MEOS.",
-   "M3​ com 1Gbps de velocidade Fibra. Acumula​ com os restantes benefícios de adesão.",
-   "Faturas, consumos, resolução de avarias e ofertas, está tudo na App my MEO. Instala e descobre tudo o que podes ganhar com a App my MEO.",
-   "​Aproveita os melhores descontos nos produtos ecossistema Samsung​.​",
-   "hp campanha clientes meo natal",
-   "Oferta de filmes de 28 de nov a 3 de jan 202​​7"
+   "Com acesso a ofertas exclusivas."
   ],
   "falhas": 0
  },
@@ -1274,7 +1259,7 @@
   "falhas": 0
  },
  "Amigo (Vodafone)": {
-  "falhas": 84
+  "falhas": 85
  },
  "UZO": {
   "linhas": [
@@ -1319,9 +1304,9 @@
    "normalmente €239",
    "45 €"
   ],
-  "falhas": 0
+  "falhas": 1
  },
  "SMAS Sintra": {
-  "falhas": 84
+  "falhas": 85
  }
 }
