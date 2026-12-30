@@ -213,7 +213,7 @@
    "Para mais informaÃ§Ãµes sobre tarifas reguladas e regime",
    "A escolha do tarifÃ¡rio depende do perfil de consumo e da disposiÃ§Ã£o"
   ],
-  "falhas": 57
+  "falhas": 58
  },
  "Alfa Energia": {
   "linhas": [
@@ -233,7 +233,7 @@
   "falhas": 0
  },
  "Axpo": {
-  "falhas": 85
+  "falhas": 86
  },
  "A Eléctrica Moreira de Cónegos": {
   "linhas": [
@@ -243,7 +243,7 @@
   "falhas": 0
  },
  "Capwatt": {
-  "falhas": 85
+  "falhas": 86
  },
  "CB Power": {
   "linhas": [
@@ -253,13 +253,13 @@
   "falhas": 0
  },
  "Cepsa": {
-  "falhas": 85
+  "falhas": 86
  },
  "Holaluz (Clidomer)": {
-  "falhas": 85
+  "falhas": 86
  },
  "CEVE": {
-  "falhas": 85
+  "falhas": 86
  },
  "Coopérnico": {
   "linhas": [
@@ -316,19 +316,6 @@
    "Ver tarifas",
    "Tarifas de Luz e Gás",
    "Escolhe a forma mais inteligente de consumir energia, com as nossas tarifas de eletricidade e gás que se adaptam ao teu estilo de vida.",
-   "TARIFA FIXA DE LUZ",
-   "Pagas sempre o mesmo valor por kWh, sem surpresas na fatura.",
-   "Preço energia desde:",
-   "0,2083 €/kWh",
-   "Contratar tarifa fixa",
-   "Ver tarifa de luz a preço fixo",
-   "TARIFA INDEXADA DE LUZ",
-   "Pagas a energia ao preço que ela custa no mercado grossista.",
-   "Preço médio energia:",
-   "0,2400 €/kWh",
-   "Contratar tarifa indexada",
-   "Ver tarifa de luz indexada",
-   "Ver preços com taxas incluídas",
    "Ligamos-te grátis"
   ],
   "falhas": 0
@@ -370,7 +357,7 @@
   "falhas": 0
  },
  "EZU (Ezurimbol)": {
-  "falhas": 85
+  "falhas": 86
  },
  "Fortia": {
   "linhas": [
@@ -670,7 +657,7 @@
   "falhas": 0
  },
  "Iberdrola": {
-  "falhas": 85
+  "falhas": 86
  },
  "JAFplus": {
   "linhas": [
@@ -1019,25 +1006,25 @@
   "falhas": 0
  },
  "Casa do Povo de Valongo do Vouga": {
-  "falhas": 85
+  "falhas": 86
  },
  "Coop. Eléctrica de Vilarinho": {
-  "falhas": 85
+  "falhas": 86
  },
  "Coop. Eléctrica de Loureiro": {
-  "falhas": 85
+  "falhas": 86
  },
  "Cooproriz": {
-  "falhas": 85
+  "falhas": 86
  },
  "A Lord": {
-  "falhas": 85
+  "falhas": 86
  },
  "Coop. Eléctrica S. Simão de Novais": {
-  "falhas": 85
+  "falhas": 86
  },
  "EDA (Açores)": {
-  "falhas": 85
+  "falhas": 86
  },
  "EEM (Madeira)": {
   "linhas": [
@@ -1055,7 +1042,7 @@
   "falhas": 0
  },
  "Junta Freg. Cortes do Meio": {
-  "falhas": 85
+  "falhas": 86
  },
  "Floene – gás regulado (Beiragás, Dianagás, Duriensegás, Medigás, Paxgás, Tagusgás)": {
   "linhas": [
@@ -1223,7 +1210,7 @@
    "€{{currencyNumber(discountTimePrice)}}",
    "€{{currencyNumber(binding.previousPrice)}}/mês",
    "Convida os teus amigos para a fibra da Vodafone e recebe até €70 por cada amigo que aderir. Quanto mais amigos convidares, mais podes ganhar.",
-   "Adere ao RED Infinity Giga, com dados ilimitados e 400GB de armazenamento incluídos. Aproveita o Gemini para criar e tornar este Natal inesquecível.",
+   "Navega sem limites e aproveita o Google One incluído, por apenas €15/mês.",
    "Aproveita os descontos com pontos Clube Viva.",
    "911691200 (taxação à tarifa rede móvel Vodafone) | 16912 (tarifa aplicável e outras linhas de contacto"
   ],
@@ -1259,7 +1246,7 @@
   "falhas": 0
  },
  "Amigo (Vodafone)": {
-  "falhas": 85
+  "falhas": 86
  },
  "UZO": {
   "linhas": [
@@ -1298,15 +1285,16 @@
  },
  "Starlink": {
   "linhas": [
-   "Obtenha o Starlink a partir de 167,30€ (normalmente 239€).",
+   "Adira à Starlink por apenas 167,30 € (normalmente 239 €). A oferta termina a 31 de dezembro.",
    "Introduza a sua morada para ver os planos e os preços.",
-   "A partir de €167.30 ·",
-   "normalmente €239",
+   "A partir de 167,30 € ·",
+   "preço normal 239 € ·",
+   "Oferta termina a 31 de dezembro",
    "45 €"
   ],
-  "falhas": 1
+  "falhas": 0
  },
  "SMAS Sintra": {
-  "falhas": 85
+  "falhas": 86
  }
 }
