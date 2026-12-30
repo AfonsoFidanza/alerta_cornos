@@ -213,7 +213,7 @@
    "Para mais informaÃ§Ãµes sobre tarifas reguladas e regime",
    "A escolha do tarifÃ¡rio depende do perfil de consumo e da disposiÃ§Ã£o"
   ],
-  "falhas": 54
+  "falhas": 55
  },
  "Alfa Energia": {
   "linhas": [
@@ -230,20 +230,20 @@
    "Autoconsumo",
    "TARIFAS"
   ],
-  "falhas": 0
+  "falhas": 1
  },
  "Axpo": {
-  "falhas": 82
+  "falhas": 83
  },
  "A Eléctrica Moreira de Cónegos": {
   "linhas": [
    "R. L., os nossos tarifários e todas as informações que sejam consideradas pertinentes.",
    "Os cookies de publicidade são usados para fornecer aos visitantes anúncios e campanhas de marketing relevantes. Estes cookies rastreiam os visitantes em sites e recolhem informações para fornecer anúncios personalizados."
   ],
-  "falhas": 0
+  "falhas": 1
  },
  "Capwatt": {
-  "falhas": 82
+  "falhas": 83
  },
  "CB Power": {
   "linhas": [
@@ -253,13 +253,13 @@
   "falhas": 0
  },
  "Cepsa": {
-  "falhas": 82
+  "falhas": 83
  },
  "Holaluz (Clidomer)": {
-  "falhas": 82
+  "falhas": 83
  },
  "CEVE": {
-  "falhas": 82
+  "falhas": 83
  },
  "Coopérnico": {
   "linhas": [
@@ -335,22 +335,20 @@
  },
  "Eni Plenitude": {
   "linhas": [
-   "Congele a sua luz com o nosso melhor preço fixo durante 3 anos.",
-   "Contrate Fácil Plus 36 Meses a 0,137 €/kWh (sem impostos)* e esqueça os aumentos da eletricidade nos próximos 3 anos!",
-   "mesmo custo por kWh",
+   "Congele o kWh da sua luz durante 3 anos.",
+   "por kWh",
    "único preço",
    "Ver a oferta",
-   "* Preço sem impostos (0,169350 €/kWh com impostos). Tarifa fixa nos preços de potência e kWh; encargos regulados e impostos sujeitos a variação.",
-   "Luz barata e 3 anos sem preocupações com o seu preço.",
-   "0,137683 €/kWh",
-   "(0,169350 €/kWh taxas incluídas).",
-   "melhor preço fixo",
+   "O nosso melhor preço fixo e 3 anos sem preocupações com os aumentos do kWh.",
+   "0,164556 €/kWh",
+   "(0,202404 €/kWh taxas incluídas).",
+   "36 meses de preço fixo por kWh, sem fidelização!",
    "Pague o mesmo por kWh a qualquer hora.",
-   "0,199927 €/kWh",
-   "(0,245911 €/kWh taxas incluídas).",
-   "Duas energias com preços fixos todo o ano.",
-   "0,112242 €/kWh",
-   "(0,138058 €/kWh taxas incluídas).",
+   "0,209800 €/kWh",
+   "(0,258054 €/kWh taxas incluídas).",
+   "Duas energias com preços fixos por kWh todo o ano.",
+   "0,108696 €/kWh",
+   "(0,133696 €/kWh taxas incluídas).",
    "Quer ganhar até 600 € em Cheques-prendas da Amazon?*",
    "60 € se contratarem eletricidade e gás.",
    "30 € por um único fornecimento.",
@@ -372,7 +370,7 @@
   "falhas": 0
  },
  "EZU (Ezurimbol)": {
-  "falhas": 82
+  "falhas": 83
  },
  "Fortia": {
   "linhas": [
@@ -669,10 +667,10 @@
    "Abastecimento mínimo de 50€",
    "Desconto 10%"
   ],
-  "falhas": 0
+  "falhas": 1
  },
  "Iberdrola": {
-  "falhas": 82
+  "falhas": 83
  },
  "JAFplus": {
   "linhas": [
@@ -710,7 +708,7 @@
    "Popup casa | eletricidade | tarifa social",
    "Os valores apresentados têm como base as tarifas de acesso às redes reguladas pela ERSE para 2021."
   ],
-  "falhas": 0
+  "falhas": 1
  },
  "Logica Energy": {
   "linhas": [
@@ -719,7 +717,7 @@
    "Energia Excedente",
    "CONSULTE OS NOSSOS TARIFÁRIOS"
   ],
-  "falhas": 0
+  "falhas": 1
  },
  "Luzboa": {
   "linhas": [
@@ -776,7 +774,6 @@
    "€9,39",
    "€16,99",
    "€10,99",
-   "Liguem-me grátis",
    "Fala com um especialista MEO e conhece a nossa melhor oferta"
   ],
   "falhas": 0
@@ -821,7 +818,7 @@
    "Com a energia da ODF poderemos mover o mundo! Verifique os nossos preços e esqueça as surpresas nas suas faturas.",
    "Conheça nossas tarifas"
   ],
-  "falhas": 1
+  "falhas": 2
  },
  "Ynerluz (Petrotermica)": {
   "linhas": [
@@ -838,7 +835,7 @@
    "Campanha não acumulável com outras em vigor.",
    "Preços de Referência"
   ],
-  "falhas": 0
+  "falhas": 1
  },
  "Portulogos": {
   "linhas": [
@@ -848,7 +845,7 @@
    "Trabalhamos arduamente para garantir que as necessidades energéticas sejam atendidas de forma responsável, promovendo um futuro mais sustentável. Combinamos inovação tecnológica com práticas ecológicas para oferecer soluções energéticas eficientes e amigas do ambiente",
    "de contratar energia 100% verde."
   ],
-  "falhas": 0
+  "falhas": 1
  },
  "Nabalia (Propensalternativa)": {
   "linhas": [
@@ -970,7 +967,7 @@
    "Apoiamos a constituição e licenciamento de Comunidades de Energia Renovável (CER), promovendo a partilha de energia entre vizinhos e empresas.",
    "Promovemos a digitalização e a gestão inteligente da procura de energia, otimizando o consumo e reduzindo desperdícios."
   ],
-  "falhas": 0
+  "falhas": 1
  },
  "ZUG Power": {
   "linhas": [
@@ -981,7 +978,7 @@
    "Um preço à medida da sua empresa, sem surpresas na fatura.",
    "Ver tarifas de luz"
   ],
-  "falhas": 0
+  "falhas": 1
  },
  "Dourogás": {
   "linhas": [
@@ -990,7 +987,7 @@
    "imediata no preço do gás",
    "Preços de referência"
   ],
-  "falhas": 0
+  "falhas": 1
  },
  "Naturgy (G.N. Comercializadora)": {
   "linhas": [
@@ -1018,28 +1015,28 @@
    "Tarifários",
    "Organizamos atividades e eventos culturais que enriquecem a vida comunitária, promovendo a arte e a cultura em Rebordosa."
   ],
-  "falhas": 0
+  "falhas": 1
  },
  "Casa do Povo de Valongo do Vouga": {
-  "falhas": 82
+  "falhas": 83
  },
  "Coop. Eléctrica de Vilarinho": {
-  "falhas": 82
+  "falhas": 83
  },
  "Coop. Eléctrica de Loureiro": {
-  "falhas": 82
+  "falhas": 83
  },
  "Cooproriz": {
-  "falhas": 82
+  "falhas": 83
  },
  "A Lord": {
-  "falhas": 82
+  "falhas": 83
  },
  "Coop. Eléctrica S. Simão de Novais": {
-  "falhas": 82
+  "falhas": 83
  },
  "EDA (Açores)": {
-  "falhas": 82
+  "falhas": 83
  },
  "EEM (Madeira)": {
   "linhas": [
@@ -1057,7 +1054,7 @@
   "falhas": 0
  },
  "Junta Freg. Cortes do Meio": {
-  "falhas": 82
+  "falhas": 83
  },
  "Floene – gás regulado (Beiragás, Dianagás, Duriensegás, Medigás, Paxgás, Tagusgás)": {
   "linhas": [
@@ -1105,7 +1102,7 @@
    "Entre os dias 9 e 12 de novembro, a Sonorgas promoveu a Semana da Segurança, em Vila Pouca de Aguiar, subordinada ao tema “A Segurança como Pilar da Prevenção: Preparar,...",
    "Tarifa social"
   ],
-  "falhas": 0
+  "falhas": 1
  },
  "Goldenergy · venda de excedentes": {
   "linhas": [
@@ -1261,7 +1258,7 @@
   "falhas": 0
  },
  "Amigo (Vodafone)": {
-  "falhas": 82
+  "falhas": 83
  },
  "UZO": {
   "linhas": [
@@ -1309,6 +1306,6 @@
   "falhas": 0
  },
  "SMAS Sintra": {
-  "falhas": 82
+  "falhas": 83
  }
 }
