@@ -213,7 +213,7 @@
    "Para mais informaÃ§Ãµes sobre tarifas reguladas e regime",
    "A escolha do tarifÃ¡rio depende do perfil de consumo e da disposiÃ§Ã£o"
   ],
-  "falhas": 59
+  "falhas": 60
  },
  "Alfa Energia": {
   "linhas": [
@@ -230,10 +230,10 @@
    "Autoconsumo",
    "TARIFAS"
   ],
-  "falhas": 1
+  "falhas": 0
  },
  "Axpo": {
-  "falhas": 87
+  "falhas": 88
  },
  "A Eléctrica Moreira de Cónegos": {
   "linhas": [
@@ -243,7 +243,7 @@
   "falhas": 0
  },
  "Capwatt": {
-  "falhas": 87
+  "falhas": 88
  },
  "CB Power": {
   "linhas": [
@@ -253,13 +253,13 @@
   "falhas": 0
  },
  "Cepsa": {
-  "falhas": 87
+  "falhas": 88
  },
  "Holaluz (Clidomer)": {
-  "falhas": 87
+  "falhas": 88
  },
  "CEVE": {
-  "falhas": 87
+  "falhas": 88
  },
  "Coopérnico": {
   "linhas": [
@@ -370,7 +370,7 @@
   "falhas": 0
  },
  "EZU (Ezurimbol)": {
-  "falhas": 87
+  "falhas": 88
  },
  "Fortia": {
   "linhas": [
@@ -670,7 +670,7 @@
   "falhas": 0
  },
  "Iberdrola": {
-  "falhas": 87
+  "falhas": 88
  },
  "JAFplus": {
   "linhas": [
@@ -774,6 +774,7 @@
    "€9,39",
    "€16,99",
    "€10,99",
+   "Liguem-me grátis",
    "Fala com um especialista MEO e conhece a nossa melhor oferta"
   ],
   "falhas": 0
@@ -1018,25 +1019,25 @@
   "falhas": 0
  },
  "Casa do Povo de Valongo do Vouga": {
-  "falhas": 87
+  "falhas": 88
  },
  "Coop. Eléctrica de Vilarinho": {
-  "falhas": 87
+  "falhas": 88
  },
  "Coop. Eléctrica de Loureiro": {
-  "falhas": 87
+  "falhas": 88
  },
  "Cooproriz": {
-  "falhas": 87
+  "falhas": 88
  },
  "A Lord": {
-  "falhas": 87
+  "falhas": 88
  },
  "Coop. Eléctrica S. Simão de Novais": {
-  "falhas": 87
+  "falhas": 88
  },
  "EDA (Açores)": {
-  "falhas": 87
+  "falhas": 88
  },
  "EEM (Madeira)": {
   "linhas": [
@@ -1054,7 +1055,7 @@
   "falhas": 0
  },
  "Junta Freg. Cortes do Meio": {
-  "falhas": 87
+  "falhas": 88
  },
  "Floene – gás regulado (Beiragás, Dianagás, Duriensegás, Medigás, Paxgás, Tagusgás)": {
   "linhas": [
@@ -1258,7 +1259,7 @@
   "falhas": 0
  },
  "Amigo (Vodafone)": {
-  "falhas": 87
+  "falhas": 88
  },
  "UZO": {
   "linhas": [
@@ -1307,6 +1308,6 @@
   "falhas": 0
  },
  "SMAS Sintra": {
-  "falhas": 87
+  "falhas": 88
  }
 }
