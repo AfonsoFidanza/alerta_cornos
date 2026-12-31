@@ -213,7 +213,7 @@
    "Para mais informaÃ§Ãµes sobre tarifas reguladas e regime",
    "A escolha do tarifÃ¡rio depende do perfil de consumo e da disposiÃ§Ã£o"
   ],
-  "falhas": 58
+  "falhas": 59
  },
  "Alfa Energia": {
   "linhas": [
@@ -230,10 +230,10 @@
    "Autoconsumo",
    "TARIFAS"
   ],
-  "falhas": 0
+  "falhas": 1
  },
  "Axpo": {
-  "falhas": 86
+  "falhas": 87
  },
  "A Eléctrica Moreira de Cónegos": {
   "linhas": [
@@ -243,7 +243,7 @@
   "falhas": 0
  },
  "Capwatt": {
-  "falhas": 86
+  "falhas": 87
  },
  "CB Power": {
   "linhas": [
@@ -253,13 +253,13 @@
   "falhas": 0
  },
  "Cepsa": {
-  "falhas": 86
+  "falhas": 87
  },
  "Holaluz (Clidomer)": {
-  "falhas": 86
+  "falhas": 87
  },
  "CEVE": {
-  "falhas": 86
+  "falhas": 87
  },
  "Coopérnico": {
   "linhas": [
@@ -316,6 +316,19 @@
    "Ver tarifas",
    "Tarifas de Luz e Gás",
    "Escolhe a forma mais inteligente de consumir energia, com as nossas tarifas de eletricidade e gás que se adaptam ao teu estilo de vida.",
+   "TARIFA FIXA DE LUZ",
+   "Pagas sempre o mesmo valor por kWh, sem surpresas na fatura.",
+   "Preço energia desde:",
+   "0,2083 €/kWh",
+   "Contratar tarifa fixa",
+   "Ver tarifa de luz a preço fixo",
+   "TARIFA INDEXADA DE LUZ",
+   "Pagas a energia ao preço que ela custa no mercado grossista.",
+   "Preço médio energia:",
+   "0,2400 €/kWh",
+   "Contratar tarifa indexada",
+   "Ver tarifa de luz indexada",
+   "Ver preços com taxas incluídas",
    "Ligamos-te grátis"
   ],
   "falhas": 0
@@ -357,7 +370,7 @@
   "falhas": 0
  },
  "EZU (Ezurimbol)": {
-  "falhas": 86
+  "falhas": 87
  },
  "Fortia": {
   "linhas": [
@@ -657,7 +670,7 @@
   "falhas": 0
  },
  "Iberdrola": {
-  "falhas": 86
+  "falhas": 87
  },
  "JAFplus": {
   "linhas": [
@@ -761,7 +774,6 @@
    "€9,39",
    "€16,99",
    "€10,99",
-   "Liguem-me grátis",
    "Fala com um especialista MEO e conhece a nossa melhor oferta"
   ],
   "falhas": 0
@@ -1006,25 +1018,25 @@
   "falhas": 0
  },
  "Casa do Povo de Valongo do Vouga": {
-  "falhas": 86
+  "falhas": 87
  },
  "Coop. Eléctrica de Vilarinho": {
-  "falhas": 86
+  "falhas": 87
  },
  "Coop. Eléctrica de Loureiro": {
-  "falhas": 86
+  "falhas": 87
  },
  "Cooproriz": {
-  "falhas": 86
+  "falhas": 87
  },
  "A Lord": {
-  "falhas": 86
+  "falhas": 87
  },
  "Coop. Eléctrica S. Simão de Novais": {
-  "falhas": 86
+  "falhas": 87
  },
  "EDA (Açores)": {
-  "falhas": 86
+  "falhas": 87
  },
  "EEM (Madeira)": {
   "linhas": [
@@ -1042,7 +1054,7 @@
   "falhas": 0
  },
  "Junta Freg. Cortes do Meio": {
-  "falhas": 86
+  "falhas": 87
  },
  "Floene – gás regulado (Beiragás, Dianagás, Duriensegás, Medigás, Paxgás, Tagusgás)": {
   "linhas": [
@@ -1246,7 +1258,7 @@
   "falhas": 0
  },
  "Amigo (Vodafone)": {
-  "falhas": 86
+  "falhas": 87
  },
  "UZO": {
   "linhas": [
@@ -1295,6 +1307,6 @@
   "falhas": 0
  },
  "SMAS Sintra": {
-  "falhas": 86
+  "falhas": 87
  }
 }
