@@ -213,7 +213,7 @@
    "Para mais informaÃ§Ãµes sobre tarifas reguladas e regime",
    "A escolha do tarifÃ¡rio depende do perfil de consumo e da disposiÃ§Ã£o"
   ],
-  "falhas": 60
+  "falhas": 61
  },
  "Alfa Energia": {
   "linhas": [
@@ -233,7 +233,7 @@
   "falhas": 0
  },
  "Axpo": {
-  "falhas": 88
+  "falhas": 89
  },
  "A Eléctrica Moreira de Cónegos": {
   "linhas": [
@@ -243,7 +243,7 @@
   "falhas": 0
  },
  "Capwatt": {
-  "falhas": 88
+  "falhas": 89
  },
  "CB Power": {
   "linhas": [
@@ -253,13 +253,13 @@
   "falhas": 0
  },
  "Cepsa": {
-  "falhas": 88
+  "falhas": 89
  },
  "Holaluz (Clidomer)": {
-  "falhas": 88
+  "falhas": 89
  },
  "CEVE": {
-  "falhas": 88
+  "falhas": 89
  },
  "Coopérnico": {
   "linhas": [
@@ -269,21 +269,42 @@
  },
  "EDP": {
   "linhas": [
+   "100€ de crédito na fatura de eletricidade, para novas adesões",
+   "Este mês, desconto na Bateria Solar Premium",
+   "Junte esta bateria a uma solução de painéis solares e aumente a sua poupança",
+   "Carregue o seu carro elétrico com um preço fixo",
+   "aproveite esta oferta exclusiva nos postos EDP Comercial",
+   "Oferta exclusiva",
+   "Oferta de",
+   "€",
    "Eletricidade 100% verde",
+   "Desconto até",
+   "Ver oferta",
+   ",49€/kWh",
+   "Pedir cartão grátis",
+   "Conhecer a melhor tarifa",
+   "Painéis solares, carregadores elétricos e muito mais. Poupe no consumo ganhe em sustentabilidade",
+   "%",
+   "Comece a produzir e consumir a sua própria energia com painéis solares e bateria.",
+   "Desconto",
    "600€",
    "50€ por mês para usar em compras do dia a dia",
    "8% de desconto",
    "para si e para a sua família com consultas médicas a 30€ e até para os seus animais de estimação com o",
    "Oferta de 50€",
+   "Descontos até",
    "Conheça toda a oferta dos Packs Funciona",
    "Descubra o Pack ideal para si e beneficie de até 600€ em assistência técnica aos seus equipamentos.",
-   "€",
    "Plano de saúde para si e para a sua família com consultas a 30€ e para os seus animais de estimação com consultas veterinárias desde 15€.",
    "Um mundo de benefícios em mais de 100 parceiros com descontos todos os meses.",
-   "Oferta de",
    "€/mês",
+   "Descubra as campanhas, ofertas e iniciativas que preparámos para si e fique a conhecer a história que nos trouxe até aqui.",
    "Associe o cartão Poupa Mais ao seu contrato EDP Comercial e poupe até 20€/Mês na fatura de energia.",
-   "A EDP mantém-se entre as elétricas mais sustentáveis do mundo, com uma pontuação de 87/100 que a coloca no Top 5% do Corporate Sustainability Assessment (CSA) 2025 da S&P Global."
+   "Preços cada vez mais baixos",
+   "Estamos a baixar a nossa componente de preço de energia desde 2023 enquanto elevamos o valor para os nossos clientes. Uma escolha consciente, sustentável e cada vez mais acessível.",
+   "A EDP mantém-se entre as elétricas mais sustentáveis do mundo, com uma pontuação de 87/100 que a coloca no Top 5% do Corporate Sustainability Assessment (CSA) 2025 da S&P Global.",
+   "O planeta precisa de uma nova energia e por isso comprometemo-nos a ser 100% verdes até 2030. Queremos fazer a transição energética com os nossos clientes e sem deixar ninguém para trás.",
+   "Através do nosso programa de impacto social EDP Y.E.S. iremos investir mais de 300 milhões de euros em +500 projetos para promover uma transição energética que não deixa ninguém para trás."
   ],
   "falhas": 0
  },
@@ -316,19 +337,6 @@
    "Ver tarifas",
    "Tarifas de Luz e Gás",
    "Escolhe a forma mais inteligente de consumir energia, com as nossas tarifas de eletricidade e gás que se adaptam ao teu estilo de vida.",
-   "TARIFA FIXA DE LUZ",
-   "Pagas sempre o mesmo valor por kWh, sem surpresas na fatura.",
-   "Preço energia desde:",
-   "0,2083 €/kWh",
-   "Contratar tarifa fixa",
-   "Ver tarifa de luz a preço fixo",
-   "TARIFA INDEXADA DE LUZ",
-   "Pagas a energia ao preço que ela custa no mercado grossista.",
-   "Preço médio energia:",
-   "0,2400 €/kWh",
-   "Contratar tarifa indexada",
-   "Ver tarifa de luz indexada",
-   "Ver preços com taxas incluídas",
    "Ligamos-te grátis"
   ],
   "falhas": 0
@@ -370,7 +378,7 @@
   "falhas": 0
  },
  "EZU (Ezurimbol)": {
-  "falhas": 88
+  "falhas": 89
  },
  "Fortia": {
   "linhas": [
@@ -670,7 +678,7 @@
   "falhas": 0
  },
  "Iberdrola": {
-  "falhas": 88
+  "falhas": 89
  },
  "JAFplus": {
   "linhas": [
@@ -1019,25 +1027,25 @@
   "falhas": 0
  },
  "Casa do Povo de Valongo do Vouga": {
-  "falhas": 88
+  "falhas": 89
  },
  "Coop. Eléctrica de Vilarinho": {
-  "falhas": 88
+  "falhas": 89
  },
  "Coop. Eléctrica de Loureiro": {
-  "falhas": 88
+  "falhas": 89
  },
  "Cooproriz": {
-  "falhas": 88
+  "falhas": 89
  },
  "A Lord": {
-  "falhas": 88
+  "falhas": 89
  },
  "Coop. Eléctrica S. Simão de Novais": {
-  "falhas": 88
+  "falhas": 89
  },
  "EDA (Açores)": {
-  "falhas": 88
+  "falhas": 89
  },
  "EEM (Madeira)": {
   "linhas": [
@@ -1055,7 +1063,7 @@
   "falhas": 0
  },
  "Junta Freg. Cortes do Meio": {
-  "falhas": 88
+  "falhas": 89
  },
  "Floene – gás regulado (Beiragás, Dianagás, Duriensegás, Medigás, Paxgás, Tagusgás)": {
   "linhas": [
@@ -1259,7 +1267,7 @@
   "falhas": 0
  },
  "Amigo (Vodafone)": {
-  "falhas": 88
+  "falhas": 89
  },
  "UZO": {
   "linhas": [
@@ -1308,6 +1316,6 @@
   "falhas": 0
  },
  "SMAS Sintra": {
-  "falhas": 88
+  "falhas": 89
  }
 }
