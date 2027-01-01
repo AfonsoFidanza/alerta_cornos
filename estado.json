@@ -213,7 +213,7 @@
    "Para mais informaÃ§Ãµes sobre tarifas reguladas e regime",
    "A escolha do tarifÃ¡rio depende do perfil de consumo e da disposiÃ§Ã£o"
   ],
-  "falhas": 61
+  "falhas": 62
  },
  "Alfa Energia": {
   "linhas": [
@@ -230,10 +230,10 @@
    "Autoconsumo",
    "TARIFAS"
   ],
-  "falhas": 0
+  "falhas": 1
  },
  "Axpo": {
-  "falhas": 89
+  "falhas": 90
  },
  "A Eléctrica Moreira de Cónegos": {
   "linhas": [
@@ -243,7 +243,7 @@
   "falhas": 0
  },
  "Capwatt": {
-  "falhas": 89
+  "falhas": 90
  },
  "CB Power": {
   "linhas": [
@@ -253,13 +253,13 @@
   "falhas": 0
  },
  "Cepsa": {
-  "falhas": 89
+  "falhas": 90
  },
  "Holaluz (Clidomer)": {
-  "falhas": 89
+  "falhas": 90
  },
  "CEVE": {
-  "falhas": 89
+  "falhas": 90
  },
  "Coopérnico": {
   "linhas": [
@@ -269,42 +269,23 @@
  },
  "EDP": {
   "linhas": [
-   "100€ de crédito na fatura de eletricidade, para novas adesões",
-   "Este mês, desconto na Bateria Solar Premium",
-   "Junte esta bateria a uma solução de painéis solares e aumente a sua poupança",
-   "Carregue o seu carro elétrico com um preço fixo",
-   "aproveite esta oferta exclusiva nos postos EDP Comercial",
-   "Oferta exclusiva",
-   "Oferta de",
-   "€",
    "Eletricidade 100% verde",
-   "Desconto até",
-   "Ver oferta",
-   ",49€/kWh",
-   "Pedir cartão grátis",
-   "Conhecer a melhor tarifa",
-   "Painéis solares, carregadores elétricos e muito mais. Poupe no consumo ganhe em sustentabilidade",
-   "%",
-   "Comece a produzir e consumir a sua própria energia com painéis solares e bateria.",
-   "Desconto",
+   "Cartão grátis",
+   "Desconto +400 parceiros",
    "600€",
    "50€ por mês para usar em compras do dia a dia",
    "8% de desconto",
-   "para si e para a sua família com consultas médicas a 30€ e até para os seus animais de estimação com o",
+   "para si e para a sua família com consultas médicas a 33€ e até para os seus animais de estimação com o",
    "Oferta de 50€",
-   "Descontos até",
    "Conheça toda a oferta dos Packs Funciona",
    "Descubra o Pack ideal para si e beneficie de até 600€ em assistência técnica aos seus equipamentos.",
-   "Plano de saúde para si e para a sua família com consultas a 30€ e para os seus animais de estimação com consultas veterinárias desde 15€.",
+   "€",
+   "Plano de saúde para si e para a sua família com consultas a 33€ e para os seus animais de estimação com consultas veterinárias desde 15€.",
    "Um mundo de benefícios em mais de 100 parceiros com descontos todos os meses.",
+   "Oferta de",
    "€/mês",
-   "Descubra as campanhas, ofertas e iniciativas que preparámos para si e fique a conhecer a história que nos trouxe até aqui.",
    "Associe o cartão Poupa Mais ao seu contrato EDP Comercial e poupe até 20€/Mês na fatura de energia.",
-   "Preços cada vez mais baixos",
-   "Estamos a baixar a nossa componente de preço de energia desde 2023 enquanto elevamos o valor para os nossos clientes. Uma escolha consciente, sustentável e cada vez mais acessível.",
-   "A EDP mantém-se entre as elétricas mais sustentáveis do mundo, com uma pontuação de 87/100 que a coloca no Top 5% do Corporate Sustainability Assessment (CSA) 2025 da S&P Global.",
-   "O planeta precisa de uma nova energia e por isso comprometemo-nos a ser 100% verdes até 2030. Queremos fazer a transição energética com os nossos clientes e sem deixar ninguém para trás.",
-   "Através do nosso programa de impacto social EDP Y.E.S. iremos investir mais de 300 milhões de euros em +500 projetos para promover uma transição energética que não deixa ninguém para trás."
+   "A EDP mantém-se entre as elétricas mais sustentáveis do mundo, com uma pontuação de 87/100 que a coloca no Top 5% do Corporate Sustainability Assessment (CSA) 2025 da S&P Global."
   ],
   "falhas": 0
  },
@@ -378,7 +359,7 @@
   "falhas": 0
  },
  "EZU (Ezurimbol)": {
-  "falhas": 89
+  "falhas": 90
  },
  "Fortia": {
   "linhas": [
@@ -678,7 +659,7 @@
   "falhas": 0
  },
  "Iberdrola": {
-  "falhas": 89
+  "falhas": 90
  },
  "JAFplus": {
   "linhas": [
@@ -697,8 +678,8 @@
    "Composição do preço de eletricidade",
    "O preço da eletricidade é composto por:",
    "Não inclui as tarifas de acesso às redes reguladas pela ERSE.",
-   "as tarifas de acesso às redes a partir de 1 de janeiro de 2026;",
-   "Preço médio (€/MWh) do CIEG nas tarifas a vigorar a partir de 1 de janeiro de 2026, por componente:",
+   "as tarifas de acesso às redes a partir de 1 de janeiro de 2027;",
+   "Preço médio (€/MWh) do CIEG nas tarifas a vigorar a partir de 1 de janeiro de 2027, por componente:",
    "Medidas de contenção tarifária",
    "Preço Médio CIEG (UGS+URD)",
    "– Diferencial de custo com a convergência tarifária das Regiões Autónomas dos Açores e da Madeira;",
@@ -782,7 +763,6 @@
    "€9,39",
    "€16,99",
    "€10,99",
-   "Liguem-me grátis",
    "Fala com um especialista MEO e conhece a nossa melhor oferta"
   ],
   "falhas": 0
@@ -827,7 +807,7 @@
    "Com a energia da ODF poderemos mover o mundo! Verifique os nossos preços e esqueça as surpresas nas suas faturas.",
    "Conheça nossas tarifas"
   ],
-  "falhas": 0
+  "falhas": 1
  },
  "Ynerluz (Petrotermica)": {
   "linhas": [
@@ -1027,25 +1007,25 @@
   "falhas": 0
  },
  "Casa do Povo de Valongo do Vouga": {
-  "falhas": 89
+  "falhas": 90
  },
  "Coop. Eléctrica de Vilarinho": {
-  "falhas": 89
+  "falhas": 90
  },
  "Coop. Eléctrica de Loureiro": {
-  "falhas": 89
+  "falhas": 90
  },
  "Cooproriz": {
-  "falhas": 89
+  "falhas": 90
  },
  "A Lord": {
-  "falhas": 89
+  "falhas": 90
  },
  "Coop. Eléctrica S. Simão de Novais": {
-  "falhas": 89
+  "falhas": 90
  },
  "EDA (Açores)": {
-  "falhas": 89
+  "falhas": 90
  },
  "EEM (Madeira)": {
   "linhas": [
@@ -1063,7 +1043,7 @@
   "falhas": 0
  },
  "Junta Freg. Cortes do Meio": {
-  "falhas": 89
+  "falhas": 90
  },
  "Floene – gás regulado (Beiragás, Dianagás, Duriensegás, Medigás, Paxgás, Tagusgás)": {
   "linhas": [
@@ -1267,7 +1247,7 @@
   "falhas": 0
  },
  "Amigo (Vodafone)": {
-  "falhas": 89
+  "falhas": 90
  },
  "UZO": {
   "linhas": [
@@ -1306,16 +1286,12 @@
  },
  "Starlink": {
   "linhas": [
-   "Adira à Starlink por apenas 167,30 € (normalmente 239 €). A oferta termina a 31 de dezembro.",
    "Introduza a sua morada para ver os planos e os preços.",
-   "A partir de 167,30 € ·",
-   "preço normal 239 € ·",
-   "Oferta termina a 31 de dezembro",
    "45 €"
   ],
   "falhas": 0
  },
  "SMAS Sintra": {
-  "falhas": 89
+  "falhas": 90
  }
 }
